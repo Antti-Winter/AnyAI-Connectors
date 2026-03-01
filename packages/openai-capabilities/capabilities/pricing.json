@@ -1,0 +1,36 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "gpt-4o": {
+      "input": 2.5,
+      "output": 10.0,
+      "description": "Most capable multimodal model"
+    },
+    "gpt-4o-mini": {
+      "input": 0.15,
+      "output": 0.6,
+      "description": "Fast and affordable small model"
+    },
+    "gpt-4-turbo": {
+      "input": 10.0,
+      "output": 30.0,
+      "description": "Previous generation flagship model"
+    },
+    "gpt-4": {
+      "input": 30.0,
+      "output": 60.0,
+      "description": "Original GPT-4 model"
+    },
+    "gpt-3.5-turbo": {
+      "input": 0.5,
+      "output": 1.5,
+      "description": "Fast and cost-effective model"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Vision-capable models charge per image based on size",
+    "Batch API available with 50% discount (not yet implemented in provider)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "lastUpdated": "2026-03-01T00:00:00Z",
+  "source": "https://huggingface.co/stabilityai/stable-code-3b",
+  "models": [
+    {
+      "id": "stabilityai/stable-code-3b",
+      "name": "Stable Code 3B",
+      "description": "2.7B parameter base code completion model trained on 1.3T tokens with FIM support",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-01"
+    }
+  ]
+}

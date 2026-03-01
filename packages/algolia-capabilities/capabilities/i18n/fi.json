@@ -1,0 +1,44 @@
+{
+  "provider": {
+    "name": "Algolia",
+    "description": "Tekoälypohjainen haku- ja löytämisalusta NeuralSearch-tekniikalla"
+  },
+  "models": {
+    "build-free": {
+      "name": "Build (Ilmainen)",
+      "description": "Ilmainen taso kehitykseen ja pieniin projekteihin",
+      "useCase": "Kehitys, testaus, pienet verkkosivustot"
+    },
+    "grow-payg": {
+      "name": "Grow (Käytön mukaan)",
+      "description": "Joustava käytön mukainen hinnoittelu kasvaviin sovelluksiin",
+      "useCase": "Kasvavat sovellukset, verkkokaupat, sisältöalustat"
+    },
+    "grow-plus": {
+      "name": "Grow Plus",
+      "description": "Edistyneet tekoälyominaisuudet mukaan lukien NeuralSearch",
+      "useCase": "Tekoälypohjainen haku, semanttinen haku, laajamittaiset sovellukset"
+    },
+    "elevate": {
+      "name": "Elevate",
+      "description": "Täysi tekoälyhaku yritysominaisuuksilla",
+      "useCase": "Yrityssovellukset, kriittinen haku, mukautetut integraatiot"
+    }
+  },
+  "features": {
+    "neuralsearch": "Hybridi vektori + avainsanahaku yhdessä rajapinnassa",
+    "neural-hashing": "10x pakkaus ilman GPU:ta neuraalihajautuksen avulla",
+    "instant-search": "<1ms kyselyviive reaaliaikaiseen hakuun",
+    "typo-tolerance": "Legendaarinen kirjoitusvirheiden sietokyky",
+    "faceting": "Edistynyt fasettointi ja suodatus",
+    "multilingual": "45+ kieltä yhdellä indeksillä",
+    "personalization": "Reaaliaikainen käyttäjäkäyttäytymisen personointi",
+    "geo-search": "Sijaintipohjainen haku",
+    "ai-reranking": "Dynaaminen tekoälypohjainen uudelleenrangaistus",
+    "analytics": "Hakuanalytiikka ja näkemykset",
+    "ab-testing": "A/B-testaus optimointiin",
+    "security": "API-avainturvallisuus nopeusrajoituksella",
+    "scalability": "Automaattinen skaalautuminen miljardeihin tietueisiin",
+    "rest-api": "Kattava REST API SDK:lla"
+  }
+}

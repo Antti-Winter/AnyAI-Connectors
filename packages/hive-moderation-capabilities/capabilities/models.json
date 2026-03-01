@@ -1,0 +1,24 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://docs.thehive.ai",
+  "models": [
+    {
+      "id": "v3-visual-moderation",
+      "name": "V3 Visual Moderation API",
+      "description": "Visual content moderation with <200ms response time",
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "sexual": true,
+        "violence": true,
+        "drugs": true,
+        "hate": true,
+        "harassment": true
+      },
+      "responseTime": "< 200ms",
+      "trainingAnnotations": "100M+",
+      "pricing": {
+        "perRequest": 0.0
+      }
+    }
+  ]
+}

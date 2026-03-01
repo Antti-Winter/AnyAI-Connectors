@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "StableCode",
+    "description": "Base code completion model by Stability AI with FIM support"
+  },
+  "models": {
+    "stabilityai/stable-code-3b": {
+      "description": "2.7B parameter base code completion model with FIM support and 16K context"
+    }
+  },
+  "features": {
+    "codeCompletion": "Left-to-right code completion",
+    "codeGeneration": "Code generation from context",
+    "fillInTheMiddle": "FIM support with StarCoder-compatible tokens",
+    "edgeDeployment": "Compact model for edge deployment",
+    "contextWindow": "16K token context window"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "deepseek-chat": {
+      "input": 0.28,
+      "cachedInput": 0.028,
+      "output": 0.42,
+      "description": "Fast, non-thinking mode"
+    },
+    "deepseek-reasoner": {
+      "input": 0.28,
+      "cachedInput": 0.028,
+      "output": 0.42,
+      "description": "Thinking mode with exposed reasoning"
+    }
+  },
+  "features": {
+    "contextCaching": {
+      "enabled": true,
+      "description": "Automatic context caching for reduced costs on cache hits"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Cache hits cost $0.028/M tokens",
+    "Cache misses cost $0.28/M tokens (10x cache hits)",
+    "Output tokens cost $0.42/M tokens",
+    "Context caching is automatic and transparent"
+  ]
+}

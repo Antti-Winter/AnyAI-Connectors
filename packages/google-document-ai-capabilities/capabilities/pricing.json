@@ -1,0 +1,57 @@
+{
+  "currency": "USD",
+  "unit": "per page",
+  "models": {
+    "ocr-processor": {
+      "perPage": 0.0015,
+      "description": "Enterprise Document OCR - Basic text extraction"
+    },
+    "form-parser": {
+      "perPage": 0.01,
+      "description": "Form Parser - Fields, values, and tables extraction"
+    },
+    "invoice-parser": {
+      "perPage": 0.065,
+      "description": "Invoice Parser - Specialized invoice data extraction"
+    },
+    "receipt-parser": {
+      "perPage": 0.065,
+      "description": "Receipt Parser - Receipt data extraction"
+    },
+    "identity-document-parser": {
+      "perPage": 1.5,
+      "description": "Identity Document Parser - ID/Passport extraction"
+    },
+    "custom-extractor-flash": {
+      "perPage": 0.0375,
+      "description": "Custom Extractor (Gemini 2.5 Flash) - AI-powered custom extraction"
+    },
+    "custom-extractor-pro": {
+      "perPage": 0.0625,
+      "description": "Custom Extractor (Gemini 2.5 Pro) - Advanced AI-powered extraction"
+    },
+    "contract-parser": {
+      "perPage": 0.1,
+      "description": "Contract Parser - Contract clauses and terms extraction"
+    }
+  },
+  "features": {
+    "batchProcessing": {
+      "enabled": true,
+      "description": "Process large batches of documents asynchronously",
+      "discount": "No direct discount, but more cost-effective for large volumes"
+    },
+    "freeTier": {
+      "enabled": true,
+      "description": "Free tier available",
+      "quota": "$300 free credit for new Google Cloud users (90 days)"
+    }
+  },
+  "notes": [
+    "Prices are per page processed",
+    "Free tier: $300 credit for new Google Cloud users (valid for 90 days)",
+    "Batch processing recommended for large volumes",
+    "Maximum 40 MB file size for online processing",
+    "Maximum 30 pages per online/sync request"
+  ]
+}

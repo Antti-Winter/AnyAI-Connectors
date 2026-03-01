@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Anthropic Claude",
+    "description": "Avancerad AI-assistent från Anthropic"
+  },
+  "models": {
+    "claude-sonnet-4-5-20250929": {
+      "name": "Claude Sonnet 4.5",
+      "description": "Högsta intelligens för de flesta uppgifter",
+      "useCase": "Komplex analys, kreativ problemlösning, avancerat resonemang"
+    },
+    "claude-opus-4-1-20250805": {
+      "name": "Claude Opus 4.1",
+      "description": "Exceptionell för specialiserade komplexa uppgifter",
+      "useCase": "Forskning, specialiserad analys, komplexa flerstegsarbetsflöden"
+    },
+    "claude-sonnet-4-20250514": {
+      "name": "Claude Sonnet 4",
+      "description": "Balanserad prestanda och kostnad",
+      "useCase": "Allmänna uppgifter, balanserade arbetsbelastningar, kostnadseffektiva lösningar"
+    },
+    "claude-3-7-sonnet-20250219": {
+      "name": "Claude 3.7 Sonnet",
+      "description": "Utökad tänkandeförmåga för komplexa resonemangsuppgifter",
+      "useCase": "Komplex problemlösning, djup analys, vetenskaplig forskning"
+    },
+    "claude-3-5-haiku-20241022": {
+      "name": "Claude Haiku 3.5",
+      "description": "Snabbaste modellen optimerad för enkla uppgifter och snabba svar",
+      "useCase": "Snabba förfrågningar, enkla uppgifter, högpresterande applikationer"
+    },
+    "claude-3-haiku-20240307": {
+      "name": "Claude Haiku 3",
+      "description": "Kostnadseffektiv för högvolymuppgifter",
+      "useCase": "Bulkbearbetning, enkla förfrågningar, kostnads känsliga applikationer"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "vision": "Bildförståelse och analys",
+    "contextWindow": "200K token kontextfönster",
+    "promptCaching": "Promptcache för 90% kostnadsbesparingar",
+    "batchAPI": "Batchbearbetning med 50% rabatt",
+    "extendedThinking": "Utökat tänkande för komplexa resonemang"
+  }
+}

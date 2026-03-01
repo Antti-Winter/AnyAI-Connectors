@@ -1,0 +1,133 @@
+{
+  "lastUpdated": "2025-01-30T00:00:00Z",
+  "source": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/model-overview",
+  "models": [
+    {
+      "id": "prebuilt-read",
+      "name": "Read Model",
+      "description": "Optical character recognition (OCR) for extracting text from documents and images",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "textExtraction": true,
+        "languageDetection": true,
+        "handwriting": true,
+        "print": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.001,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-layout",
+      "name": "Layout Model",
+      "description": "Extract text, tables, selection marks, and document structure",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF", "DOCX", "XLSX", "PPTX", "HTML"],
+      "capabilities": {
+        "textExtraction": true,
+        "tables": true,
+        "selectionMarks": true,
+        "structureDetection": true,
+        "paragraphs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-invoice",
+      "name": "Invoice Model",
+      "description": "Extract key information from invoices",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "vendorDetails": true,
+        "customerDetails": true,
+        "lineItems": true,
+        "totals": true,
+        "dates": true,
+        "paymentTerms": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-receipt",
+      "name": "Receipt Model",
+      "description": "Extract information from receipts",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "merchantInfo": true,
+        "transactionDate": true,
+        "items": true,
+        "total": true,
+        "tax": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-idDocument",
+      "name": "ID Document Model",
+      "description": "Extract information from identity documents (passports, driver licenses, ID cards)",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "documentType": true,
+        "personalInfo": true,
+        "documentNumber": true,
+        "expiryDate": true,
+        "dateOfBirth": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-businessCard",
+      "name": "Business Card Model",
+      "description": "Extract contact information from business cards",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "name": true,
+        "jobTitle": true,
+        "company": true,
+        "email": true,
+        "phone": true,
+        "address": true,
+        "website": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "prebuilt-contract",
+      "name": "Contract Model",
+      "description": "Extract key information from contracts",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "BMP", "TIFF"],
+      "capabilities": {
+        "parties": true,
+        "dates": true,
+        "terms": true,
+        "clauses": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "page"
+      }
+    }
+  ]
+}

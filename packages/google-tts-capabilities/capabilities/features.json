@@ -1,0 +1,83 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Bidirectional streaming synthesis with Chirp 3 HD voices - send text and receive audio simultaneously",
+    "models": ["Chirp3-HD"],
+    "formats": ["ALAW", "MULAW", "OGG_OPUS", "PCM"],
+    "apiEndpoint": "streamingSynthesize"
+  },
+  "voiceCloning": {
+    "supported": true,
+    "description": "Chirp 3 Instant Custom Voice - create custom voices with 10 seconds of audio (consent + reference)",
+    "minimumAudioDuration": 10,
+    "maxAudioDuration": 10,
+    "supportedLanguages": 40,
+    "features": ["streaming", "long-form", "language-transfer"],
+    "requiresApproval": true,
+    "languageTransfer": ["de-DE", "es-ES", "fr-FR", "pt-BR"]
+  },
+  "ssml": {
+    "supported": true,
+    "description": "Advanced SSML support for prosody, pitch, rate, volume, phonetic pronunciation, and audio effects"
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 100+ languages and locales with Neural2, WaveNet, and Standard voices"
+  },
+  "emotionControl": {
+    "supported": false,
+    "description": "Direct emotion control is not available, but SSML prosody can influence expressiveness"
+  },
+  "customPronunciation": {
+    "supported": true,
+    "description": "Custom pronunciation with SSML phonemes and IPA notation"
+  },
+  "audioProfiles": {
+    "supported": true,
+    "description": "Audio profiles optimize output for specific playback scenarios (headphones, phone, speakers, etc.)"
+  },
+  "voiceEffects": {
+    "supported": true,
+    "description": "Apply voice effects and transformations using SSML"
+  },
+  "multipleVoiceTypes": {
+    "supported": true,
+    "description": "Neural2 (premium), WaveNet (high-quality), Standard (basic), and Studio (long-form) voices"
+  },
+  "audioFormats": {
+    "supported": true,
+    "description": "Support for LINEAR16 (WAV), MP3, OGG_OPUS, and MULAW with customizable sample rates"
+  },
+  "timepoint": {
+    "supported": true,
+    "description": "Get timing information for word-level synchronization"
+  },
+  "customSampleRates": {
+    "supported": true,
+    "description": "Support for 8000Hz to 48000Hz sample rates"
+  },
+  "genderSelection": {
+    "supported": true,
+    "description": "Choose between male, female, and neutral voices"
+  },
+  "languageAutoDetection": {
+    "supported": false,
+    "description": "Language must be explicitly specified"
+  },
+  "textNormalization": {
+    "supported": true,
+    "description": "Automatic text normalization for numbers, dates, abbreviations, etc."
+  },
+  "breakAndPause": {
+    "supported": true,
+    "description": "Fine control over pauses and breaks using SSML"
+  },
+  "emphasis": {
+    "supported": true,
+    "description": "Emphasize specific words or phrases using SSML"
+  },
+  "speakingStyles": {
+    "supported": false,
+    "description": "Pre-defined speaking styles are not available (use SSML prosody instead)"
+  }
+}

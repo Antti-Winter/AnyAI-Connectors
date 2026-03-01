@@ -1,0 +1,81 @@
+{
+  "currency": "USD",
+  "unit": "per image",
+  "models": {
+    "stable-image-core": {
+      "pricePerImage": 0.03,
+      "description": "Balanced quality and cost"
+    },
+    "stable-image-ultra": {
+      "pricePerImage": 0.08,
+      "description": "Highest quality generation"
+    },
+    "sd3-medium": {
+      "pricePerImage": 0.035,
+      "description": "SD3 medium model"
+    },
+    "sd3-large": {
+      "pricePerImage": 0.065,
+      "description": "SD3 large model"
+    },
+    "sd3-large-turbo": {
+      "pricePerImage": 0.04,
+      "description": "SD3 large turbo - fast and high quality"
+    }
+  },
+  "features": {
+    "upscaling": {
+      "conservative": {
+        "price": 0.025,
+        "description": "Conservative upscaling (20-40x)"
+      },
+      "fast": {
+        "price": 0.02,
+        "description": "Fast upscaling"
+      },
+      "creative": {
+        "price": 0.04,
+        "description": "Creative upscaling (async)"
+      }
+    },
+    "control": {
+      "sketch": {
+        "price": 0.03,
+        "description": "Control via sketch"
+      },
+      "structure": {
+        "price": 0.03,
+        "description": "Control via structure"
+      },
+      "style": {
+        "price": 0.03,
+        "description": "Control via style reference"
+      }
+    },
+    "editing": {
+      "inpaint": {
+        "price": 0.04,
+        "description": "Inpainting"
+      },
+      "removeBackground": {
+        "price": 0.02,
+        "description": "Remove background"
+      },
+      "searchAndReplace": {
+        "price": 0.035,
+        "description": "Search and replace objects"
+      },
+      "erase": {
+        "price": 0.025,
+        "description": "Erase objects"
+      }
+    }
+  },
+  "notes": [
+    "Prices are per image generated",
+    "Upscaling prices are independent of generation",
+    "Control features use Control-LoRA models for SDXL",
+    "Creative upscale is asynchronous and may take longer",
+    "All prices subject to change - check official documentation"
+  ]
+}

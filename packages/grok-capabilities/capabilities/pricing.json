@@ -1,0 +1,37 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "grok-4-fast-reasoning": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Fastest model with chain-of-thought reasoning"
+    },
+    "grok-4-fast-non-reasoning": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Fastest model without reasoning for quick responses"
+    },
+    "grok-4": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Flagship model with enhanced reasoning"
+    },
+    "grok-3.5": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Balanced performance and cost"
+    }
+  },
+  "features": {
+    "batchAPI": {
+      "enabled": false,
+      "description": "Not yet available"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "All models use the same pricing structure",
+    "Real-time X/web search costs additional $25 per 1K sources"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "currency": "USD",
+  "unit": "1M characters",
+  "models": {
+    "google-translate-v2": {
+      "input": 20.0,
+      "output": 0
+    }
+  },
+  "plans": {
+    "free": {
+      "charactersPerMonth": 500000,
+      "costPerMonth": 0
+    },
+    "standard": {
+      "costPerMillionChars": 20.0
+    }
+  }
+}

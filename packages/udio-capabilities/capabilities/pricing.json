@@ -1,0 +1,32 @@
+{
+  "currency": "USD",
+  "unit": "per generation",
+  "models": {
+    "udio-v1.5": {
+      "perGeneration": 0.02,
+      "description": "Standard model with excellent quality"
+    },
+    "udio-v1.5-allegro": {
+      "perGeneration": 0.025,
+      "description": "Faster generation model"
+    }
+  },
+  "features": {
+    "lyricsGeneration": {
+      "enabled": true,
+      "cost": 0,
+      "description": "Free lyrics support"
+    },
+    "genreControl": {
+      "enabled": true,
+      "cost": 0,
+      "description": "Free genre selection"
+    }
+  },
+  "notes": [
+    "Prices are per generation",
+    "Third-party API pricing (udioapi.pro)",
+    "Commercial use supported",
+    "Task-based async generation"
+  ]
+}

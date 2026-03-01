@@ -1,0 +1,42 @@
+{
+  "provider": {
+    "name": "OpenAI",
+    "description": "Leading AI platform by OpenAI"
+  },
+  "models": {
+    "gpt-4o": {
+      "name": "GPT-4o",
+      "description": "Most capable multimodal model",
+      "useCase": "Complex analysis, multimodal understanding, advanced reasoning"
+    },
+    "gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Fast and affordable small model",
+      "useCase": "Quick queries, cost-effective solutions, high-throughput applications"
+    },
+    "gpt-4-turbo": {
+      "name": "GPT-4 Turbo",
+      "description": "Previous generation flagship model",
+      "useCase": "General-purpose tasks, balanced performance"
+    },
+    "gpt-4": {
+      "name": "GPT-4",
+      "description": "Original GPT-4 model",
+      "useCase": "Complex reasoning, specialized tasks"
+    },
+    "gpt-3.5-turbo": {
+      "name": "GPT-3.5 Turbo",
+      "description": "Fast and cost-effective model",
+      "useCase": "Simple tasks, high-volume processing, cost-sensitive applications"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Image understanding and analysis",
+    "jsonMode": "Structured JSON output mode",
+    "structuredOutputs": "Strict schema-based outputs",
+    "contextWindow": "128K token context window",
+    "embeddings": "Text embeddings for semantic search"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "provider": {
+    "name": "Amazon Nova Canvas",
+    "version": "1.0.0",
+    "apiVersion": "v1:0"
+  },
+  "modalities": ["image"],
+  "supportedLanguages": ["en", "fi", "sv"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-23T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://aws.amazon.com/bedrock/nova/",
+    "documentation": "https://docs.aws.amazon.com/nova/latest/userguide/image-gen-access.html"
+  }
+}

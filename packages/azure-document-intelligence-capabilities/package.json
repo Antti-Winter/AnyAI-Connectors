@@ -1,0 +1,53 @@
+{
+  "name": "@anyai/azure-document-intelligence-capabilities",
+  "version": "1.0.0",
+  "description": "Capabilities metadata for Azure Document Intelligence Provider",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "capabilities",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "ai",
+    "capabilities",
+    "azure",
+    "document-intelligence",
+    "metadata",
+    "typescript"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "@vitest/coverage-v8": "^1.6.1",
+    "eslint": "^8.57.1",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

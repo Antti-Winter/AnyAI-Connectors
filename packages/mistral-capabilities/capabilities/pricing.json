@@ -1,0 +1,74 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "mistral-large-latest": {
+      "input": 2.0,
+      "output": 6.0,
+      "description": "Top-tier reasoning for high-complexity tasks"
+    },
+    "mistral-small-latest": {
+      "input": 0.2,
+      "output": 0.6,
+      "description": "Cost-efficient reasoning for lightweight tasks"
+    },
+    "codestral-latest": {
+      "input": 0.3,
+      "output": 0.9,
+      "description": "Cutting-edge generative model for code"
+    },
+    "pixtral-large-latest": {
+      "input": 2.0,
+      "output": 6.0,
+      "description": "Frontier-class multimodal model"
+    },
+    "pixtral-12b-2409": {
+      "input": 0.15,
+      "output": 0.15,
+      "description": "Multimodal model for vision tasks"
+    },
+    "ministral-3b-latest": {
+      "input": 0.04,
+      "output": 0.04,
+      "description": "Edge model for on-device inference"
+    },
+    "ministral-8b-latest": {
+      "input": 0.1,
+      "output": 0.1,
+      "description": "Edge model for low-latency workloads"
+    },
+    "mistral-ocr-latest": {
+      "input": 2.0,
+      "output": 6.0,
+      "description": "OCR model for text extraction"
+    },
+    "voxtral-mini-latest": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Audio transcription (pricing per minute)"
+    }
+  },
+  "features": {
+    "agentsAPI": {
+      "enabled": true,
+      "connectors": ["web_search", "web_search_premium", "image_generation", "code_interpreter"]
+    },
+    "codestral": {
+      "enabled": true,
+      "fillInMiddle": true
+    },
+    "voxtral": {
+      "enabled": true,
+      "transcription": true
+    },
+    "mistralOCR": {
+      "enabled": true,
+      "ocr": true
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Voxtral pricing is per minute of audio",
+    "Agents API features may have additional costs"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "description": {
+    "summary": "DeepSeek Coder är en mycket billig kodgenereringshjälp AI med 128K kontext, dubbelt läge och kontextcachning.",
+    "detailed": "DeepSeek Coder erbjuder intelligent kodkomplettering, generering, granskning och förklaring med branschledande prissättning ($0.07/M cache-träff). Funktioner inkluderar FIM-stöd, 128K kontextfönster, dubbelt läge (tänkande/icke-tänkande), kontextcachning (10x kostnadsreduktion), off-peak-rabatter (50-75%) och OpenAI-kompatibelt API.",
+    "whenToUse": [
+      "Kostnadskänsliga applikationer som kräver högvolym kodgenerering",
+      "Projekt som behöver lång kontextförståelse (128K tokens)",
+      "Flerspråkiga kodprojekt",
+      "Applikationer som kräver kontextcachning för kostnadsoptimering"
+    ],
+    "whenNotToUse": [
+      "När maximal kodkvalitet är viktigare än kostnad",
+      "Projekt som kräver specialiserade domänspecifika modeller"
+    ],
+    "bestFor": [
+      "Högvolym kodgenerering",
+      "Kostnadsoptimerade AI-kodningsassistenter",
+      "Flerspråkig kodkomplettering",
+      "Långkontextkodsanalys"
+    ],
+    "worstFor": [
+      "Specialiserade domänspråk som inte finns i träningsdata",
+      "Realtidskrav med låg latens (använd lokala modeller)"
+    ],
+    "quickDecisionGuide": [
+      {
+        "question": "Behöver du mycket billig kodgenerering?",
+        "answer": "DeepSeek Coder är perfekt - $0.07/M cache-träff med 74% kostnadsreduktion"
+      },
+      {
+        "question": "Behöver du lång kontext för stora kodbaser?",
+        "answer": "128K kontextfönster hanterar stora filer och projekt"
+      },
+      {
+        "question": "Behöver du resonemang för komplexa problem?",
+        "answer": "Använd deepseek-reasoner-modellen för avancerat resonemang"
+      }
+    ],
+    "expectedResponseTime": "300-1000ms typiskt, beroende på kompletterings längd",
+    "costEstimatePerUse": "$0.0001-$0.001 per komplettering (med cachning)"
+  },
+  "strengths": {
+    "ultraLowCost": "Branschledande prissättning med kontextcachning",
+    "longContext": "128K token kontextfönster",
+    "dualMode": "Tänkande och icke-tänkande lägen",
+    "contextCaching": "10x kostnadsreduktion med inbyggd cachning",
+    "offPeakDiscounts": "50-75% rabatter under off-peak-timmar",
+    "multiLanguage": "13+ programmeringsspråk stöds",
+    "openaiCompatible": "Enkel migrering från OpenAI"
+  },
+  "limitations": {
+    "trainingCutoff": "Träningsdata cutoff oktober 2024",
+    "apiAvailability": "Kräver internetanslutning",
+    "latency": "Nätverkslatens jämfört med lokala modeller"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Snabb kodgenerering för allmänna användningsfall"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Avancerat resonemang för komplexa problem"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med FIM",
+    "codeGeneration": "Generera funktioner och klasser från beskrivningar",
+    "codeReview": "Automatiserad kodgranskning med förslag",
+    "codeExplanation": "Förklara kod på naturligt språk",
+    "contextCaching": "Inbyggd cachning för kostnadsreduktion",
+    "reasoning": "Exponerad resonemangsprocess",
+    "functionCalling": "OpenAI-kompatibelt funktionsanrop",
+    "jsonOutput": "Strukturerade JSON-svar"
+  }
+}

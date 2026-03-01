@@ -1,0 +1,109 @@
+{
+  "currency": "USD",
+  "tiers": {
+    "free": {
+      "name": "Self-Hosted (Free/Open Source)",
+      "minimumMonthly": 0,
+      "included": {
+        "software": "Free forever",
+        "features": "All features unlocked",
+        "support": "Community support"
+      },
+      "costs": {
+        "infrastructure": "Your hosting costs (AWS, GCP, Azure, on-premise)"
+      },
+      "features": [
+        "Full feature access",
+        "No vendor lock-in",
+        "Unlimited scale (infrastructure permitting)",
+        "Community support via Slack, GitHub"
+      ]
+    },
+    "sandbox": {
+      "name": "Sandbox (Free Trial)",
+      "minimumMonthly": 0,
+      "included": {
+        "duration": "14 days",
+        "purpose": "Learning and prototyping"
+      },
+      "limits": {
+        "autoExpires": "After 14 days",
+        "support": "Documentation only"
+      },
+      "features": ["Serverless instance", "Free for 14 days", "Auto-scaling", "Multi-cloud"]
+    },
+    "standard": {
+      "name": "Serverless Cloud (Standard)",
+      "minimumMonthly": 25,
+      "pricing": {
+        "dimensions": 0.095,
+        "dimensionsUnit": "per million vector dimensions",
+        "formula": "(objects × dimensions) / 1,000,000 × $0.095"
+      },
+      "features": [
+        "Pay-per-use pricing",
+        "Auto-scaling",
+        "Multi-cloud (AWS, GCP, Azure)",
+        "GraphQL + gRPC APIs",
+        "Hybrid search",
+        "Standard support"
+      ],
+      "examples": [
+        {
+          "description": "1M objects, 1536 dimensions (OpenAI embeddings)",
+          "calculation": "1,000,000 × 1536 / 1,000,000 × $0.095 = $145.92/month"
+        },
+        {
+          "description": "100K objects, 768 dimensions (smaller embeddings)",
+          "calculation": "100,000 × 768 / 1,000,000 × $0.095 = $7.30/month (min $25 applied)"
+        }
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise Cloud (Dedicated)",
+      "minimumAnnual": 10000,
+      "pricing": {
+        "type": "annual_contract",
+        "basedOn": "AI Units (AIUs)",
+        "contact": "sales"
+      },
+      "features": [
+        "Dedicated resources",
+        "99.95% uptime SLA",
+        "Premium support",
+        "Private endpoints",
+        "Multi-tenancy",
+        "Replication",
+        "Backups",
+        "Account manager"
+      ]
+    },
+    "byoc": {
+      "name": "Bring Your Own Cloud (BYOC)",
+      "pricing": {
+        "type": "custom",
+        "contact": "sales"
+      },
+      "features": [
+        "Managed in your AWS/GCP/Azure",
+        "Data residency control",
+        "Security compliance",
+        "Weaviate manages everything",
+        "Premium support"
+      ],
+      "costs": {
+        "infrastructure": "You pay cloud provider directly",
+        "management": "Weaviate management fee (contact sales)"
+      }
+    }
+  },
+  "notes": [
+    "Self-hosted: Free software, you pay for infrastructure",
+    "Sandbox: Free 14-day trial for learning",
+    "Serverless: $0.095 per million dimensions, min $25/month",
+    "Enterprise: Starts ~$10,000/year, annual commitment",
+    "BYOC: Custom pricing, best of managed + your cloud",
+    "No charge for queries or writes (unlike Pinecone)",
+    "Pricing based on storage (vector dimensions stored)"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "provider": {
+    "name": "Soundverse AI",
+    "description": "AI-powered music generation platform"
+  },
+  "models": {
+    "soundverse-v1": {
+      "name": "Soundverse V1",
+      "description": "Advanced AI music generation with text-to-music capabilities"
+    }
+  },
+  "features": {
+    "textToMusic": "Text-to-Music Generation",
+    "tempoControl": "Tempo/BPM Control",
+    "durationControl": "Duration Control",
+    "genreSelection": "Genre Selection (20+ genres)",
+    "moodControl": "Mood Control",
+    "licensingOptions": "Flexible Licensing Options",
+    "formatSupport": "Multiple Audio Formats (MP3, WAV, OGG)",
+    "synchronousGeneration": "Direct Audio Return",
+    "commercialUse": "Commercial Use Rights",
+    "multiLanguage": "Multi-language Prompt Support"
+  },
+  "pricing": {
+    "starter": {
+      "name": "Starter",
+      "description": "Perfect for individual creators"
+    },
+    "growth": {
+      "name": "Growth",
+      "description": "For growing teams and businesses"
+    },
+    "scale": {
+      "name": "Scale",
+      "description": "Enterprise-grade solution"
+    }
+  },
+  "genres": {
+    "Pop": "Pop",
+    "Rock": "Rock",
+    "Hip-Hop": "Hip-Hop",
+    "Electronic": "Electronic",
+    "Classical": "Classical",
+    "Jazz": "Jazz",
+    "Country": "Country",
+    "R&B": "R&B",
+    "Metal": "Metal",
+    "Folk": "Folk",
+    "Blues": "Blues",
+    "Reggae": "Reggae",
+    "Funk": "Funk",
+    "Soul": "Soul",
+    "Disco": "Disco",
+    "House": "House",
+    "Techno": "Techno",
+    "Trance": "Trance",
+    "Ambient": "Ambient",
+    "Indie": "Indie",
+    "Lo-Fi": "Lo-Fi",
+    "Orchestral": "Orchestral"
+  },
+  "licenseTypes": {
+    "royalty-free": "Royalty-Free",
+    "sample": "Sample License",
+    "distribution": "Distribution License",
+    "sync": "Sync License",
+    "full-ownership": "Full Ownership"
+  }
+}

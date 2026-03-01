@@ -1,0 +1,71 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion powered by distilled reasoning capabilities"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language with reasoning"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with chain-of-thought reasoning for deep analysis"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality with step-by-step reasoning traces"
+  },
+  "chainOfThought": {
+    "supported": true,
+    "description": "Built-in chain-of-thought reasoning with <think> tokens for transparent problem solving"
+  },
+  "instructionTuned": {
+    "supported": true,
+    "description": "Instruction-tuned via knowledge distillation from DeepSeek-R1 for superior code understanding"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 13+ programming languages",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses including reasoning traces"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "128K token context window for understanding large codebases",
+    "contextWindow": 131072
+  },
+  "openAICompatible": {
+    "supported": true,
+    "description": "OpenAI-compatible API endpoint for easy integration"
+  },
+  "functionCalling": {
+    "supported": true,
+    "description": "Function calling support for tool-augmented code generation"
+  },
+  "multipleModelSizes": {
+    "supported": true,
+    "description": "Available in 1.5B, 7B, 14B, 32B, and 70B parameter sizes",
+    "sizes": ["1.5B", "7B", "14B", "32B", "70B"]
+  },
+  "competitiveProgramming": {
+    "supported": true,
+    "description": "Strong competitive programming capabilities with CodeForces 1691 rating on 70B model"
+  }
+}

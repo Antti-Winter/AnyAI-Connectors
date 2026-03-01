@@ -1,0 +1,91 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://sightengine.com/docs",
+  "models": [
+    {
+      "id": "nudity-2.1",
+      "name": "Nudity Detection 2.1",
+      "description": "Advanced nudity and sexual content detection",
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "sexual": true,
+        "sexual/minors": false
+      },
+      "responseTime": "< 500ms",
+      "pricing": {
+        "perRequest": 0.0035
+      }
+    },
+    {
+      "id": "text-content",
+      "name": "Text Moderation ML",
+      "description": "Machine learning-based text content moderation",
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "hate": true,
+        "harassment": true,
+        "self-harm": true,
+        "violence": true
+      },
+      "responseTime": "< 300ms",
+      "pricing": {
+        "perRequest": 0.001
+      }
+    },
+    {
+      "id": "weapon",
+      "name": "Weapon Detection",
+      "description": "Detect weapons in images and videos",
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "violence": true
+      },
+      "responseTime": "< 500ms",
+      "pricing": {
+        "perRequest": 0.0035
+      }
+    },
+    {
+      "id": "gore-2.0",
+      "name": "Gore Detection 2.0",
+      "description": "Detect graphic violence and gore content",
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "violence/graphic": true
+      },
+      "responseTime": "< 500ms",
+      "pricing": {
+        "perRequest": 0.0035
+      }
+    },
+    {
+      "id": "offensive",
+      "name": "Offensive Content Detection",
+      "description": "Detect offensive gestures and content",
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "harassment": true,
+        "hate": true
+      },
+      "responseTime": "< 500ms",
+      "pricing": {
+        "perRequest": 0.0035
+      }
+    },
+    {
+      "id": "self-harm",
+      "name": "Self-Harm Detection",
+      "description": "Detect self-harm related content",
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "self-harm": true,
+        "self-harm/intent": true,
+        "self-harm/instructions": true
+      },
+      "responseTime": "< 300ms",
+      "pricing": {
+        "perRequest": 0.001
+      }
+    }
+  ]
+}

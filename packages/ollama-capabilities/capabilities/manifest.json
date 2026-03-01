@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "Ollama",
+    "version": "1.0.0",
+    "apiVersion": "0.5.14"
+  },
+  "modalities": ["text", "image", "embeddings"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-15T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://ollama.com",
+    "documentation": "https://github.com/ollama/ollama/blob/main/docs/api.md",
+    "apiDocs": "https://github.com/ollama/ollama/blob/main/docs/api.md"
+  },
+  "authentication": {
+    "type": "none",
+    "description": "No API key required. Ollama runs locally."
+  },
+  "rateLimits": {
+    "note": "No rate limits - runs locally on your machine"
+  }
+}

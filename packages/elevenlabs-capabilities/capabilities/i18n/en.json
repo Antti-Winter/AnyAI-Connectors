@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "ElevenLabs",
+    "description": "High-quality text-to-speech provider with voice cloning and ultra-low latency"
+  },
+  "models": {
+    "eleven_turbo_v2_5": {
+      "name": "Turbo v2.5",
+      "description": "Ultra-low latency model optimized for real-time applications (<75ms)"
+    },
+    "eleven_flash_v2_5": {
+      "name": "Flash v2.5",
+      "description": "Balanced speed and quality model for general-purpose TTS"
+    },
+    "eleven_multilingual_v2": {
+      "name": "Multilingual v2",
+      "description": "Highest quality model supporting 70+ languages with natural-sounding voices"
+    }
+  },
+  "features": {
+    "streaming": "Real-time audio streaming",
+    "voiceCloning": "Voice cloning (instant and professional)",
+    "emotionControl": "Fine-tune voice emotion and expression",
+    "ssml": "SSML support for advanced speech control",
+    "multilingualSupport": "70+ languages supported",
+    "lowLatency": "Ultra-low latency (<75ms with Turbo)",
+    "multipleFormats": "MP3, WAV, OGG formats",
+    "customSampleRate": "Configurable sample rates",
+    "speakerBoost": "Speaker boost for clarity",
+    "languageFiltering": "Filter voices by language"
+  }
+}

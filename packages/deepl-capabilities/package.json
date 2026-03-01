@@ -1,0 +1,41 @@
+{
+  "name": "@anyai/deepl-capabilities",
+  "version": "1.0.0",
+  "description": "DeepL provider capabilities for AnyAI",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "capabilities"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "@vitest/coverage-v8": "^1.6.1",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "anyai",
+    "deepl",
+    "translation",
+    "capabilities",
+    "ai"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT"
+}

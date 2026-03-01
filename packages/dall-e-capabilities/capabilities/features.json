@@ -1,0 +1,80 @@
+{
+  "textToImage": {
+    "supported": true,
+    "description": "Generate images from text prompts",
+    "models": ["dall-e-3", "dall-e-2", "gpt-image-1"],
+    "maxPromptLength": {
+      "dall-e-3": 4000,
+      "dall-e-2": 1000,
+      "gpt-image-1": 4000
+    }
+  },
+  "imageEditing": {
+    "supported": true,
+    "description": "Edit existing images using masks",
+    "models": ["dall-e-2", "gpt-image-1"],
+    "requiresMask": true
+  },
+  "inpainting": {
+    "supported": true,
+    "description": "Fill in masked areas of images based on prompts",
+    "models": ["dall-e-2", "gpt-image-1"],
+    "maskSupport": "alpha channel or separate mask image"
+  },
+  "textRendering": {
+    "supported": true,
+    "description": "Accurate text rendering within generated images",
+    "models": ["gpt-image-1"]
+  },
+  "hdQuality": {
+    "supported": true,
+    "description": "High-definition image generation",
+    "models": ["dall-e-3", "gpt-image-1"],
+    "qualityOptions": {
+      "dall-e-3": ["standard", "hd"],
+      "gpt-image-1": ["low", "medium", "high"]
+    }
+  },
+  "styles": {
+    "supported": true,
+    "description": "Image style options",
+    "models": ["dall-e-3"],
+    "options": ["natural", "vivid"],
+    "natural": "More natural, less hyper-real looking images",
+    "vivid": "More hyper-real and dramatic images"
+  },
+  "sizes": {
+    "supported": true,
+    "description": "Multiple output resolutions",
+    "dall-e-3": ["1024x1024", "1024x1792", "1792x1024"],
+    "dall-e-2": ["256x256", "512x512", "1024x1024"],
+    "gpt-image-1": ["256x256", "512x512", "1024x1024"],
+    "landscapeSupport": true,
+    "portraitSupport": true
+  },
+  "formats": {
+    "supported": true,
+    "description": "Supported output formats",
+    "formats": ["png"],
+    "responseFormats": ["url", "base64"]
+  },
+  "batchGeneration": {
+    "supported": true,
+    "description": "Generate multiple images per request",
+    "dall-e-3": 1,
+    "dall-e-2": 10,
+    "gpt-image-1": 10
+  },
+  "revisedPrompts": {
+    "supported": true,
+    "description": "Receive optimized version of prompt used by DALL-E 3",
+    "models": ["dall-e-3"],
+    "automatic": true
+  },
+  "safetyFilters": {
+    "supported": true,
+    "description": "Content moderation and safety checks",
+    "c2paMetadata": true,
+    "contentFiltering": true
+  }
+}

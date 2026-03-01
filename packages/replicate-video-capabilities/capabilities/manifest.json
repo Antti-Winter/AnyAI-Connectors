@@ -1,0 +1,11 @@
+{
+  "provider": { "name": "Replicate Video", "version": "1.0.0", "apiVersion": "v1" },
+  "modalities": ["video", "videogen"],
+  "supportedLanguages": ["en", "fi", "sv"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-25T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://replicate.com",
+    "documentation": "https://replicate.com/docs"
+  }
+}

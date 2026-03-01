@@ -1,0 +1,15 @@
+{
+  "provider": {
+    "name": "Google Veo",
+    "description": "Elokuvamainen teksti-video Google DeepMindilta"
+  },
+  "models": {
+    "veo-001": { "name": "Veo 1.0", "description": "Korkealaatuinen teksti-video jopa 60 sekuntia" }
+  },
+  "features": {
+    "textToVideo": "Teksti-video-generointi",
+    "highResolution": "Korkea resoluutio",
+    "cinematicQuality": "Elokuvamainen laatu",
+    "longVideos": "Pitkät videot"
+  }
+}

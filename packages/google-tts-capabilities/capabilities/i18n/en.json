@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Google Cloud Text-to-Speech",
+    "description": "Google's neural text-to-speech service with 100+ voices and languages"
+  },
+  "models": {
+    "neural2": {
+      "name": "Neural2 Voices",
+      "description": "Latest high-quality neural voices with most natural and expressive speech",
+      "useCase": "General-purpose TTS, conversational AI, content creation, accessibility"
+    },
+    "wavenet": {
+      "name": "WaveNet Voices",
+      "description": "High-quality neural voices powered by DeepMind's WaveNet technology",
+      "useCase": "Premium applications, voice assistants, audio content"
+    },
+    "standard": {
+      "name": "Standard Voices",
+      "description": "Standard-quality voices for basic text-to-speech needs",
+      "useCase": "Cost-effective TTS, notifications, announcements"
+    },
+    "studio": {
+      "name": "Studio Voices",
+      "description": "Premium voices optimized for long-form content like audiobooks",
+      "useCase": "Audiobooks, podcasts, long-form narration"
+    }
+  },
+  "features": {
+    "ssml": "Advanced SSML support for prosody and pronunciation",
+    "multilingualSupport": "100+ languages and locales",
+    "audioProfiles": "Audio profiles for different playback scenarios",
+    "voiceEffects": "Voice effects and transformations",
+    "customPronunciation": "Custom pronunciation with phonemes and IPA",
+    "timepoint": "Word-level timing information",
+    "audioFormats": "Multiple audio formats (WAV, MP3, OGG)",
+    "customSampleRates": "Flexible sample rates (8-48kHz)"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "lastUpdated": "2025-01-28T00:00:00Z",
+  "source": "https://api-docs.deepseek.com",
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "description": "Fast, non-thinking mode for code completion and generation",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "contextCaching": true,
+        "functionCalling": true,
+        "jsonOutput": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.27,
+        "outputTokenPrice": 1.1,
+        "unit": "1M tokens",
+        "cachedInputTokenPrice": 0.07
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "deepseek-reasoner",
+      "name": "DeepSeek Reasoner",
+      "description": "Thinking mode with exposed reasoning process for complex code problems",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "reasoning": true,
+        "contextCaching": true,
+        "functionCalling": true,
+        "jsonOutput": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.55,
+        "outputTokenPrice": 2.19,
+        "unit": "1M tokens",
+        "cachedInputTokenPrice": 0.14
+      },
+      "trainingDataCutoff": "2024-10"
+    }
+  ]
+}

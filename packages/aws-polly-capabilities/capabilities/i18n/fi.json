@@ -1,0 +1,40 @@
+{
+  "provider": {
+    "name": "AWS Polly",
+    "description": "Amazonin neuraalinen teksti puheeksi -palvelu yli 100 äänellä 40+ kielellä"
+  },
+  "models": {
+    "neural": {
+      "name": "Neuraaliset äänet",
+      "description": "Laadukkaat neuraaliset TTS-äänet luonnollisella intonaatiolla ja ilmeikkäällä puheella",
+      "useCase": "Yleiskäyttöinen TTS, keskustelutekoäly, sisällöntuotanto, esteettömyys, ääniassistentit"
+    },
+    "standard": {
+      "name": "Perusäänet",
+      "description": "Klassiset ketjutetut TTS-äänet kustannustehokkaaseen puheen synteesiin",
+      "useCase": "Kustannustehokas TTS, ilmoitukset, kuulutukset, perussovellukset"
+    },
+    "longForm": {
+      "name": "Pitkämuotoiset äänet",
+      "description": "Optimoidut äänet pitkämuotoiselle sisällölle kuten äänikirjoille ja podcasteille",
+      "useCase": "Äänikirjat, podcastit, pitkämuotoinen kerronta, opetussisältö"
+    },
+    "generative": {
+      "name": "Generatiiviset äänet",
+      "description": "Edistyneet generatiiviset tekoälyäänet luonnollisimmalla ja inhimillisimmällä puheen laadulla",
+      "useCase": "Premium-sovellukset, keskustelutekoäly, asiakaspalvelu, virtuaaliassistentit"
+    }
+  },
+  "features": {
+    "ssml": "Täysi SSML-tuki prosodian, sävelkorkeuden ja ääntämisen hallintaan",
+    "multilingualSupport": "100+ ääntä 40+ kielellä",
+    "speechMarks": "Sanatason ajoitustiedot synkronoituun toistoon",
+    "lexicons": "Mukautetut ääntämisleksikonit erikoisterminologialle",
+    "prosodyControl": "Puhenopeuden, sävelkorkeuden ja äänenvoimakkuuden hallinta",
+    "audioFormats": "Useita äänimuotoja (MP3, OGG Vorbis, PCM)",
+    "customSampleRates": "Joustavat näytteenottotaajuudet (8-24kHz)",
+    "neuralVoices": "60 laadukasta neuraalista ääntä",
+    "generativeVoices": "26 edistynyttä generatiivista tekoälyääntä",
+    "longFormOptimized": "6 ääntä optimoitu pitkämuotoiselle sisällölle"
+  }
+}

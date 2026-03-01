@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "AWS Bedrock",
+    "description": "Pääsy useisiin perusmalleihin yritystason AWS-turvallisuudella"
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "vision": "Kuvien ymmärtäminen ja analyysi",
+    "video": "Videoiden ymmärtäminen",
+    "contextWindow": "Suuri konteksti-ikkuna jopa 300K tokeniin",
+    "batchInference": "Eräajo 50% alennuksella",
+    "guardrails": "AWS Bedrock Guardrails sisällön turvallisuudelle",
+    "enterpriseFeatures": "Yritysturvallisuus (VPC, IAM, CloudWatch)",
+    "modelCustomization": "Hienosäätö ja jatko-opetus",
+    "crossRegion": "Alueiden välinen päättely korkeaan saatavuuteen"
+  }
+}

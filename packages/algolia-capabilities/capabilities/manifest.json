@@ -1,0 +1,101 @@
+{
+  "provider": {
+    "name": "Algolia",
+    "version": "1.0.0",
+    "apiVersion": "v5"
+  },
+  "modalities": ["semantic-search", "keyword-search", "hybrid-search"],
+  "supportedLanguages": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "fi",
+    "sv",
+    "da",
+    "no",
+    "cs",
+    "hu",
+    "ro",
+    "tr",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "mr",
+    "gu",
+    "kn",
+    "ml",
+    "ur",
+    "fa",
+    "he",
+    "el",
+    "bg",
+    "uk",
+    "ca",
+    "sk",
+    "sl",
+    "hr",
+    "sr",
+    "lt",
+    "lv",
+    "et"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-10-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://www.algolia.com",
+    "documentation": "https://www.algolia.com/doc",
+    "apiDocs": "https://www.algolia.com/doc/api-reference/rest-api/",
+    "sdkDocs": "https://www.algolia.com/doc/libraries/javascript/v4/",
+    "github": "https://github.com/algolia/algoliasearch-client-javascript"
+  },
+  "authentication": {
+    "type": "api_key",
+    "required": true,
+    "description": "Requires Application ID and API Key (Admin Key for write operations, Search Key for read operations)"
+  },
+  "rateLimits": {
+    "build": {
+      "searches": "10,000 searches/month",
+      "records": "1 million records",
+      "description": "FREE tier"
+    },
+    "grow": {
+      "searches": "Pay-as-you-go ($0.50/1K searches after free tier)",
+      "records": "Pay-as-you-go ($0.40/1K records/month after 100K)",
+      "description": "Flexible pricing"
+    },
+    "elevate": {
+      "searches": "Custom limits based on annual contract",
+      "records": "Custom limits based on annual contract",
+      "description": "Enterprise with full NeuralSearch"
+    }
+  },
+  "features": {
+    "neuralSearch": true,
+    "neuralHashing": true,
+    "instantSearch": true,
+    "typoTolerance": true,
+    "faceting": true,
+    "multilingual": true,
+    "personalization": true,
+    "geoSearch": true,
+    "aiReranking": true,
+    "analytics": true,
+    "abTesting": true
+  }
+}

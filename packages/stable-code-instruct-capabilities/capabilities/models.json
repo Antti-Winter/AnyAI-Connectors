@@ -1,0 +1,30 @@
+{
+  "lastUpdated": "2026-02-27T00:00:00Z",
+  "source": "https://huggingface.co/stabilityai/stable-code-instruct-3b",
+  "models": [
+    {
+      "id": "stabilityai/stable-code-instruct-3b",
+      "name": "Stable Code Instruct 3B",
+      "description": "2.7B parameter instruction-tuned code model trained with DPO and SFT for high-accuracy code generation",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-01"
+    }
+  ]
+}

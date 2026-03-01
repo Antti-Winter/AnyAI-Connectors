@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "StarCoder",
+    "description": "Oppen kallkods kodgenereringsmodell fran BigCode-projektet (ServiceNow + Hugging Face), tillganglig i flera storlekar (3B-15.5B parametrar)"
+  },
+  "models": {
+    "bigcode/starcoder": {
+      "description": "Ursprungliga StarCoder med 15.5B parametrar och Multi-Query Attention - tranad pa The Stack v1 med 80+ sprak"
+    },
+    "bigcode/starcoder2-3b": {
+      "description": "Kompakt StarCoder2 med 3B parametrar - idealisk for kantdistribution och snabb kodkomplettering"
+    },
+    "bigcode/starcoder2-7b": {
+      "description": "Medelstor StarCoder2 med 7B parametrar - balanserad prestanda for allman kodgenerering"
+    },
+    "bigcode/starcoder2-15b": {
+      "description": "Flaggskepps StarCoder2 med 15B parametrar och Grouped Query Attention - tranad pa 4+ biljoner tokens fran The Stack v2"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med Fill-in-the-Middle (FIM) stod med specialtokens",
+    "codeGeneration": "Generera kompletta kodfunktioner och klasser fran naturligt sprak",
+    "codeReview": "Automatiserad kodgranskning med feldetektering och forslag",
+    "codeExplanation": "Natursprakliga forklaringar av kodens funktionalitet",
+    "fillInTheMiddle": "FIM-stod med StarCoder-specialtokens (<fim_prefix>, <fim_suffix>, <fim_middle>) for inline-komplettering",
+    "multiLanguageSupport": "Stod for 80+ programmeringssprak fran The Stack-datasetet",
+    "streaming": "Realtidsstromning av svar",
+    "contextWindow": "Upp till 16K tokens kontextfonster (8K StarCoder 1, 16K StarCoder2)",
+    "groupedQueryAttention": "Grouped Query Attention (GQA) i StarCoder2-modeller for forbattrad effektivitet",
+    "multiQueryAttention": "Multi-Query Attention (MQA) i StarCoder 1 for snabb inferens",
+    "multipleModelSizes": "Tillganglig i 3B, 7B, 15B och 15.5B parameterstorlekar"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "provider": {
+    "name": "Google Gemini",
+    "description": "Advanced AI models by Google DeepMind"
+  },
+  "models": {
+    "gemini-2.0-flash-exp": {
+      "name": "Gemini 2.0 Flash Experimental",
+      "description": "Next-generation multimodal model with advanced capabilities",
+      "useCase": "Cutting-edge multimodal tasks, video/audio understanding, experimental features"
+    },
+    "gemini-exp-1206": {
+      "name": "Gemini Experimental 1206",
+      "description": "Experimental model with advanced reasoning",
+      "useCase": "Complex reasoning, research, long-context tasks (2M tokens)"
+    },
+    "gemini-1.5-pro": {
+      "name": "Gemini 1.5 Pro",
+      "description": "Most capable model with 2M context window",
+      "useCase": "Complex tasks, long documents, multimodal understanding, research"
+    },
+    "gemini-1.5-flash": {
+      "name": "Gemini 1.5 Flash",
+      "description": "Fast and efficient model with large context",
+      "useCase": "General-purpose tasks, fast responses, cost-effective solutions"
+    },
+    "gemini-1.5-flash-8b": {
+      "name": "Gemini 1.5 Flash 8B",
+      "description": "Smallest and fastest model for high-volume tasks",
+      "useCase": "High-throughput applications, simple queries, bulk processing"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Native image understanding",
+    "video": "Native video understanding",
+    "audio": "Native audio understanding",
+    "contextWindow": "Up to 2M token context window",
+    "contextCaching": "Cache prefixes for 75% cost savings",
+    "nativeMultimodal": "True multimodal understanding",
+    "codeExecution": "Execute Python code for computation",
+    "jsonMode": "Force structured JSON output",
+    "safetySettings": "Configurable safety filters"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "textDetection": {
+    "supported": true,
+    "description": "Basic text detection and OCR",
+    "maxFileSize": 5242880,
+    "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"]
+  },
+  "tableExtraction": {
+    "supported": true,
+    "description": "Extract tables with rows and columns",
+    "maxTables": 15,
+    "cellLimit": 5000
+  },
+  "formExtraction": {
+    "supported": true,
+    "description": "Extract forms and key-value pairs",
+    "maxKeyValuePairs": 3000
+  },
+  "handwritingRecognition": {
+    "supported": true,
+    "description": "Recognize handwritten text",
+    "accuracy": "High",
+    "languages": ["en"]
+  },
+  "expenseAnalysis": {
+    "supported": true,
+    "description": "Analyze receipts and invoices",
+    "supportedDocuments": ["receipt", "invoice"],
+    "lineItemExtraction": true
+  },
+  "identityAnalysis": {
+    "supported": true,
+    "description": "Analyze identity documents",
+    "supportedDocuments": ["passport", "driver_license", "id_card"],
+    "fieldExtraction": true
+  },
+  "queries": {
+    "supported": true,
+    "description": "Answer natural language questions about documents",
+    "maxQueries": 15
+  },
+  "signatures": {
+    "supported": true,
+    "description": "Detect signatures in documents"
+  },
+  "asyncProcessing": {
+    "supported": true,
+    "description": "Process large documents asynchronously via S3",
+    "maxPages": 3000,
+    "formats": ["PDF"]
+  },
+  "multiPagePDF": {
+    "supported": true,
+    "description": "Process multi-page PDF documents",
+    "maxPages": 3000
+  },
+  "awsIntegration": {
+    "supported": true,
+    "description": "Native integration with AWS services (S3, Lambda, SQS, SNS)"
+  }
+}

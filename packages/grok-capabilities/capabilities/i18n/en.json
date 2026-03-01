@@ -1,0 +1,37 @@
+{
+  "provider": {
+    "name": "xAI Grok",
+    "description": "Advanced AI models by xAI with real-time search capabilities"
+  },
+  "models": {
+    "grok-4-fast-reasoning": {
+      "name": "Grok-4-Fast (Reasoning)",
+      "description": "Fastest Grok model with chain-of-thought reasoning",
+      "useCase": "Complex reasoning tasks requiring step-by-step analysis"
+    },
+    "grok-4-fast-non-reasoning": {
+      "name": "Grok-4-Fast (Non-Reasoning)",
+      "description": "Fastest Grok model without reasoning for quick responses",
+      "useCase": "Real-time applications, fast responses, simple queries"
+    },
+    "grok-4": {
+      "name": "Grok-4",
+      "description": "Flagship Grok model with enhanced reasoning",
+      "useCase": "Complex reasoning, long-context tasks, research"
+    },
+    "grok-3.5": {
+      "name": "Grok-3.5",
+      "description": "Balanced performance and cost",
+      "useCase": "General-purpose tasks, cost-effective solutions"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Native image understanding",
+    "contextWindow": "Up to 2M token context window",
+    "reasoning": "Enhanced reasoning capabilities",
+    "realTimeSearch": "Real-time X/web search integration",
+    "jsonMode": "Force structured JSON output"
+  }
+}

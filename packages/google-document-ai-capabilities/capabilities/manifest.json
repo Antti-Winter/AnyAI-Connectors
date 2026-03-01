@@ -1,0 +1,75 @@
+{
+  "provider": {
+    "name": "Google Document AI",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["documents"],
+  "supportedLanguages": [
+    "en",
+    "es",
+    "it",
+    "pt",
+    "fr",
+    "de",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "fi",
+    "sv",
+    "da",
+    "no",
+    "cs",
+    "hu",
+    "ro",
+    "tr",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "mr",
+    "gu",
+    "kn",
+    "ml",
+    "ur",
+    "fa",
+    "he",
+    "el",
+    "bg",
+    "uk"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-10-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://cloud.google.com/document-ai",
+    "documentation": "https://cloud.google.com/document-ai/docs",
+    "apiDocs": "https://cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processors/process"
+  },
+  "authentication": {
+    "type": "google_cloud_credentials",
+    "required": true,
+    "description": "Google Cloud Project ID and Service Account credentials"
+  },
+  "rateLimits": {
+    "onlineProcessing": {
+      "maxPagesPerRequest": 30,
+      "maxFileSizeMB": 40,
+      "customExtractorQuota": {
+        "flash": "15 pages/minute",
+        "pro": "30 pages/minute"
+      }
+    },
+    "batchProcessing": {
+      "maxPagesPerDocument": 3000,
+      "maxDocumentsPerBatch": 1000
+    }
+  }
+}

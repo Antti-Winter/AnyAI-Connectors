@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure Document Intelligence",
+    "description": "Microsoftin tekoälypohjainen dokumenttikäsittelypalvelu GPT-4o OCR:llä"
+  },
+  "models": {
+    "prebuilt-read": {
+      "name": "Lukumalli",
+      "description": "Optinen tekstintunnistus dokumenttien ja kuvien tekstin poimimiseen",
+      "useCase": "Tekstin poiminta, OCR, dokumenttien digitalisointi"
+    },
+    "prebuilt-layout": {
+      "name": "Asettelumalli",
+      "description": "Poimi teksti, taulukot, valintamerkit ja dokumenttirakenne",
+      "useCase": "Dokumenttianalyysi, taulukoiden poiminta, rakenteen tunnistus"
+    },
+    "prebuilt-invoice": {
+      "name": "Laskumalli",
+      "description": "Poimi keskeiset tiedot laskuista mukaan lukien toimittaja, asiakas, rivikohdat ja summat",
+      "useCase": "Laskujen käsittely, ostoreskontran automaatio, kulujen hallinta"
+    },
+    "prebuilt-receipt": {
+      "name": "Kuittimalli",
+      "description": "Poimi tapahtumatiedot kuiteista",
+      "useCase": "Kulujen seuranta, korvauskäsittely, taloudellisten tietojen säilytys"
+    },
+    "prebuilt-idDocument": {
+      "name": "Henkilötodistusmalli",
+      "description": "Poimi tiedot henkilöllisyystodistuksista kuten passeista, ajokorteista ja henkilökorteista",
+      "useCase": "Henkilöllisyyden todentaminen, KYC-vaatimustenmukaisuus, asiakkaiden perehdyttäminen"
+    },
+    "prebuilt-businessCard": {
+      "name": "Käyntikorttimalli",
+      "description": "Poimi yhteystiedot käyntikorteista",
+      "useCase": "Kontaktien hallinta, CRM-integraatio, verkostoituminen"
+    },
+    "prebuilt-contract": {
+      "name": "Sopimus malli",
+      "description": "Poimi keskeiset tiedot sopimuksista mukaan lukien osapuolet, päivämäärät ja ehdot",
+      "useCase": "Sopimusten hallinta, oikeudellisten asiakirjojen käsittely, vaatimustenmukaisuus"
+    }
+  },
+  "features": {
+    "ocrExtraction": "OCR-tekstin poiminta GPT-4o:lla ja Mistralilla",
+    "layoutAnalysis": "Dokumentin rakenteen ja asettelun analyysi",
+    "prebuiltModels": "Valmiiksi koulutetut mallit yleisille dokumenttityypeille",
+    "customModels": "Kouluta mukautettuja malleja 5+ dokumentilla",
+    "multiPageProcessing": "Käsittele monisivuisia dokumentteja (jopa 2000 sivua)",
+    "multiLanguage": "Tuki yli 100 kielelle",
+    "tables": "Taulukoiden poiminta rakenteella ja luotettavuudella",
+    "keyValuePairs": "Lomakekenttien poiminta",
+    "signatures": "Allekirjoitusten tunnistus",
+    "barcodes": "Viivakoodien ja QR-koodien tunnistus",
+    "containerDeployment": "Paikallinen käyttöönotto konttien kautta",
+    "batchProcessing": "Eräkäsittely suurille määrille",
+    "realTimeProcessing": "Reaaliaikainen synkroninen käsittely",
+    "documentClassification": "Automaattinen dokumenttityypin luokittelu",
+    "highResolution": "Käsittele korkearesoluutioisia dokumentteja jopa 50 Mt"
+  }
+}

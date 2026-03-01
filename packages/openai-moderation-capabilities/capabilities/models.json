@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "id": "omni-moderation-latest",
+      "name": "Omni Moderation Latest",
+      "description": "Latest multimodal moderation model based on GPT-4o",
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "multimodal": true,
+        "enhanced_accuracy": true,
+        "multilingual": true,
+        "additional_categories": true
+      },
+      "categories": [
+        "hate",
+        "hate/threatening",
+        "harassment",
+        "harassment/threatening",
+        "self-harm",
+        "self-harm/intent",
+        "self-harm/instructions",
+        "sexual",
+        "sexual/minors",
+        "violence",
+        "violence/graphic",
+        "illicit",
+        "illicit/violent"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "perRequest": 0.0
+      }
+    },
+    {
+      "id": "text-moderation-latest",
+      "name": "Text Moderation Latest",
+      "description": "Latest text-only moderation model",
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "multimodal": false,
+        "enhanced_accuracy": false,
+        "multilingual": true,
+        "additional_categories": false
+      },
+      "categories": [
+        "hate",
+        "hate/threatening",
+        "harassment",
+        "harassment/threatening",
+        "self-harm",
+        "self-harm/intent",
+        "self-harm/instructions",
+        "sexual",
+        "sexual/minors",
+        "violence",
+        "violence/graphic"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "perRequest": 0.0
+      }
+    },
+    {
+      "id": "text-moderation-stable",
+      "name": "Text Moderation Stable",
+      "description": "Stable text-only moderation model",
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "multimodal": false,
+        "enhanced_accuracy": false,
+        "multilingual": false,
+        "additional_categories": false
+      },
+      "categories": [
+        "hate",
+        "hate/threatening",
+        "harassment",
+        "harassment/threatening",
+        "self-harm",
+        "self-harm/intent",
+        "self-harm/instructions",
+        "sexual",
+        "sexual/minors",
+        "violence",
+        "violence/graphic"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "perRequest": 0.0
+      }
+    }
+  ]
+}

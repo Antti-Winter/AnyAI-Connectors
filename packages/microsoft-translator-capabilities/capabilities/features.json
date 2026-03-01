@@ -1,0 +1,24 @@
+{
+  "translation": {
+    "supported": true,
+    "supportedLanguagePairs": 18090,
+    "languages": 135,
+    "neuralMachineTranslation": true
+  },
+  "languageDetection": {
+    "supported": true,
+    "accuracy": 0.95
+  },
+  "formality": {
+    "supported": false
+  },
+  "contextAwareness": {
+    "supported": false
+  },
+  "glossary": {
+    "supported": true
+  },
+  "batchProcessing": {
+    "supported": false
+  }
+}

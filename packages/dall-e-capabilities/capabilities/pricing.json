@@ -1,0 +1,41 @@
+{
+  "currency": "USD",
+  "unit": "per image",
+  "models": {
+    "dall-e-3": {
+      "standard": {
+        "1024x1024": 0.04,
+        "1024x1792": 0.08,
+        "1792x1024": 0.08
+      },
+      "hd": {
+        "1024x1024": 0.08,
+        "1024x1792": 0.12,
+        "1792x1024": 0.12
+      },
+      "description": "High-quality image generation with HD support"
+    },
+    "dall-e-2": {
+      "standard": {
+        "256x256": 0.016,
+        "512x512": 0.018,
+        "1024x1024": 0.02
+      },
+      "description": "Cost-effective image generation and editing"
+    },
+    "gpt-image-1": {
+      "low": 0.01,
+      "medium": 0.04,
+      "high": 0.17,
+      "description": "Advanced image generation with text rendering and inpainting"
+    }
+  },
+  "notes": [
+    "Prices are per image generated",
+    "DALL-E 3 supports HD quality at 1.5-2x standard pricing",
+    "DALL-E 3 can only generate 1 image per request",
+    "DALL-E 2 and GPT-Image-1 can generate up to 10 images per request",
+    "GPT-Image-1 pricing varies by quality: low ($0.01), medium ($0.04), high ($0.17)",
+    "Image editing and inpainting are only available with DALL-E 2 and GPT-Image-1"
+  ]
+}

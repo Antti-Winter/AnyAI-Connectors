@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "OpenAI Moderation",
+    "description": "Multimodal innehållsmodering med GPT-4o"
+  },
+  "models": {
+    "omni-moderation-latest": {
+      "description": "Senaste multimodala modellen med förbättrad noggrannhet och ytterligare kategorier"
+    },
+    "text-moderation-latest": {
+      "description": "Senaste textbaserade modellen med flerspråkigt stöd"
+    },
+    "text-moderation-stable": {
+      "description": "Stabil textbaserad modell för konsekvent moderering"
+    }
+  },
+  "features": {
+    "multimodal": "Multimodal text- och bildmodering",
+    "textModeration": "Omfattande textinnehållsmodering",
+    "imageModeration": "AI-driven bildinnehållsmodering",
+    "multilingual": "42% förbättrad noggrannhet över 40+ språk",
+    "categories": "11 omfattande modereringskategorier",
+    "categoryScores": "Detaljerade förtroendepoäng för varje kategori",
+    "customThresholds": "Konfigurerbara tröskelvärden",
+    "realtime": "Snabb realtidsmodering",
+    "freeTier": "Gratis att använda med generösa hastighetsgränser"
+  }
+}

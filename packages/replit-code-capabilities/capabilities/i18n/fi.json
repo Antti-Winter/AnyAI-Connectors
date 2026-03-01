@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "name": "ReplitCode",
+    "description": "Tehokas koodintuotantomalli Replitilta GQA-arkkitehtuurilla ja laajalla kielituella"
+  },
+  "description": {
+    "summary": "Replit Code v1.5 3B on 3.3B parametrin kooditäydennysmalli, joka on koulutettu 1 biljoonalla tokenilla 30 ohjelmointikielellä",
+    "detailed": "Replit Code käyttää MPT-arkkitehtuuria Grouped Query Attention (GQA) -mekanismilla ja ALiBi-positiokoodauksella. Malli on suunniteltu nopeaan päättelyyn kuluttajalaitteilla.",
+    "whenToUse": "Käytä Replit Codea kun tarvitset nopeaa kooditäydennystä useilla ohjelmointikielillä paikallisella laitteella",
+    "whenNotToUse": "Älä käytä monimutkaisiin instruktiopohjaisiin tehtäviin tai FIM-täydennyksiin",
+    "bestFor": "Nopea kooditäydennys, paikallinen käyttöönotto, monikielinen koodigenerointi",
+    "worstFor": "Instruktiopohjaiset tehtävät, FIM-täydennykset, suuret kontekstivaatimukset",
+    "quickDecisionGuide": "Valitse Replit Code kun tarvitset nopeaa kooditäydennystä Apache-2.0 lisenssillä",
+    "expectedResponseTime": "1-3 sekuntia kompaktin koon ansiosta",
+    "costEstimatePerUse": "Ilmainen paikallisessa käytössä (Apache-2.0)"
+  },
+  "strengths": {
+    "gqaArchitecture": "GQA-arkkitehtuuri nopeaan päättelyyn",
+    "broadLanguageSupport": "30 ohjelmointikielen tuki",
+    "compactSize": "Kompakti 3.3B parametrin malli",
+    "apacheLicense": "Apache-2.0 lisenssi kaupalliseen käyttöön",
+    "flashAttention": "Flash Attention -tuki optimoidulle GPU-päättelylle",
+    "alibi": "ALiBi-positiokoodaus muuttuvapituisille konteksteille"
+  },
+  "limitations": {
+    "noInstructionTuning": "Ei instruktioviritystä - vain täydennys-pohjainen",
+    "noFIM": "Ei FIM-tukea (Fill-in-the-Middle)",
+    "contextWindow": "Rajoitettu 4K tokenin konteksti-ikkuna",
+    "archived": "ReplitLM-repositorio arkistoitu helmikuussa 2025"
+  },
+  "models": {
+    "replit/replit-code-v1_5-3b": {
+      "name": "Replit Code v1.5 3B",
+      "description": "3.3B parametrin kooditäydennysmalli GQA:lla, koulutettu 1T tokenilla 30 ohjelmointikielellä"
+    },
+    "replit/replit-code-v1-3b": {
+      "name": "Replit Code v1 3B",
+      "description": "2.7B parametrin kooditäydennysmalli, v1.5:n edeltäjä, koulutettu 525B tokenilla"
+    }
+  },
+  "features": {
+    "codeCompletion": "Tarkka vasemmalta-oikealle kooditäydennys",
+    "codeGeneration": "Koodigenerointi kontekstista ja kommenteista",
+    "codeReview": "Koodikatselmointi täydennyspohjaisia kehottoja käyttäen",
+    "codeExplanation": "Koodin selittäminen täydennyspohjaisesti",
+    "groupedQueryAttention": "GQA 24 kyselypäällä ja 8 KV-päällä tehokkaaseen päättelyyn",
+    "alibiPositions": "ALiBi-positiokoodaus muuttuvapituisille konteksteille",
+    "flashAttention": "Flash Attention -tuki Triton-ytimillä",
+    "multiLanguageSupport": "Tuki 30 ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "contextWindow": "4K tokenin konteksti-ikkuna",
+    "localDeployment": "Kompakti malli paikalliseen ja reunalaskentaan",
+    "customizableParameters": "Säädettävä lämpötila, top_p, top_k ja tokenimäärä",
+    "apacheLicense": "Apache-2.0 lisenssi kaupalliseen käyttöön"
+  }
+}

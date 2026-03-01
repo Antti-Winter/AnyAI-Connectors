@@ -1,0 +1,188 @@
+{
+  "lastUpdated": "2025-01-20T00:00:00Z",
+  "source": "https://replicate.com/collections/language-models",
+  "models": [
+    {
+      "id": "deepseek-ai/deepseek-r1",
+      "name": "DeepSeek R1",
+      "description": "A reasoning model trained with reinforcement learning",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.14,
+        "outputTokenPrice": 1.1,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "meta/meta-llama-3.1-405b-instruct",
+      "name": "Meta Llama 3.1 405B Instruct",
+      "description": "Meta's flagship 405 billion parameter language model, fine-tuned for chat",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.95,
+        "outputTokenPrice": 0.95,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "openai/gpt-5",
+      "name": "GPT-5",
+      "description": "OpenAI's new model excelling at coding, writing, and reasoning",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 12.0,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "anthropic/claude-4-sonnet",
+      "name": "Claude 4 Sonnet",
+      "description": "Delivers superior coding and reasoning while responding precisely",
+      "contextWindow": 200000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "ibm-granite/granite-3.3-8b-instruct",
+      "name": "Granite 3.3 8B Instruct",
+      "description": "8-billion parameter model with 128K context length",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.05,
+        "outputTokenPrice": 0.15,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k2-instruct",
+      "name": "Kimi K2 Instruct",
+      "description": "Achieves exceptional performance across knowledge, reasoning, and coding",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.2,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "anthropic/claude-3.7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "description": "First hybrid reasoning model on the market",
+      "contextWindow": 200000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "openai/gpt-5-mini",
+      "name": "GPT-5 Mini",
+      "description": "Faster version of OpenAI's flagship GPT-5 model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.6,
+        "outputTokenPrice": 2.4,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "openai/gpt-5-nano",
+      "name": "GPT-5 Nano",
+      "description": "Fastest, most cost-effective GPT-5 model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "name": "GPT-4.1",
+      "description": "OpenAI's Flagship GPT model for complex tasks",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 12.0,
+        "unit": "1M tokens"
+      }
+    }
+  ]
+}

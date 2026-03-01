@@ -1,0 +1,76 @@
+{
+  "description": {
+    "summary": "DeepSeek Coder is an ultra-low cost code generation AI with 128K context, dual-mode operation, and context caching.",
+    "detailed": "DeepSeek Coder provides intelligent code completion, generation, review, and explanation with industry-leading pricing ($0.07/M cache hit). Features include FIM support, 128K context window, dual-mode (thinking/non-thinking), context caching (10x cost reduction), off-peak discounts (50-75%), and OpenAI-compatible API.",
+    "whenToUse": [
+      "Cost-sensitive applications requiring high-volume code generation",
+      "Projects needing long context understanding (128K tokens)",
+      "Multi-language code projects",
+      "Applications requiring context caching for cost optimization"
+    ],
+    "whenNotToUse": [
+      "When maximum code quality is more important than cost",
+      "Projects requiring specialized domain-specific models"
+    ],
+    "bestFor": [
+      "High-volume code generation",
+      "Cost-optimized AI coding assistants",
+      "Multi-language code completion",
+      "Long-context code analysis"
+    ],
+    "worstFor": [
+      "Specialized domain languages not in training data",
+      "Real-time low-latency requirements (use local models)"
+    ],
+    "quickDecisionGuide": [
+      {
+        "question": "Need ultra-low cost code generation?",
+        "answer": "DeepSeek Coder is perfect - $0.07/M cache hit with 74% cost reduction"
+      },
+      {
+        "question": "Need long context for large codebases?",
+        "answer": "128K context window handles large files and projects"
+      },
+      {
+        "question": "Need reasoning for complex problems?",
+        "answer": "Use deepseek-reasoner model for advanced reasoning"
+      }
+    ],
+    "expectedResponseTime": "300-1000ms typical, depends on completion length",
+    "costEstimatePerUse": "$0.0001-$0.001 per completion (with caching)"
+  },
+  "strengths": {
+    "ultraLowCost": "Industry-leading pricing with context caching",
+    "longContext": "128K token context window",
+    "dualMode": "Thinking and non-thinking modes",
+    "contextCaching": "10x cost reduction with built-in caching",
+    "offPeakDiscounts": "50-75% discounts during off-peak hours",
+    "multiLanguage": "13+ programming languages supported",
+    "openaiCompatible": "Easy migration from OpenAI"
+  },
+  "limitations": {
+    "trainingCutoff": "Training data cutoff October 2024",
+    "apiAvailability": "Requires internet connection",
+    "latency": "Network latency compared to local models"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Fast code generation for general use cases"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Advanced reasoning for complex problems"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion with FIM",
+    "codeGeneration": "Generate functions and classes from descriptions",
+    "codeReview": "Automated code review with suggestions",
+    "codeExplanation": "Explain code in natural language",
+    "contextCaching": "Built-in caching for cost reduction",
+    "reasoning": "Exposed reasoning process",
+    "functionCalling": "OpenAI-compatible function calling",
+    "jsonOutput": "Structured JSON responses"
+  }
+}

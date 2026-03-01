@@ -1,0 +1,16 @@
+{
+  "currency": "USD",
+  "unit": "per request",
+  "models": {
+    "v3-visual-moderation": {
+      "perRequest": 0.0,
+      "description": "Free for V3 Playground (100 req/day limit)"
+    }
+  },
+  "notes": [
+    "V3 Playground is free with 100 requests/day limit",
+    "V2 Enterprise requires custom pricing and sales contact",
+    "Response time < 200ms for image moderation",
+    "Response time < 10s for 30-second video moderation"
+  ]
+}

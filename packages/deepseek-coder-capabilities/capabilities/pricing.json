@@ -1,0 +1,37 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "deepseek-chat": {
+      "input": 0.27,
+      "output": 1.1,
+      "cachedInput": 0.07,
+      "description": "Fast code generation with context caching (10x cost reduction)"
+    },
+    "deepseek-reasoner": {
+      "input": 0.55,
+      "output": 2.19,
+      "cachedInput": 0.14,
+      "description": "Advanced reasoning for complex code problems"
+    }
+  },
+  "features": {
+    "contextCaching": {
+      "enabled": true,
+      "cacheHitDiscount": 0.74,
+      "description": "Up to 74% cost reduction with context caching"
+    },
+    "offPeakDiscount": {
+      "enabled": true,
+      "discountPercentage": "50-75%",
+      "timeWindow": "16:30-00:30 UTC",
+      "description": "Off-peak discounts during specified hours"
+    }
+  },
+  "notes": [
+    "Prices shown are for cache miss",
+    "Cache hit prices are significantly lower (cachedInput)",
+    "Context caching provides up to 10x cost reduction",
+    "Off-peak discounts: 50-75% during 16:30-00:30 UTC"
+  ]
+}

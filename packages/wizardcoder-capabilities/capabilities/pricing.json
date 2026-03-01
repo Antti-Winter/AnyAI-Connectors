@@ -1,0 +1,33 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "WizardLM/WizardCoder-15B-V1.0": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "WizardLM/WizardCoder-Python-34B-V1.0": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "WizardLM/WizardCoder-33B-V1.1": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "features": {
+    "freeTier": {
+      "enabled": true,
+      "description": "Free inference via Hugging Face Inference API with rate limits"
+    }
+  },
+  "notes": [
+    "All models are free via Hugging Face Inference API (rate-limited)",
+    "Self-hosting available for unlimited usage",
+    "Hugging Face PRO subscription provides higher rate limits",
+    "Commercial use allowed under applicable model licenses"
+  ]
+}

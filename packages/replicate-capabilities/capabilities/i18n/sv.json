@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "Replicate",
+    "description": "Kör AI-modeller med öppen källkod i molnet"
+  },
+  "models": {
+    "deepseek-ai/deepseek-r1": {
+      "name": "DeepSeek R1",
+      "description": "Resonemangsmodell tränad med förstärkningsinlärning"
+    },
+    "meta/meta-llama-3.1-405b-instruct": {
+      "name": "Meta Llama 3.1 405B",
+      "description": "Metas flaggskeppsmodell med 405 miljarder parametrar"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "multiModel": "Tillgång till över 10 000 modeller med öppen källkod",
+    "serverlessInference": "Autoskalande serverlös inferens"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "currency": "FREE",
+  "unit": "1M tokens",
+  "models": {
+    "llama3.1:8b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "llama3.1:70b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "llama3.1:405b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "llama3.2-vision:11b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "deepseek-r1:7b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "deepseek-r1:70b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "qwen3:8b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "mistral:7b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "phi4:14b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    },
+    "nomic-embed-text": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free local execution - no API costs"
+    }
+  },
+  "features": {
+    "localExecution": {
+      "enabled": true,
+      "description": "Run models locally with zero API costs",
+      "hardwareRequirements": {
+        "7B": "8GB RAM minimum, 16GB recommended",
+        "13B": "16GB RAM minimum, 32GB recommended",
+        "70B": "64GB RAM minimum",
+        "405B": "256GB RAM minimum"
+      }
+    },
+    "privacy": {
+      "enabled": true,
+      "description": "Complete privacy - all data stays on your machine"
+    },
+    "offline": {
+      "enabled": true,
+      "description": "Works completely offline after model download"
+    }
+  },
+  "notes": [
+    "Ollama provides completely free local LLM execution",
+    "No API costs, rate limits, or usage tracking",
+    "Models run on your own hardware",
+    "Costs are limited to electricity and hardware",
+    "Larger models require more RAM and processing power"
+  ]
+}

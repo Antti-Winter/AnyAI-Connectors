@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "OpenAI TTS",
+    "description": "Laadukas tekstistä puheeksi -palvelu OpenAI:lta"
+  },
+  "models": {
+    "tts-1": {
+      "name": "TTS-1",
+      "description": "Standardilaatuinen malli optimoitu nopeuteen",
+      "useCase": "Nopea puheen synteesi chatboteille ja sovelluksille"
+    },
+    "tts-1-hd": {
+      "name": "TTS-1-HD",
+      "description": "Teräväpiirtolaatuinen malli",
+      "useCase": "Korkealaatuinen ääni podcasteille ja äänikirjoille"
+    },
+    "gpt-4o-mini-tts": {
+      "name": "GPT-4o Mini TTS",
+      "description": "Edistynyt malli tunteiden hallinnalla",
+      "useCase": "Ilmeikäs puhe emotionaalisilla vivahteilla"
+    }
+  },
+  "voices": {
+    "alloy": "Monipuolinen ja tasapainoinen ääni",
+    "echo": "Selkeä ja artikuloitu miehen ääni",
+    "fable": "Ilmeikäs ja mukaansatempaava ääni",
+    "onyx": "Syvä ja arvovaltainen miehen ääni",
+    "nova": "Lämmin ja ystävällinen naisen ääni",
+    "shimmer": "Kirkas ja selkeä naisen ääni"
+  },
+  "features": {
+    "speedControl": "Säädettävä puhenopeus (0.25x - 4.0x)",
+    "emotionControl": "Tunnetägit ilmeikkääseen puheeseen",
+    "voiceSelection": "Kuusi laadukasta ääntä",
+    "audioFormats": "Useita ääniformaatteja",
+    "multilingualSupport": "Tuki 15+ kielelle"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "provider": {
+    "name": "Suno AI",
+    "description": "Edistynyt tekoälymusiikin generointi realistisilla lauluäänillä"
+  },
+  "models": {
+    "chirp-v5": {
+      "name": "Suno V5",
+      "description": "Uusin malli parannettulla laadulla, sävyvariaatioilla ja luovilla lähestymistavoilla",
+      "useCase": "Korkealaatuinen musiikintuotanto, lauluäänien generointi, viimeistellyt studioraidat"
+    },
+    "chirp-v4-5-plus": {
+      "name": "Suno V4.5 Plus",
+      "description": "Edistynein v4-malli rikkaammalla sävyvariaatiolla",
+      "useCase": "Premium-musiikingenerointi, monimutkaiset kompositiot, rikkaat äänimaisemat"
+    },
+    "chirp-v4-5": {
+      "name": "Suno V4.5",
+      "description": "Erinomainen kehotteen ymmärrys nopeammalla generoinnilla",
+      "useCase": "Nopea musiikingenerointi, kehotepohjaiset kompositiot, nopeat iteraatiot"
+    },
+    "chirp-v4": {
+      "name": "Suno V4",
+      "description": "Parannettu lauluäänen laatu",
+      "useCase": "Lauluäänikeskeiset raidat, laulugenerointi, lyriikka"
+    },
+    "chirp-v3-5": {
+      "name": "Suno V3.5",
+      "description": "Parempi kappaleen rakenne selkeällä säkeistö-kertosäkeellä",
+      "useCase": "Jäsennellyt kappaleet, perinteiset kappaleet, säkeistö-kertosäe-rakenteet"
+    }
+  },
+  "features": {
+    "asyncGeneration": "Asynkroninen musiikingenerointi tehtävien pollauksen kanssa",
+    "vocalGeneration": "Luonnollinen lauluäänigenerointi realistisella laululla (ELO 1293)",
+    "instrumentalMode": "Generoi instrumentaaliraitoja ilman laulua",
+    "customMode": "Edistynyt hallinta musiikingeneroinnissa",
+    "lyricsGeneration": "Tekoäly-generoidut sanat tai mukautetut sanat (ilmainen)",
+    "semanticControl": "Hallitse musiikkia semanttisten kehotusten kautta",
+    "videoGeneration": "Generoi musiikkivideoita visualisoinneilla (ilmainen)",
+    "stemExport": "Monikanavainen äänen vienti V5:lle",
+    "extendGeneration": "Laajenna olemassa olevia raitoja",
+    "coverGeneration": "Muunna ääntä uusiin tyyleihin",
+    "vocalRemoval": "Erota laulu ja instrumentit",
+    "formatConversion": "Muunna raidat WAV-muotoon",
+    "webhookCallbacks": "Reaaliaikaiset ilmoitukset kun tehtävät valmistuvat",
+    "commercialUse": "Vesileimaton lähtö kaupalliseen käyttöön"
+  }
+}

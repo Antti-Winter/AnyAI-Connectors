@@ -1,0 +1,30 @@
+{
+  "lastUpdated": "2026-03-01T00:00:00Z",
+  "source": "https://huggingface.co/NinedayWang/PolyCoder-2.7B",
+  "models": [
+    {
+      "id": "NinedayWang/PolyCoder-2.7B",
+      "name": "PolyCoder 2.7B",
+      "description": "2.7B parameter open-source code generation model trained on 249GB of code across 12 programming languages",
+      "contextWindow": 2048,
+      "maxOutputTokens": 1024,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2022-06"
+    }
+  ]
+}

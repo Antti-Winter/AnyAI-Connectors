@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Google Cloud Text-to-Speech",
+    "description": "Googlen neuraalinen teksti puheeksi -palvelu yli 100 äänellä ja kielellä"
+  },
+  "models": {
+    "neural2": {
+      "name": "Neural2-äänet",
+      "description": "Uusimmat laadukkaat neuraaliset äänet luonnollisimmalla ja ilmeikkäimmällä puheella",
+      "useCase": "Yleiskäyttöinen TTS, keskustelutekoäly, sisällöntuotanto, esteettömyys"
+    },
+    "wavenet": {
+      "name": "WaveNet-äänet",
+      "description": "Laadukkaat neuraaliset äänet DeepMindin WaveNet-teknologialla",
+      "useCase": "Premium-sovellukset, ääniassistentit, äänisisältö"
+    },
+    "standard": {
+      "name": "Perusäänet",
+      "description": "Peruslaatuiset äänet perustason teksti puheeksi -tarpeisiin",
+      "useCase": "Kustannustehokas TTS, ilmoitukset, kuulutukset"
+    },
+    "studio": {
+      "name": "Studio-äänet",
+      "description": "Premium-äänet optimoitu pitkämuotoiselle sisällölle kuten äänikirjoille",
+      "useCase": "Äänikirjat, podcastit, pitkämuotoinen kerronta"
+    }
+  },
+  "features": {
+    "ssml": "Edistynyt SSML-tuki prosodialle ja ääntämiselle",
+    "multilingualSupport": "100+ kieltä ja alueasetusta",
+    "audioProfiles": "Ääniprofiilit eri toistoskenaarioihin",
+    "voiceEffects": "Ääniefektit ja -muunnokset",
+    "customPronunciation": "Mukautettu ääntäminen foneemeilla ja IPA:lla",
+    "timepoint": "Sanatason ajoitustiedot",
+    "audioFormats": "Useita äänimuotoja (WAV, MP3, OGG)",
+    "customSampleRates": "Joustavat näytteenottotaajuudet (8-48kHz)"
+  }
+}

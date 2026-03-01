@@ -1,0 +1,31 @@
+{
+  "provider": {
+    "name": "Pika Labs",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["video", "videogen"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-25T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://pika.art",
+    "documentation": "https://docs.pika.art"
+  }
+}

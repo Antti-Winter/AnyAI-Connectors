@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Cohere",
+    "description": "Yritystason tekoälyalusta RAG:lle, haulle ja upotuksille"
+  },
+  "models": {
+    "command-a-03-2025": {
+      "name": "Command A",
+      "description": "Edistynyt malli 256K konteksti-ikkunalla, RAG-optimoitu",
+      "useCase": "Hakuperusteinen generointi, monimutkainen haku, yrityssovellukset"
+    },
+    "command-r-plus": {
+      "name": "Command R+",
+      "description": "Parannettu malli monimutkaisiin päättelytehtäviin",
+      "useCase": "Edistynyt päättely, monivaiheiset työnkulut, monimutkainen analyysi"
+    },
+    "command-r": {
+      "name": "Command R",
+      "description": "Tasapainoinen malli yleisiin tehtäviin",
+      "useCase": "Yleiskäyttöinen keskustelu, kustannustehokkaat ratkaisut, tasapainoiset työkuormat"
+    },
+    "embed-english-v4.0": {
+      "name": "Embed English v4",
+      "description": "Luokkansa parhaat englanninkieliset upotukset Matryoshka-tuella",
+      "useCase": "Semanttinen haku, dokumenttien samankaltaisuus, klusterointi, luokittelu"
+    },
+    "embed-multilingual-v4.0": {
+      "name": "Embed Multilingual v4",
+      "description": "Monikieliset upotukset yli 100 kielelle",
+      "useCase": "Kieltenrajat ylittävä haku, monikieliset sovellukset, globaali sisältö"
+    },
+    "rerank-v3.5": {
+      "name": "Rerank 3.5",
+      "description": "Huippuluokan uudelleenjärjestely RAG:lle ja haulle",
+      "useCase": "Hakutulosten uudelleenjärjestely, RAG-optimointi, relevanssipisteytys"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "embeddings": "Tekstiupotukset Matryoshka-tuella",
+    "rerank": "Dokumenttien uudelleenjärjestely paremman haun aikaansaamiseksi",
+    "contextWindow": "256K tokenin konteksti-ikkuna",
+    "ragOptimization": "Optimoitu hakuperusteiselle generoinnille",
+    "multilingualSupport": "Tuki yli 100 kielelle"
+  }
+}

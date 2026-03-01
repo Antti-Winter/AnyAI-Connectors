@@ -1,0 +1,118 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://www.pinecone.io/pricing/",
+  "models": [
+    {
+      "id": "serverless",
+      "name": "Serverless Index",
+      "description": "Auto-scaling serverless vector index with pay-per-use pricing",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "autoScaling": true,
+        "multiCloud": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "namespaces": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "storage": {
+          "perGBPerMonth": 0.33,
+          "unit": "per GB/month"
+        },
+        "readUnits": {
+          "perMillion": 16.0,
+          "unit": "per million read units",
+          "includes": ["query", "fetch", "list"]
+        },
+        "writeUnits": {
+          "perMillion": 4.0,
+          "unit": "per million write units",
+          "includes": ["upsert", "update", "delete"]
+        },
+        "minimumMonthly": 50.0
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "serverless-enterprise",
+      "name": "Serverless Index (Enterprise)",
+      "description": "Enterprise serverless index with enhanced support and SLA",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "autoScaling": true,
+        "multiCloud": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "namespaces": true,
+        "sla": "99.95%",
+        "proSupport": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "storage": {
+          "perGBPerMonth": 0.33,
+          "unit": "per GB/month"
+        },
+        "readUnits": {
+          "perMillion": 24.0,
+          "unit": "per million read units"
+        },
+        "writeUnits": {
+          "perMillion": 6.0,
+          "unit": "per million write units"
+        },
+        "minimumMonthly": 500.0
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "pod-p1-x1",
+      "name": "Pod Index (p1.x1)",
+      "description": "Performance-optimized pod with 1 replica, ideal for production",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "dedicatedResources": true,
+        "predictableLatency": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "namespaces": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPodPerHour": 0.096,
+        "unit": "per pod per hour",
+        "estimatedMonthly": 70.0
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "pod-s1-x1",
+      "name": "Pod Index (s1.x1)",
+      "description": "Storage-optimized pod with 1 replica, cost-effective for large datasets",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "dedicatedResources": true,
+        "storageOptimized": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "namespaces": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPodPerHour": 0.096,
+        "unit": "per pod per hour",
+        "estimatedMonthly": 70.0
+      },
+      "trainingDataCutoff": "2025-10"
+    }
+  ]
+}

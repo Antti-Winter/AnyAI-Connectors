@@ -1,0 +1,15 @@
+{
+  "provider": {
+    "name": "Replicate Image",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["image"],
+  "supportedLanguages": ["en", "fi", "sv"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-23T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://replicate.com",
+    "documentation": "https://replicate.com/docs"
+  }
+}

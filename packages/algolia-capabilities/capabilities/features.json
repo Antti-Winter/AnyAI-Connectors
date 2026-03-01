@@ -1,0 +1,148 @@
+{
+  "neuralsearch": {
+    "supported": true,
+    "description": "Hybrid vector + keyword search in single API with neural hashing",
+    "category": "search",
+    "details": {
+      "latency": "<1ms",
+      "compression": "10x via neural hashing",
+      "gpuRequired": false,
+      "parallelProcessing": true
+    }
+  },
+  "neural-hashing": {
+    "supported": true,
+    "description": "Proprietary neural hashing for 10x compression without GPU",
+    "category": "performance",
+    "details": {
+      "compression": "10x",
+      "ramReduction": "90%",
+      "gpuRequired": false,
+      "speedup": "Several orders of magnitude vs traditional vector search"
+    }
+  },
+  "instant-search": {
+    "supported": true,
+    "description": "Sub-millisecond query latency for real-time search",
+    "category": "performance",
+    "details": {
+      "latency": "<1ms",
+      "typingExperience": "Search as you type",
+      "cdn": "Global CDN for low latency worldwide"
+    }
+  },
+  "typo-tolerance": {
+    "supported": true,
+    "description": "Legendary typo tolerance for user-friendly search",
+    "category": "search",
+    "details": {
+      "automatic": true,
+      "configurable": true,
+      "languages": "All supported languages"
+    }
+  },
+  "faceting": {
+    "supported": true,
+    "description": "Advanced faceting and filtering capabilities",
+    "category": "search",
+    "details": {
+      "hierarchical": true,
+      "numeric": true,
+      "conjunctive": true,
+      "disjunctive": true
+    }
+  },
+  "multilingual": {
+    "supported": true,
+    "description": "Language-agnostic AI search across dozens of languages",
+    "category": "language",
+    "details": {
+      "languages": "45+ languages",
+      "automatic": true,
+      "singleIndex": "No separate indexes needed per language"
+    }
+  },
+  "personalization": {
+    "supported": true,
+    "description": "Real-time personalization based on user behavior",
+    "category": "ai",
+    "details": {
+      "userActions": ["clicks", "views", "purchases"],
+      "affinityProfiles": "Category-based",
+      "realTime": true
+    }
+  },
+  "geo-search": {
+    "supported": true,
+    "description": "Location-based search with radius filtering",
+    "category": "search",
+    "details": {
+      "radius": "Custom radius",
+      "polygon": "Polygon search",
+      "sorting": "Sort by distance"
+    }
+  },
+  "ai-reranking": {
+    "supported": true,
+    "description": "Dynamic re-ranking powered by AI",
+    "category": "ai",
+    "details": {
+      "automatic": true,
+      "contextual": true,
+      "personalized": true
+    }
+  },
+  "analytics": {
+    "supported": true,
+    "description": "Search analytics and insights",
+    "category": "analytics",
+    "details": {
+      "clickAnalytics": true,
+      "conversionTracking": true,
+      "topSearches": true,
+      "noResults": true
+    }
+  },
+  "ab-testing": {
+    "supported": true,
+    "description": "A/B testing for search optimization",
+    "category": "optimization",
+    "details": {
+      "variants": "Multiple variants",
+      "metrics": "CTR, conversion, etc",
+      "statistical": true
+    }
+  },
+  "security": {
+    "supported": true,
+    "description": "API key-based security with rate limiting",
+    "category": "security",
+    "details": {
+      "apiKeys": true,
+      "rateLimiting": true,
+      "securedKeys": "User-level security",
+      "cors": "CORS support"
+    }
+  },
+  "scalability": {
+    "supported": true,
+    "description": "Auto-scaling infrastructure for any traffic volume",
+    "category": "infrastructure",
+    "details": {
+      "autoScaling": true,
+      "cdn": "Global CDN",
+      "uptime": "99.99% SLA (Elevate)",
+      "maxRecords": "Billions"
+    }
+  },
+  "rest-api": {
+    "supported": true,
+    "description": "RESTful API with comprehensive SDKs",
+    "category": "api",
+    "details": {
+      "sdks": ["JavaScript", "Python", "PHP", "Ruby", "Go", "C#", "Java", "Swift", "Kotlin"],
+      "restful": true,
+      "versioned": true
+    }
+  }
+}

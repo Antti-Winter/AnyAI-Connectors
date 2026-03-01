@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "name": "DeepL",
+    "description": "Industry-leading neural machine translation service"
+  },
+  "models": {
+    "deepl-translate-v2": {
+      "name": "DeepL Translate v2",
+      "description": "Standard translation model with high accuracy for 31 languages",
+      "useCase": "General-purpose translation, document translation, real-time communication"
+    },
+    "deepl-translate-llm": {
+      "name": "DeepL Translate Next-Gen LLM",
+      "description": "Next-generation LLM model for EN/JA/DE/KO/ZH with enhanced contextual understanding",
+      "useCase": "Context-aware translation, nuanced meaning, idiomatic expressions"
+    },
+    "deepl-write": {
+      "name": "DeepL Write",
+      "description": "Writing improvement and style optimization for EN/DE",
+      "useCase": "Content polishing, grammar correction, tone adjustment"
+    }
+  },
+  "features": {
+    "translation": "High-accuracy neural machine translation",
+    "glossary": "Custom terminology glossaries for consistent translations",
+    "formality": "Control translation formality level",
+    "contextAwareness": "Context-aware translation for improved accuracy",
+    "languageDetection": "Automatic source language detection",
+    "batchProcessing": "Batch translation for multiple texts",
+    "preserveFormatting": "Preserve HTML/XML tags and formatting",
+    "nextGenLLM": "Next-generation LLM model for enhanced context",
+    "deeplWrite": "Writing improvement and style optimization"
+  },
+  "strengths": [
+    "Highest accuracy for European languages",
+    "Superior contextual understanding",
+    "Natural-sounding translations",
+    "Preserves nuance and tone",
+    "Fast processing speed",
+    "Excellent handling of technical content"
+  ],
+  "useCases": {
+    "bestFor": [
+      "European language pairs (especially DE, FR, ES, IT)",
+      "Business communications requiring formality control",
+      "Technical documentation with custom glossaries",
+      "Content requiring natural, idiomatic translations",
+      "High-volume translation projects"
+    ],
+    "notIdealFor": [
+      "Languages outside the 31 supported languages",
+      "Real-time speech translation",
+      "Multimodal content (images, audio, video)"
+    ]
+  }
+}

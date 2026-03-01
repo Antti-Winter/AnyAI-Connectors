@@ -1,0 +1,95 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "anthropic.claude-3-5-sonnet-20240620-v1:0": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Most intelligent Claude model"
+    },
+    "anthropic.claude-3-opus-20240229-v1:0": {
+      "input": 15.0,
+      "output": 75.0,
+      "description": "Most powerful Claude 3 model"
+    },
+    "anthropic.claude-3-sonnet-20240229-v1:0": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Balanced Claude 3 model"
+    },
+    "anthropic.claude-3-haiku-20240307-v1:0": {
+      "input": 0.25,
+      "output": 1.25,
+      "description": "Fastest and most cost-effective Claude 3 model"
+    },
+    "amazon.nova-micro-v1:0": {
+      "input": 0.035,
+      "output": 0.14,
+      "description": "Text-only model, lowest cost"
+    },
+    "amazon.nova-lite-v1:0": {
+      "input": 0.06,
+      "output": 0.24,
+      "description": "Multimodal model with low cost"
+    },
+    "amazon.nova-pro-v1:0": {
+      "input": 0.8,
+      "output": 3.2,
+      "description": "Highest capability multimodal model"
+    },
+    "amazon.titan-text-express-v1": {
+      "input": 0.2,
+      "output": 0.6,
+      "description": "Fast and cost-effective text model"
+    },
+    "amazon.titan-text-lite-v1": {
+      "input": 0.15,
+      "output": 0.2,
+      "description": "Lightweight text model"
+    },
+    "amazon.titan-embed-text-v1": {
+      "input": 0.1,
+      "output": 0.0,
+      "description": "Text embeddings model"
+    },
+    "amazon.titan-embed-text-v2:0": {
+      "input": 0.02,
+      "output": 0.0,
+      "description": "Latest text embeddings model"
+    }
+  },
+  "features": {
+    "batchInference": {
+      "enabled": true,
+      "discount": 0.5,
+      "description": "50% discount for batch inference",
+      "turnaroundTime": "24 hours"
+    },
+    "crossRegion": {
+      "enabled": true,
+      "description": "Cross-region inference routing for high availability",
+      "regions": ["us-east-1", "us-west-2", "eu-central-1", "ap-southeast-1", "ap-northeast-1"]
+    },
+    "guardrails": {
+      "enabled": true,
+      "description": "AWS Bedrock Guardrails included at no extra cost"
+    },
+    "modelCustomization": {
+      "enabled": true,
+      "description": "Fine-tuning and continued pre-training available",
+      "additionalCost": "Custom pricing based on training data and model size"
+    },
+    "dataResidency": {
+      "enabled": true,
+      "description": "Control data residency within AWS regions"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens for on-demand inference",
+    "Batch inference provides 50% discount",
+    "Provisioned throughput available with custom pricing",
+    "Model customization pricing varies by model and data volume",
+    "Enterprise features (VPC, IAM, CloudWatch) included at no extra cost",
+    "Data transfer charges may apply for cross-region inference"
+  ]
+}

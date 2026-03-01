@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Play.ht",
+    "description": "Erittäin realistinen tekstistä puheeksi -palvelu 900+ äänellä ja 142 kielellä"
+  },
+  "models": {
+    "Play3-0-mini": {
+      "name": "Play 3.0 Mini",
+      "description": "Nopea ja kustannustehokas malli standardilaatuiseen puhesynteesiin"
+    },
+    "PlayHT2-0-turbo": {
+      "name": "PlayHT 2.0 Turbo",
+      "description": "Tasapainoinen nopeus ja laatu tunteiden hallinnalla"
+    },
+    "PlayHT2-0": {
+      "name": "PlayHT 2.0",
+      "description": "Korkein laatu edistyneellä tunteiden hallinnalla ja 900+ äänellä"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen äänivirtaus (HTTP ja WebSocket)",
+    "voiceCloning": "Äänen kloonaus 99% tarkkuudella (pikaisesti: 30s, ammattilaisesti: 2-3h)",
+    "emotionControl": "Hallitse äänen tunteita ja tyyliä edistyneillä parametreillä",
+    "multilingualSupport": "142 kieltä automaattisella tunnistuksella",
+    "multipleVoices": "Pääsy 900+ erittäin realistiseen tekoälyääneen",
+    "multipleFormats": "MP3, WAV, OGG, FLAC -formaatit",
+    "speedControl": "Säädettävä puhenopeus (0.5x - 2.0x)",
+    "qualityTiers": "Useita laatutasoja (luonnos, matala, keskitaso, korkea, premium)",
+    "httpStreaming": "HTTP-virtaus reaaliaikaiseen toistoon",
+    "webSocketStreaming": "WebSocket-virtaus matalan viiveen sovelluksiin",
+    "voiceFiltering": "Suodata äänet kielen, sukupuolen ja tyylin mukaan"
+  }
+}

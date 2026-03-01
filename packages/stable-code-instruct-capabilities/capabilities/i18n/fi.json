@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "name": "StableCodeInstruct",
+    "description": "Kompakti instruktioviritetty koodigenerointimalli Stability AI:lta, suunniteltu reunalaskentaan"
+  },
+  "description": {
+    "summary": "Stable Code Instruct 3B on 2.7B parametrin instruktioviritetty koodigenerointimalli, joka käyttää DPO- ja SFT-koulutusmenetelmiä",
+    "detailed": "Stable Code Instruct 3B on Stability AI:n kehittämä kompakti koodigenerointimalli, joka on koulutettu 1.3 biljoonalla tokenilla. Malli käyttää Direct Preference Optimization (DPO) -menetelmää ja 16K konteksti-ikkunaa.",
+    "whenToUse": "Käytä Stable Code Instruct 3B:tä kun tarvitset nopeaa ja tarkkaa koodigenerointia pienillä laitteilla tai reunalaskennassa",
+    "whenNotToUse": "Älä käytä erittäin monimutkaisiin koodaustehtäviin, joissa suurempi malli olisi tarkempi",
+    "bestFor": "Nopea koodigenerointi, reunalaskenta, SQL-generointi, ChatML-pohjainen instruktioiden noudattaminen",
+    "worstFor": "Erittäin monimutkaiset koodaustehtävät, jotka vaativat suuremman mallin kapasiteettia",
+    "quickDecisionGuide": "Valitse Stable Code Instruct kun tarvitset nopeaa koodigenerointia pienellä mallilla",
+    "expectedResponseTime": "1-5 sekuntia kompaktin koon ansiosta",
+    "costEstimatePerUse": "Ilmainen Hugging Face Inference API:n kautta"
+  },
+  "strengths": {
+    "compactSize": "Kompakti 2.7B parametrin malli nopeaan päättelyyn",
+    "dpoTraining": "DPO-koulutus erinomaiseen instruktioiden noudattamiseen",
+    "edgeDeployment": "Suunniteltu reunalaskentaan ja kannettaviin laitteisiin",
+    "contextWindow": "16K tokenin konteksti-ikkuna",
+    "multiLanguage": "Tuki 13+ ohjelmointikielelle",
+    "freeTier": "Ilmainen Hugging Face:n kautta",
+    "sqlSupport": "Erinomainen SQL-generointi"
+  },
+  "limitations": {
+    "modelSize": "Pienempi malli kuin kilpailijat (2.7B vs 15B+)",
+    "rateLimits": "Hugging Face -rajoitukset ilmaisella tilauksella",
+    "commercialLicense": "Kaupallinen käyttö vaatii Stability AI -jäsenyyden ($20/kk)"
+  },
+  "models": {
+    "stabilityai/stable-code-instruct-3b": {
+      "name": "Stable Code Instruct 3B",
+      "description": "2.7B parametrin instruktioviritetty malli DPO- ja SFT-koulutuksella tarkkaan koodigenerointiin"
+    }
+  },
+  "features": {
+    "codeCompletion": "Älykäs koodin täydennys DPO-optimoidulla tarkkuudella",
+    "codeGeneration": "Täydellisen koodin generointi luonnollisen kielen ohjeista",
+    "codeReview": "Automaattinen koodikatselmointi virheiden tunnistuksella",
+    "codeExplanation": "Koodin toiminnallisuuden selittäminen luonnollisella kielellä",
+    "fillInTheMiddle": "FIM-tuki inline-kooditäydennyksiin",
+    "instructionTuned": "DPO + SFT -koulutus erinomaiseen instruktioiden noudattamiseen",
+    "multiLanguageSupport": "Tuki 13+ ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "edgeDeployment": "Kompakti 2.7B malli reunalaskentaan ja kannettaviin",
+    "contextWindow": "16K tokenin konteksti-ikkuna",
+    "huggingFaceIntegration": "Saumaton Hugging Face Inference API -integraatio",
+    "sqlGeneration": "Tarkka SQL-koodin generointi",
+    "customizableParameters": "Säädettävä lämpötila, tokenimäärä ja täydennykset"
+  }
+}

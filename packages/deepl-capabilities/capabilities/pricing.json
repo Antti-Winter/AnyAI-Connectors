@@ -1,0 +1,66 @@
+{
+  "currency": "USD",
+  "unit": "1M characters",
+  "models": {
+    "deepl-translate-v2": {
+      "input": 25.0,
+      "output": 0,
+      "description": "Standard translation model"
+    },
+    "deepl-translate-llm": {
+      "input": 25.0,
+      "output": 0,
+      "description": "Next-gen LLM model for enhanced contextual translation"
+    },
+    "deepl-write": {
+      "input": 25.0,
+      "output": 0,
+      "description": "Writing improvement and style optimization"
+    }
+  },
+  "features": {
+    "glossary": {
+      "enabled": true,
+      "maxGlossaries": 1000,
+      "maxEntriesPerGlossary": 5000,
+      "costPerGlossary": 0
+    },
+    "formality": {
+      "enabled": true,
+      "options": ["default", "more", "less", "prefer_more", "prefer_less"],
+      "additionalCost": 0
+    },
+    "contextAwareness": {
+      "enabled": true,
+      "maxContextLength": 10000,
+      "additionalCost": 0
+    }
+  },
+  "plans": {
+    "free": {
+      "charactersPerMonth": 500000,
+      "costPerMonth": 0,
+      "features": ["basicTranslation", "languageDetection"]
+    },
+    "pro": {
+      "charactersPerMonth": "unlimited",
+      "costPerMillionChars": 25.0,
+      "features": [
+        "basicTranslation",
+        "languageDetection",
+        "glossary",
+        "formality",
+        "contextAwareness",
+        "batchProcessing",
+        "prioritySupport"
+      ]
+    }
+  },
+  "notes": [
+    "Prices are per million characters",
+    "Free plan includes 500K characters per month",
+    "Pro plan starts at $25 per million characters",
+    "Glossary and formality features included at no additional cost",
+    "Context awareness enabled for all translation requests"
+  ]
+}

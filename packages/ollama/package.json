@@ -1,0 +1,49 @@
+{
+  "name": "@anyai/ollama",
+  "version": "1.0.0",
+  "description": "Ollama provider for AnyAI - local LLM execution with zero cost and complete privacy",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "ollama",
+    "local",
+    "privacy",
+    "offline",
+    "embeddings",
+    "anyai"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "ollama": "^0.5.18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": {
+    "name": "Code Llama",
+    "description": "Open-source code generation model by Meta AI, available in multiple sizes (7B-70B parameters)"
+  },
+  "models": {
+    "codellama/CodeLlama-7b-hf": {
+      "description": "Fast, efficient code generation model with 7B parameters - ideal for real-time code completion"
+    },
+    "codellama/CodeLlama-13b-hf": {
+      "description": "Balanced code generation model with 13B parameters - good for general-purpose tasks"
+    },
+    "codellama/CodeLlama-34b-hf": {
+      "description": "High-quality code generation model with 34B parameters - excellent for complex code generation"
+    },
+    "codellama/CodeLlama-70b-hf": {
+      "description": "Premium code generation model with 70B parameters - best for complex tasks and code review"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion with Fill-in-the-Middle (FIM) support",
+    "codeGeneration": "Generate complete functions and classes from natural language descriptions",
+    "codeReview": "Automated code review with issue detection and improvement suggestions",
+    "codeExplanation": "Natural language explanations of code functionality",
+    "fillInTheMiddle": "Advanced FIM support for inline code completion",
+    "multiLanguageSupport": "Supports 13+ programming languages including TypeScript, Python, Java, and more",
+    "streaming": "Real-time streaming responses for immediate feedback",
+    "openSource": "Open-source model, free to use with flexible hosting options",
+    "multipleModelSizes": "Choose from 7B, 13B, 34B, or 70B parameter models based on your needs",
+    "contextWindow": "16K token context window for understanding large codebases",
+    "huggingFaceIntegration": "Seamless integration via Hugging Face Inference API",
+    "customizableParameters": "Fine-tune temperature, max tokens, and other parameters",
+    "lowLatency": "Fast inference times, especially with smaller model variants"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://api-docs.deepseek.com",
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "description": "Fast, non-thinking mode of DeepSeek-V3.2-Exp",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false,
+        "reasoning": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.28,
+        "outputTokenPrice": 0.42,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-12"
+    },
+    {
+      "id": "deepseek-reasoner",
+      "name": "DeepSeek Reasoner",
+      "description": "Thinking mode with exposed reasoning process (DeepSeek-V3.2-Exp)",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.28,
+        "outputTokenPrice": 0.42,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-12"
+    }
+  ]
+}

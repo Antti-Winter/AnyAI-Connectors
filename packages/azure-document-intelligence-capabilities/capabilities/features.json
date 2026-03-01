@@ -1,0 +1,105 @@
+{
+  "ocrExtraction": {
+    "supported": true,
+    "description": "Optical character recognition for text extraction",
+    "engines": ["GPT-4o OCR", "Mistral OCR"],
+    "performance": {
+      "mistralOCR": "2000+ pages per minute",
+      "accuracy": "Industry-leading"
+    }
+  },
+  "layoutAnalysis": {
+    "supported": true,
+    "description": "Extract document structure including tables, paragraphs, and selection marks",
+    "capabilities": ["tables", "paragraphs", "selectionMarks", "sections"]
+  },
+  "prebuiltModels": {
+    "supported": true,
+    "description": "Pre-trained models for common document types",
+    "models": [
+      "invoice",
+      "receipt",
+      "idDocument",
+      "businessCard",
+      "contract",
+      "W-2",
+      "1099",
+      "healthInsuranceCard"
+    ],
+    "minimumTrainingSamples": 5
+  },
+  "customModels": {
+    "supported": true,
+    "description": "Train custom models with your own documents",
+    "minimumDocuments": 5,
+    "trainingTime": "Minutes to hours depending on dataset size"
+  },
+  "multiPageProcessing": {
+    "supported": true,
+    "description": "Process multi-page documents as a single unit",
+    "maxPages": 2000,
+    "formats": ["PDF", "TIFF"]
+  },
+  "multiLanguage": {
+    "supported": true,
+    "description": "Support for 100+ languages",
+    "languageDetection": true,
+    "mixedLanguageDocuments": true
+  },
+  "tables": {
+    "supported": true,
+    "description": "Extract table structure and cell data",
+    "features": ["columnHeaders", "rowHeaders", "mergedCells", "confidence"]
+  },
+  "keyValuePairs": {
+    "supported": true,
+    "description": "Extract key-value pairs from forms",
+    "confidence": true
+  },
+  "signatures": {
+    "supported": true,
+    "description": "Detect and extract signatures",
+    "types": ["handwritten", "digital"]
+  },
+  "barcodes": {
+    "supported": true,
+    "description": "Detect and decode barcodes and QR codes"
+  },
+  "containerDeployment": {
+    "supported": true,
+    "description": "Deploy in containers for on-premises or private cloud",
+    "platforms": ["Azure Kubernetes Service", "Azure Container Instances", "Docker"],
+    "benefits": ["Data privacy", "Low latency", "Air-gapped environments"]
+  },
+  "batch Processing": {
+    "supported": true,
+    "description": "Process large batches of documents asynchronously",
+    "maxBatchSize": 1000
+  },
+  "realTimeProcessing": {
+    "supported": true,
+    "description": "Synchronous processing for real-time scenarios",
+    "latency": "< 3 seconds for single-page documents"
+  },
+  "documentClassification": {
+    "supported": true,
+    "description": "Automatically classify documents by type"
+  },
+  "highResolution": {
+    "supported": true,
+    "description": "Process high-resolution images up to 50MB",
+    "maxFileSize": "50MB",
+    "maxDimensions": "10000x10000 pixels"
+  },
+  "restAPI": {
+    "supported": true,
+    "description": "RESTful API for easy integration",
+    "version": "2024-11-30",
+    "authentication": ["API Key", "Microsoft Entra ID"]
+  },
+  "sdks": {
+    "supported": true,
+    "description": "Official SDKs available",
+    "languages": [".NET", "Python", "Java", "JavaScript/TypeScript"]
+  }
+}

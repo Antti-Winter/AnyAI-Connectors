@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure OpenAI",
+    "description": "Yritystason OpenAI-mallit Azuren turvallisuuden ja vaatimustenmukaisuuden kanssa"
+  },
+  "models": {
+    "gpt-4o": {
+      "name": "GPT-4o",
+      "description": "Kehittynein multimodaalinen malli näkökykyominaisuuksilla",
+      "useCase": "Monimutkainen analyysi, multimodaaliset tehtävät, luova ongelmanratkaisu"
+    },
+    "gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Nopea ja edullinen pieni malli multimodaalisilla ominaisuuksilla",
+      "useCase": "Nopeat kyselyt, yksinkertaiset tehtävät, kustannustehokkaat multimodaaliset sovellukset"
+    },
+    "gpt-4-turbo": {
+      "name": "GPT-4 Turbo",
+      "description": "Edellisen sukupolven lippulaivamalli näkötuella",
+      "useCase": "Edistynyt päättely, koodigeneraatio, näkötehtävät"
+    },
+    "gpt-4": {
+      "name": "GPT-4",
+      "description": "Alkuperäinen GPT-4-malli monimutkaisiin päättelytehtäviin",
+      "useCase": "Monimutkainen päättely, yksityiskohtainen analyysi, ammattimainen kirjoittaminen"
+    },
+    "gpt-35-turbo": {
+      "name": "GPT-3.5 Turbo",
+      "description": "Nopea ja kustannustehokas malli yksinkertaisempiin tehtäviin",
+      "useCase": "Chatbotit, yksinkertaiset kyselyt, suuren suorituskyvyn sovellukset"
+    },
+    "text-embedding-ada-002": {
+      "name": "Text Embedding Ada 002",
+      "description": "Korkean suorituskyvyn upotus-malli semanttiseen hakuun",
+      "useCase": "Semanttinen haku, dokumenttien samankaltaisuus, RAG-sovellukset"
+    },
+    "text-embedding-3-small": {
+      "name": "Text Embedding 3 Small",
+      "description": "Uusin pieni upotus-malli parannetulla suorituskyvyllä",
+      "useCase": "Kustannustehokkaat upotukset, semanttinen haku, klusterointi"
+    },
+    "text-embedding-3-large": {
+      "name": "Text Embedding 3 Large",
+      "description": "Uusin suuri upotus-malli parhaalla suorituskyvyllä",
+      "useCase": "Tarkan semanttisen haun, edistynyt RAG, dokumenttianalyysi"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "vision": "Kuvien ymmärtäminen ja analysointi",
+    "contextWindow": "Suuret konteksti-ikkunat jopa 128K tokeniin",
+    "jsonMode": "Rajoitettu JSON-tulosteen tila",
+    "structuredOutputs": "Jäsennellyt tulosteet JSON-skeeman validoinnilla",
+    "embeddings": "Tekstin upotukset semanttiseen hakuun",
+    "enterpriseFeatures": "Yritystason turvallisuus- ja vaatimustenmukaisuusominaisuudet",
+    "contentFiltering": "Azure Content Safety -integraatio",
+    "deploymentTypes": "Vakio- ja varattuja käyttöönottovaihtoehtoja"
+  }
+}

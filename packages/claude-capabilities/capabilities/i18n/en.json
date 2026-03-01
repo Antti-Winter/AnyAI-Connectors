@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Anthropic Claude",
+    "description": "Advanced AI assistant by Anthropic"
+  },
+  "models": {
+    "claude-sonnet-4-5-20250929": {
+      "name": "Claude Sonnet 4.5",
+      "description": "Highest intelligence across most tasks",
+      "useCase": "Complex analysis, creative problem solving, advanced reasoning"
+    },
+    "claude-opus-4-1-20250805": {
+      "name": "Claude Opus 4.1",
+      "description": "Exceptional for specialized complex tasks",
+      "useCase": "Research, specialized analysis, complex multi-step workflows"
+    },
+    "claude-sonnet-4-20250514": {
+      "name": "Claude Sonnet 4",
+      "description": "Balanced performance and cost",
+      "useCase": "General-purpose tasks, balanced workloads, cost-effective solutions"
+    },
+    "claude-3-7-sonnet-20250219": {
+      "name": "Claude 3.7 Sonnet",
+      "description": "Extended thinking capabilities for complex reasoning tasks",
+      "useCase": "Complex problem solving, deep analysis, scientific research"
+    },
+    "claude-3-5-haiku-20241022": {
+      "name": "Claude Haiku 3.5",
+      "description": "Fastest model optimized for simple tasks and quick responses",
+      "useCase": "Quick queries, simple tasks, high-throughput applications"
+    },
+    "claude-3-haiku-20240307": {
+      "name": "Claude Haiku 3",
+      "description": "Cost-effective for high-volume tasks",
+      "useCase": "Bulk processing, simple queries, cost-sensitive applications"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Image understanding and analysis",
+    "contextWindow": "200K token context window",
+    "promptCaching": "Cache prompts for 90% cost savings",
+    "batchAPI": "Batch processing with 50% discount",
+    "extendedThinking": "Extended thinking for complex reasoning"
+  }
+}

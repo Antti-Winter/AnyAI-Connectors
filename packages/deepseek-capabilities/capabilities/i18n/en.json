@@ -1,0 +1,27 @@
+{
+  "provider": {
+    "name": "DeepSeek",
+    "description": "Advanced AI models with enhanced reasoning and cost-effective context caching"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Fast, non-thinking mode of DeepSeek-V3.2-Exp",
+      "useCase": "General-purpose tasks, fast responses, simple queries"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Thinking mode with exposed reasoning process (DeepSeek-V3.2-Exp)",
+      "useCase": "Complex reasoning tasks requiring step-by-step analysis"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Image understanding not supported (text-only)",
+    "contextWindow": "128K token context window with automatic caching",
+    "reasoning": "Enhanced reasoning capabilities via deepseek-reasoner",
+    "contextCaching": "Automatic context caching (90% cost reduction on cache hits)",
+    "jsonMode": "Force structured JSON output"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "provider": {
+    "name": "Algolia",
+    "description": "AI-driven sök- och upptäcktsplattform med NeuralSearch"
+  },
+  "models": {
+    "build-free": {
+      "name": "Build (Gratis)",
+      "description": "Gratis nivå för utveckling och små projekt",
+      "useCase": "Utveckling, testning, små webbplatser"
+    },
+    "grow-payg": {
+      "name": "Grow (Betala efter användning)",
+      "description": "Flexibel betala-efter-användning-prissättning för växande applikationer",
+      "useCase": "Växande applikationer, e-handel, innehållsplattformar"
+    },
+    "grow-plus": {
+      "name": "Grow Plus",
+      "description": "Avancerade AI-funktioner inklusive NeuralSearch",
+      "useCase": "AI-driven sökning, semantisk sökning, storskaliga applikationer"
+    },
+    "elevate": {
+      "name": "Elevate",
+      "description": "Fullständig AI-sökning med företagsfunktioner",
+      "useCase": "Företagsapplikationer, verksamhetskritisk sökning, anpassade integrationer"
+    }
+  },
+  "features": {
+    "neuralsearch": "Hybrid vektor + nyckelordssökning i ett API",
+    "neural-hashing": "10x komprimering utan GPU via neural hashing",
+    "instant-search": "<1ms frågelatens för realtidssökning",
+    "typo-tolerance": "Legendarisk stavfelstolerans",
+    "faceting": "Avancerad facettering och filtrering",
+    "multilingual": "45+ språk med ett index",
+    "personalization": "Realtids användarbeteende personalisering",
+    "geo-search": "Platsbaserad sökning",
+    "ai-reranking": "Dynamisk AI-driven omrangering",
+    "analytics": "Sökanalys och insikter",
+    "ab-testing": "A/B-testning för optimering",
+    "security": "API-nyckelsäkerhet med hastighetsbegränsning",
+    "scalability": "Autoskalning till miljarder poster",
+    "rest-api": "Omfattande REST API med SDK:er"
+  }
+}

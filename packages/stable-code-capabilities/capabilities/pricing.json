@@ -1,0 +1,19 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "stabilityai/stable-code-3b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "features": {
+    "freeTier": { "enabled": true, "description": "Free inference via Hugging Face Inference API" }
+  },
+  "notes": [
+    "Free via Hugging Face Inference API (rate-limited)",
+    "Self-hosting available for unlimited usage",
+    "Ollama local deployment available"
+  ]
+}

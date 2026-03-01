@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "HuggingFace",
+    "description": "Open-source AI platform with 100K+ models for text generation and inference"
+  },
+  "models": {
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "name": "Mistral 7B Instruct v0.3",
+      "description": "Mistral AI 7B parameter instruction-tuned model",
+      "useCase": "General-purpose chat, instruction following, balanced performance"
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": {
+      "name": "Llama 3.1 8B Instruct",
+      "description": "Meta Llama 3.1 8B instruction-tuned model",
+      "useCase": "Long-context tasks, complex reasoning, general-purpose applications"
+    },
+    "meta-llama/Meta-Llama-3.1-70B-Instruct": {
+      "name": "Llama 3.1 70B Instruct",
+      "description": "Meta Llama 3.1 70B instruction-tuned model",
+      "useCase": "Advanced reasoning, complex tasks, enterprise applications"
+    },
+    "google/gemma-2-9b-it": {
+      "name": "Gemma 2 9B IT",
+      "description": "Google Gemma 2 9B instruction-tuned model",
+      "useCase": "Efficient inference, balanced performance, cost-effective solutions"
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "name": "Qwen 2.5 7B Instruct",
+      "description": "Alibaba Qwen 2.5 7B instruction-tuned model",
+      "useCase": "Multilingual tasks, code generation, general-purpose applications"
+    },
+    "microsoft/Phi-3-mini-4k-instruct": {
+      "name": "Phi-3 Mini 4K Instruct",
+      "description": "Microsoft Phi-3 Mini instruction-tuned model",
+      "useCase": "Efficient inference, edge deployment, cost-effective solutions"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "contextWindow": "Up to 128K token context window",
+    "modelHub": "Access to 100K+ open-source models",
+    "serverlessInference": "Pay-per-use serverless inference",
+    "dedicatedEndpoints": "Deploy custom models with dedicated compute",
+    "multilingualSupport": "Support for 100+ languages"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "enterpriseOCR": {
+    "supported": true,
+    "description": "Enterprise-grade OCR powered by 25 years of Google OCR research",
+    "languages": 200,
+    "handwriting": true,
+    "maxFileSize": 40
+  },
+  "formParsing": {
+    "supported": true,
+    "description": "Extract fields and values from standard forms without training",
+    "tables": true,
+    "keyValuePairs": true,
+    "entities": true,
+    "noTrainingRequired": true
+  },
+  "specializedProcessors": {
+    "supported": true,
+    "description": "Pre-trained models for common document types",
+    "processors": [
+      "invoice",
+      "receipt",
+      "identity-document",
+      "contract",
+      "w2",
+      "paystub",
+      "bank-statement"
+    ]
+  },
+  "customExtractors": {
+    "supported": true,
+    "description": "LLM-powered custom extraction with Gemini 2.5",
+    "flash": {
+      "model": "Gemini 2.5 Flash",
+      "quota": "15 pages/minute",
+      "pricing": "$0.0375/page"
+    },
+    "pro": {
+      "model": "Gemini 2.5 Pro",
+      "quota": "30 pages/minute",
+      "pricing": "$0.0625/page"
+    }
+  },
+  "tableExtraction": {
+    "supported": true,
+    "description": "Extract tables with structure and data",
+    "preservesFormatting": true,
+    "cellBoundingBoxes": true
+  },
+  "entityExtraction": {
+    "supported": true,
+    "description": "Extract entities like names, addresses, prices",
+    "genericEntities": true,
+    "customEntities": true
+  },
+  "batchProcessing": {
+    "supported": true,
+    "description": "Asynchronous batch processing for large volumes",
+    "maxPagesPerDocument": 3000,
+    "maxDocumentsPerBatch": 1000
+  },
+  "onlineProcessing": {
+    "supported": true,
+    "description": "Synchronous online document processing",
+    "maxPages": 30,
+    "maxFileSizeMB": 40,
+    "responseTime": "< 10 seconds for most documents"
+  },
+  "multiLanguage": {
+    "supported": true,
+    "description": "Support for 200+ languages",
+    "languages": 200,
+    "rtl": true,
+    "cjk": true
+  },
+  "handwritingRecognition": {
+    "supported": true,
+    "description": "Recognize handwritten text",
+    "cursive": true,
+    "print": true
+  },
+  "documentClassification": {
+    "supported": true,
+    "description": "Automatically classify document types",
+    "prebuiltClassifiers": true,
+    "customClassifiers": true
+  },
+  "documentSplitting": {
+    "supported": true,
+    "description": "Split multi-document files into individual documents",
+    "automatic": true,
+    "customRules": true
+  },
+  "qualityControl": {
+    "supported": true,
+    "description": "Built-in quality control and confidence scores",
+    "confidenceScores": true,
+    "qualityMetrics": true
+  },
+  "containerDeployment": {
+    "supported": true,
+    "description": "Deploy processors in containers for on-premises use",
+    "kubernetes": true,
+    "docker": true
+  }
+}

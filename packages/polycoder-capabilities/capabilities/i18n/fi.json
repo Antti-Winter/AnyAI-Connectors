@@ -1,0 +1,50 @@
+{
+  "provider": {
+    "name": "PolyCoder",
+    "description": "Avoimen laehdekoodin 2.7B parametrin koodigenerointimalli, koulutettu 249GB koodilla 12 ohjelmointikielella"
+  },
+  "description": {
+    "summary": "PolyCoder on 2.7B parametrin avoimen laehdekoodin koodigenerointimalli, joka kaeytetaean GPT-2-arkkitehtuuria",
+    "detailed": "PolyCoder on Carnegie Mellon -yliopiston kehittaemae avoimen laehdekoodin koodigenerointimalli, joka on koulutettu 249GB koodilla 12 ohjelmointikielellae. Malli kaeytetaean GPT-2-arkkitehtuuria ja 2048 tokenin konteksti-ikkunaa.",
+    "whenToUse": "Kaeytetae PolyCoderia kun tarvitset avoimen laehdekoodin koodigenerointimallia paikalliseen kaeytetoeoen",
+    "whenNotToUse": "Aelae kaeytetae erittaein monimutkaisiin koodaustehtaeviin, joissa suurempi tai instruktioviritetty malli olisi tarkempi",
+    "bestFor": "C-kielen koodigenerointi, paikallinen kaeytetoe, MIT-lisensoitu kaupallinen kaeytetoe",
+    "worstFor": "Monimutkaiset koodaustehtaevat, instruktioiden noudattaminen, pitkae konteksti",
+    "quickDecisionGuide": "Valitse PolyCoder kun tarvitset avoimen laehdekoodin koodigenerointimallia",
+    "expectedResponseTime": "1-5 sekuntia kompaktin koon ansiosta",
+    "costEstimatePerUse": "Ilmainen Hugging Face Inference API:n kautta"
+  },
+  "strengths": {
+    "openSource": "Taeysin avoimen laehdekoodin MIT-lisensoitu malli",
+    "cPerformance": "Erinomainen suorituskyky C-kielen koodigeneroinnissa",
+    "multiLanguage": "Tuki 12 ohjelmointikielelle",
+    "localDeployment": "Taeysi paikallisen kaeytetoeoen tuki",
+    "freeTier": "Ilmainen Hugging Face:n kautta",
+    "mitLicense": "MIT-lisenssi vapaaseen kaupalliseen kaeytetoeoen"
+  },
+  "limitations": {
+    "contextWindow": "Pieni 2048 tokenin konteksti-ikkuna",
+    "noInstructionTuning": "Ei instruktioviritystae - vain koodin taeydennykseen",
+    "noFIM": "Ei Fill-in-the-Middle -tukea",
+    "olderTraining": "Koulutusdatan katkaisu 2022-06"
+  },
+  "models": {
+    "NinedayWang/PolyCoder-2.7B": {
+      "name": "PolyCoder 2.7B",
+      "description": "2.7B parametrin avoimen laehdekoodin malli, koulutettu 249GB monikielisellae koodilla koodigenerointiin"
+    }
+  },
+  "features": {
+    "codeCompletion": "Koodin taeydenys GPT-2-arkkitehtuurilla monikielisellae koodilla koulutettuna",
+    "codeGeneration": "Koodin generointi 12 ohjelmointikielellae",
+    "codeReview": "Peruskoodikatselmointi kuviopohjaisella virheiden tunnistuksella",
+    "codeExplanation": "Koodin toiminnallisuuden selittaeminen opituilla kuvioilla",
+    "multiLanguageSupport": "Tuki 12 ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "contextWindow": "2048 tokenin konteksti-ikkuna",
+    "localDeployment": "Taeysi paikallinen kaeytetoe avoimen laehdekoodin MIT-lisensoiduilla painoilla",
+    "mitLicense": "MIT-lisenssi vapaaseen kaupalliseen ja ei-kaupalliseen kaeytetoeoen",
+    "containerizable": "Kaeytetettaevissae Docker-konteissa skaalautuvaan paeattelyyn",
+    "batchProcessing": "Eraekaeisttelyn tuki useille pyynnoille"
+  }
+}

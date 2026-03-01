@@ -1,0 +1,43 @@
+{
+  "currency": "USD",
+  "unit": "1K characters",
+  "models": {
+    "tts-1": {
+      "input": 0,
+      "output": 0.015,
+      "description": "Standard quality model optimized for speed"
+    },
+    "tts-1-hd": {
+      "input": 0,
+      "output": 0.03,
+      "description": "High-definition quality model"
+    },
+    "gpt-4o-mini-tts": {
+      "input": 0,
+      "output": 0.02,
+      "description": "Advanced model with emotion control"
+    }
+  },
+  "features": {
+    "voiceOptions": {
+      "count": 6,
+      "voices": ["alloy", "echo", "fable", "onyx", "nova", "shimmer"],
+      "description": "Six high-quality voices"
+    },
+    "speedControl": {
+      "enabled": true,
+      "range": "0.25 - 4.0",
+      "description": "Adjustable speech speed"
+    },
+    "emotionControl": {
+      "enabled": true,
+      "models": ["gpt-4o-mini-tts"],
+      "description": "Emotion tags for expressive speech"
+    }
+  },
+  "notes": [
+    "Prices are per 1,000 characters",
+    "Speed control available for all models",
+    "Emotion control only available for gpt-4o-mini-tts"
+  ]
+}

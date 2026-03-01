@@ -1,0 +1,18 @@
+{
+  "currency": "USD",
+  "pricingModel": "per-image",
+  "details": {
+    "standard": {
+      "pricePerImage": 0.025,
+      "unit": "image",
+      "description": "Standard quality image generation (up to 2048x2048)"
+    }
+  },
+  "notes": [
+    "Pricing is per generated image",
+    "Same pricing for all task types (TEXT_IMAGE, INPAINTING, OUTPAINTING, etc.)",
+    "No additional cost for using reference images or masks",
+    "Virtual try-on and style presets included at no extra cost"
+  ],
+  "lastUpdated": "2025-01-23T00:00:00Z"
+}

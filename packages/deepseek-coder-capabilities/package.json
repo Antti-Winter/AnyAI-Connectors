@@ -1,0 +1,50 @@
+{
+  "name": "@anyai/deepseek-coder-capabilities",
+  "version": "1.0.0",
+  "description": "Capabilities metadata for DeepSeek Coder provider",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "capabilities",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "ai",
+    "deepseek",
+    "code-generation",
+    "capabilities",
+    "metadata"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anyai/anyai.git",
+    "directory": "packages/deepseek-coder-capabilities"
+  },
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

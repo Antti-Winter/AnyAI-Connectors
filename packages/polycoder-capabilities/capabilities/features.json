@@ -1,0 +1,61 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Code completion using GPT-2 architecture trained on 249GB of multi-language code"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate code functions and snippets across 12 programming languages"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Basic code review with pattern-based issue detection"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality based on learned code patterns"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 12 programming languages including C, C++, Java, Python, JavaScript",
+    "languages": [
+      "C",
+      "C#",
+      "C++",
+      "Go",
+      "Java",
+      "JavaScript",
+      "PHP",
+      "Python",
+      "Ruby",
+      "Rust",
+      "Scala",
+      "TypeScript"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "2048 token context window",
+    "contextWindow": 2048
+  },
+  "localDeployment": {
+    "supported": true,
+    "description": "Full local deployment support with open-source MIT-licensed weights"
+  },
+  "mitLicense": {
+    "supported": true,
+    "description": "MIT license allows free commercial and non-commercial use"
+  },
+  "containerizable": {
+    "supported": true,
+    "description": "Deployable in Docker containers for scalable inference"
+  },
+  "batchProcessing": {
+    "supported": true,
+    "description": "Batch processing support for multiple code generation requests"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "models": [
+    {
+      "id": "google-translate-v2",
+      "name": "Google Cloud Translation v2 (NMT)",
+      "description": "Neural Machine Translation model",
+      "capabilities": {
+        "languageDetection": true,
+        "batchTranslation": false,
+        "neuralMachineTranslation": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputCharPrice": 0.00002,
+        "outputCharPrice": 0,
+        "unit": "1 char"
+      }
+    }
+  ]
+}

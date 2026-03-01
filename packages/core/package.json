@@ -1,0 +1,47 @@
+{
+  "name": "@anyai/core",
+  "version": "1.0.0",
+  "description": "Core types and interfaces for AnyAI - AI-native API library",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "anthropic",
+    "openai",
+    "gemini",
+    "typescript",
+    "api"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "@vitest/coverage-v8": "^2.1.9",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  },
+  "files": [
+    "dist"
+  ]
+}

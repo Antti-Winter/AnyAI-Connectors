@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "Perplexity",
+    "description": "Realtids AI-sökning med citeringar och webbgrund"
+  },
+  "models": {
+    "sonar": {
+      "name": "Sonar",
+      "description": "Lätt, kostnadseffektiv sökmodell med grundning",
+      "useCase": "Snabba faktafrågor, ämnessammanfattningar, produktjämförelser, aktuella händelser"
+    },
+    "sonar-pro": {
+      "name": "Sonar Pro",
+      "description": "Avancerad sökning med dubbla citeringar och större kontext",
+      "useCase": "Djupgående forskning, komplexa flerstegsförfrågningar, akademisk forskning, professionell analys"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "webSearch": "Realtidswebbsökningsintegration",
+    "citations": "Automatiska citeringar för alla sökresultat",
+    "domainFiltering": "Filtrera efter specifika domäner (akademiska, SEC-anmälningar, pålitliga källor)",
+    "recencyFiltering": "Filtrera efter aktualitet (timme, dag, vecka, månad, år)",
+    "returnImages": "Returnera bilder från sökresultat",
+    "relatedQuestions": "Generera relaterade frågor för uppföljningsförfrågningar",
+    "contextWindow": "Stort kontextfönster för komplexa förfrågningar"
+  }
+}

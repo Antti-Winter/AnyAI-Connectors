@@ -1,0 +1,42 @@
+{
+  "provider": {
+    "name": "Udio AI",
+    "version": "1.0.0",
+    "apiVersion": "v2"
+  },
+  "modalities": ["music", "audio"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://udio.com",
+    "documentation": "https://udioapi.pro/docs",
+    "apiDocs": "https://udioapi.pro/docs"
+  },
+  "authentication": {
+    "type": "bearer",
+    "required": true,
+    "description": "API key required from udioapi.pro"
+  },
+  "rateLimits": {
+    "requestsPerSecond": 10,
+    "requestsPerMinute": 100,
+    "pollingInterval": "5-10 seconds recommended"
+  }
+}

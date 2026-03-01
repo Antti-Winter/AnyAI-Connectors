@@ -1,0 +1,63 @@
+{
+  "provider": {
+    "name": "Sightengine",
+    "description": "Reaaliaikainen sisällön moderaatio räätälöitävillä säännöillä ja usean mallin valinnalla. Tukee teksti-, kuva- ja videomoderaatiota yli 110 kategoriassa.",
+    "shortDescription": "Reaaliaikainen monipuolinen sisällön moderaatio"
+  },
+  "features": {
+    "customRules": "Luo mukautettuja moderaatiosääntöjä ja työnkulkuja",
+    "multiModelSelection": "Valitse ja yhdistä useita malleja yhdessä pyynnössä",
+    "realTimeModeration": "Reaaliaikainen sisällön moderaatio pienellä viiveellä",
+    "asyncVideoModeration": "Asynkroninen videomoderaatio callback-toiminnolla",
+    "webhookCallbacks": "Vastaanota moderaatiotulokset webhook-kutsuilla",
+    "customModels": "Kouluta mukautettuja moderaatiomalleja",
+    "batchProcessing": "Eräkäsittele useita kohteita tehokkaasti",
+    "granularCategories": "110+ yksityiskohtaista moderaatiokategoriaa"
+  },
+  "models": {
+    "nudity-2.1": {
+      "name": "Alastomuuden tunnistus 2.1",
+      "description": "Edistynyt alastomuuden ja seksuaalisen sisällön tunnistus"
+    },
+    "text-content": {
+      "name": "Tekstimoderaatio ML",
+      "description": "Koneoppimispohjainen tekstisisällön moderaatio"
+    },
+    "weapon": {
+      "name": "Aseiden tunnistus",
+      "description": "Tunnista aseet kuvissa ja videoissa"
+    },
+    "gore-2.0": {
+      "name": "Väkivaltaisen sisällön tunnistus 2.0",
+      "description": "Tunnista graafinen väkivalta ja väkivaltainen sisältö"
+    },
+    "offensive": {
+      "name": "Loukkaavan sisällön tunnistus",
+      "description": "Tunnista loukkaavat eleet ja sisältö"
+    },
+    "self-harm": {
+      "name": "Itsetuhoisen sisällön tunnistus",
+      "description": "Tunnista itsetuhoiseen käyttäytymiseen liittyvä sisältö"
+    }
+  },
+  "categories": {
+    "sexual": "Seksuaalinen sisältö",
+    "sexual/minors": "Alaikäisiä koskeva seksuaalinen sisältö",
+    "violence": "Väkivalta ja aseet",
+    "violence/graphic": "Graafinen väkivalta",
+    "hate": "Vihapuhe ja symbolit",
+    "harassment": "Häirintä ja kiusaaminen",
+    "self-harm": "Itsetuhoinen sisältö",
+    "illicit": "Laittomat aineet ja toiminta"
+  },
+  "useCases": [
+    "Käyttäjien luoman sisällön moderaatio",
+    "Sosiaalisen median alustan turvallisuus",
+    "Deittisovelluksen sisällön suodatus",
+    "Verkkokaupan tuotemoderaatio",
+    "Suoratoiston valvonta",
+    "Mukautetut moderaatiotyönkulut",
+    "Monipuolinen sisältöanalyysi",
+    "Reaaliaikainen turvallisuuden valvonta"
+  ]
+}

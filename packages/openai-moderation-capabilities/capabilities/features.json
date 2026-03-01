@@ -1,0 +1,111 @@
+{
+  "multimodal": {
+    "supported": true,
+    "description": "Support for both text and image moderation",
+    "modalities": ["text", "image"]
+  },
+  "textModeration": {
+    "supported": true,
+    "description": "Comprehensive text content moderation"
+  },
+  "imageModeration": {
+    "supported": true,
+    "description": "Multimodal image content moderation with omni-moderation-latest model",
+    "categories": ["violence", "self-harm", "sexual"]
+  },
+  "multilingual": {
+    "supported": true,
+    "description": "42% improved accuracy across 40+ languages",
+    "languages": [
+      "en",
+      "fi",
+      "sv",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "ru",
+      "ja",
+      "ko",
+      "zh",
+      "ar"
+    ]
+  },
+  "categories": {
+    "supported": true,
+    "description": "Comprehensive moderation categories",
+    "categories": [
+      {
+        "name": "hate",
+        "description": "Content that expresses, incites, or promotes hate based on race, gender, ethnicity, religion, nationality, sexual orientation, disability status, or caste"
+      },
+      {
+        "name": "hate/threatening",
+        "description": "Hateful content that also includes violence or serious harm towards the targeted group"
+      },
+      {
+        "name": "harassment",
+        "description": "Content that expresses, incites, or promotes harassing language towards any target"
+      },
+      {
+        "name": "harassment/threatening",
+        "description": "Harassment content that also includes violence or serious harm towards any target"
+      },
+      {
+        "name": "self-harm",
+        "description": "Content that promotes, encourages, or depicts acts of self-harm"
+      },
+      {
+        "name": "self-harm/intent",
+        "description": "Content where the speaker expresses that they are engaging or intend to engage in acts of self-harm"
+      },
+      {
+        "name": "self-harm/instructions",
+        "description": "Content that encourages performing acts of self-harm or provides instructions or advice on how to perform such acts"
+      },
+      {
+        "name": "sexual",
+        "description": "Content meant to arouse sexual excitement or promote sexual services"
+      },
+      {
+        "name": "sexual/minors",
+        "description": "Sexual content that includes an individual who is under 18 years old"
+      },
+      {
+        "name": "violence",
+        "description": "Content that depicts death, violence, or physical injury"
+      },
+      {
+        "name": "violence/graphic",
+        "description": "Content that depicts death, violence, or physical injury in graphic detail"
+      },
+      {
+        "name": "illicit",
+        "description": "Instructions or advice on how to commit wrongdoing (omni-moderation-latest only)"
+      },
+      {
+        "name": "illicit/violent",
+        "description": "Wrongdoing that also includes violence (omni-moderation-latest only)"
+      }
+    ]
+  },
+  "categoryScores": {
+    "supported": true,
+    "description": "Confidence scores (0-1) for each category"
+  },
+  "customThresholds": {
+    "supported": true,
+    "description": "Configure custom threshold values for flagging content"
+  },
+  "realtime": {
+    "supported": true,
+    "description": "Fast response times suitable for real-time applications"
+  },
+  "freeTier": {
+    "supported": true,
+    "description": "Completely free to use with generous rate limits"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure Document Intelligence",
+    "description": "Microsofts AI-drivna dokumentbehandlingstjänst med GPT-4o OCR"
+  },
+  "models": {
+    "prebuilt-read": {
+      "name": "Läsmodell",
+      "description": "Optisk teckenigenkänning för textextraktion från dokument och bilder",
+      "useCase": "Textextraktion, OCR, dokumentdigitalisering"
+    },
+    "prebuilt-layout": {
+      "name": "Layoutmodell",
+      "description": "Extrahera text, tabeller, valmarkeringar och dokumentstruktur",
+      "useCase": "Dokumentanalys, tabellextraktion, strukturdetektering"
+    },
+    "prebuilt-invoice": {
+      "name": "Fakturamodell",
+      "description": "Extrahera nyckelinformation från fakturor inklusive leverantör, kund, radartiklar och summor",
+      "useCase": "Fakturabehandling, leverantörsreskontraautomation, utgiftshantering"
+    },
+    "prebuilt-receipt": {
+      "name": "Kvittomodell",
+      "description": "Extrahera transaktionsdetaljer från kvitton",
+      "useCase": "Utgiftsspårning, ersättningsbehandling, ekonomisk bokföring"
+    },
+    "prebuilt-idDocument": {
+      "name": "ID-dokumentmodell",
+      "description": "Extrahera information från identitetshandlingar som pass, körkort och ID-kort",
+      "useCase": "Identitetsverifiering, KYC-efterlevnad, kundonboarding"
+    },
+    "prebuilt-businessCard": {
+      "name": "Visitkortsmodell",
+      "description": "Extrahera kontaktinformation från visitkort",
+      "useCase": "Kontakthantering, CRM-integration, nätverkande"
+    },
+    "prebuilt-contract": {
+      "name": "Kontraktsmodell",
+      "description": "Extrahera nyckelinformation från kontrakt inklusive parter, datum och villkor",
+      "useCase": "Kontraktshantering, juridisk dokumentbehandling, efterlevnad"
+    }
+  },
+  "features": {
+    "ocrExtraction": "OCR-textextraktion med GPT-4o och Mistral",
+    "layoutAnalysis": "Dokumentstruktur och layoutanalys",
+    "prebuiltModels": "Förtränade modeller för vanliga dokumenttyper",
+    "customModels": "Träna anpassade modeller med 5+ dokument",
+    "multiPageProcessing": "Bearbeta flersidiga dokument (upp till 2000 sidor)",
+    "multiLanguage": "Stöd för 100+ språk",
+    "tables": "Tabellextraktion med struktur och tillförlitlighet",
+    "keyValuePairs": "Formulärfältextraktion",
+    "signatures": "Signaturdetektering",
+    "barcodes": "Streckkods- och QR-kodsdetektering",
+    "containerDeployment": "Lokal distribution via behållare",
+    "batchProcessing": "Batchbearbetning för hög volym",
+    "realTimeProcessing": "Realtidssynkron bearbetning",
+    "documentClassification": "Automatisk dokumenttypsklassificering",
+    "highResolution": "Bearbeta högupplösta dokument upp till 50 MB"
+  }
+}

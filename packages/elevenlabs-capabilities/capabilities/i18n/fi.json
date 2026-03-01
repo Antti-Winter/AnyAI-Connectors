@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "ElevenLabs",
+    "description": "Korkealaatuinen tekstistä puheeksi -palvelu äänikloonauksella ja erittäin matalalla viiveellä"
+  },
+  "models": {
+    "eleven_turbo_v2_5": {
+      "name": "Turbo v2.5",
+      "description": "Erittäin matalan viiveen malli reaaliaikasovelluksiin (<75ms)"
+    },
+    "eleven_flash_v2_5": {
+      "name": "Flash v2.5",
+      "description": "Tasapainoinen nopeuden ja laadun malli yleiskäyttöön"
+    },
+    "eleven_multilingual_v2": {
+      "name": "Multilingual v2",
+      "description": "Korkein laatu, tukee 70+ kieltä luonnollisilla äänillä"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen äänivirtaus",
+    "voiceCloning": "Äänen kloonaus (pikaisesti ja ammattilaisesti)",
+    "emotionControl": "Hienosäädä äänen tunteita ja ilmaisua",
+    "ssml": "SSML-tuki edistyneeseen puheen hallintaan",
+    "multilingualSupport": "70+ kieltä tuettu",
+    "lowLatency": "Erittäin matala viive (<75ms Turbo-mallilla)",
+    "multipleFormats": "MP3, WAV, OGG -formaatit",
+    "customSampleRate": "Säädettävät näytteenottotaajuudet",
+    "speakerBoost": "Puhuja-tehoste selkeyteen",
+    "languageFiltering": "Suodata äänet kielen mukaan"
+  }
+}

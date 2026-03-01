@@ -1,0 +1,31 @@
+{
+  "provider": {
+    "name": "AWS Bedrock",
+    "version": "1.0.0",
+    "apiVersion": "2023-11-01"
+  },
+  "modalities": ["text", "image", "video", "audio"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-15T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://aws.amazon.com/bedrock/",
+    "documentation": "https://docs.aws.amazon.com/bedrock/"
+  }
+}

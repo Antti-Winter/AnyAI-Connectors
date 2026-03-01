@@ -1,0 +1,10 @@
+{
+  "provider": { "name": "Replicate Video", "description": "Teksti-video Replicate-alustalla" },
+  "models": {
+    "minimax-video-01": {
+      "name": "MiniMax Video-01",
+      "description": "6 sekunnin teksti-video-generointi"
+    }
+  },
+  "features": { "textToVideo": "Teksti-video", "aspectRatioControl": "Kuvasuhteen hallinta" }
+}

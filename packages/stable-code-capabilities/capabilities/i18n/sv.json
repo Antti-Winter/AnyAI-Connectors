@@ -1,0 +1,22 @@
+{
+  "provider": {
+    "name": "StableCode",
+    "description": "Grundläggande kodkompletteringsmodell av Stability AI med FIM-stöd"
+  },
+  "description": {
+    "summary": "Stable Code 3B är en 2.7B parameter grundläggande kodkompletteringsmodell med FIM-stöd och 16K kontext",
+    "whenToUse": "Använd för snabb kodkomplettering eller FIM-kompletteringar",
+    "whenNotToUse": "Använd inte för instruktionsbaserade uppgifter - använd stable-code-instruct"
+  },
+  "models": {
+    "stabilityai/stable-code-3b": {
+      "name": "Stable Code 3B",
+      "description": "2.7B parameter grundläggande kodkompletteringsmodell med FIM-stöd"
+    }
+  },
+  "features": {
+    "codeCompletion": "Vänster-till-höger kodkomplettering",
+    "fillInTheMiddle": "FIM-stöd med StarCoder-kompatibla tokens",
+    "edgeDeployment": "Kompakt modell för kantberäkning"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Azure Speech Services",
+    "description": "Microsoft Azure's comprehensive speech services offering TTS and STT"
+  },
+  "models": {
+    "neural-tts": {
+      "name": "Neural Text-to-Speech",
+      "description": "High-quality neural voices with natural prosody and emotion",
+      "useCase": "General-purpose TTS, conversational AI, content creation"
+    },
+    "custom-neural-tts": {
+      "name": "Custom Neural Voice",
+      "description": "Create custom neural voices tailored to your brand",
+      "useCase": "Brand-specific voice applications, unique voice identities"
+    },
+    "standard-stt": {
+      "name": "Standard Speech-to-Text",
+      "description": "Real-time and batch speech recognition",
+      "useCase": "Transcription, voice commands, accessibility features"
+    },
+    "custom-stt": {
+      "name": "Custom Speech-to-Text",
+      "description": "Custom speech models for domain-specific vocabulary",
+      "useCase": "Medical, legal, technical transcription with specialized terminology"
+    }
+  },
+  "features": {
+    "streaming": "Real-time audio streaming",
+    "voiceCloning": "Custom neural voice creation",
+    "ssml": "Advanced SSML support",
+    "multilingualSupport": "100+ languages and locales",
+    "emotionControl": "Speaking style and emotion control",
+    "realTimeTranscription": "Low-latency real-time transcription",
+    "speakerDiarization": "Speaker identification and separation",
+    "customPronunciation": "Custom pronunciation with phonemes"
+  }
+}

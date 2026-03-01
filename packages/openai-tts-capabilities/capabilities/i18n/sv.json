@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "OpenAI TTS",
+    "description": "Högkvalitativ text-till-tal från OpenAI"
+  },
+  "models": {
+    "tts-1": {
+      "name": "TTS-1",
+      "description": "Standardkvalitetsmodell optimerad för hastighet",
+      "useCase": "Snabb talsyntes för chatbots och applikationer"
+    },
+    "tts-1-hd": {
+      "name": "TTS-1-HD",
+      "description": "Högupplöst kvalitetsmodell",
+      "useCase": "Högkvalitativt ljud för podcasts och ljudböcker"
+    },
+    "gpt-4o-mini-tts": {
+      "name": "GPT-4o Mini TTS",
+      "description": "Avancerad modell med känslokontroll",
+      "useCase": "Expressivt tal med emotionella nyanser"
+    }
+  },
+  "voices": {
+    "alloy": "Mångsidig och balanserad röst",
+    "echo": "Tydlig och artikulerad mansröst",
+    "fable": "Uttrycksfull och engagerande röst",
+    "onyx": "Djup och auktoritativ mansröst",
+    "nova": "Varm och vänlig kvinnoröst",
+    "shimmer": "Klar och ljus kvinnoröst"
+  },
+  "features": {
+    "speedControl": "Justerbar talhastighet (0.25x - 4.0x)",
+    "emotionControl": "Känslotaggar för uttrycksfullt tal",
+    "voiceSelection": "Sex högkvalitativa röster",
+    "audioFormats": "Flera ljudformat",
+    "multilingualSupport": "Stöd för 15+ språk"
+  }
+}

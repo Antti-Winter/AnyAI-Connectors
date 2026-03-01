@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "replit/replit-code-v1_5-3b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via self-hosting or Hugging Face Inference API (rate-limited)"
+    },
+    "replit/replit-code-v1-3b": {
+      "input": 0.105,
+      "output": 0.105,
+      "description": "Available via AIML API at $0.105/1M tokens"
+    }
+  },
+  "features": {
+    "freeTier": {
+      "enabled": true,
+      "description": "v1.5 is free for self-hosting under Apache-2.0 license"
+    }
+  },
+  "notes": [
+    "Replit Code v1.5 is primarily available for self-hosting (Apache-2.0 license)",
+    "Hugging Face Inference API provides limited free access",
+    "AIML API hosts v1.0 at $0.105/1M tokens",
+    "GGUF quantizations available for efficient local deployment",
+    "Ollama support via codegpt/replit-code-v1_5-3b"
+  ]
+}

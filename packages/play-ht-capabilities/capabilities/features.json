@@ -1,0 +1,50 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time audio streaming via HTTP and WebSocket protocols"
+  },
+  "voiceCloning": {
+    "supported": true,
+    "description": "Clone voices using instant (30s audio) or professional (2-3h audio) mode with 99% accuracy"
+  },
+  "emotionControl": {
+    "supported": true,
+    "description": "Control voice emotion and style with temperature and emotion tags"
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 142 languages with automatic language detection"
+  },
+  "multipleVoices": {
+    "supported": true,
+    "description": "Access to 900+ ultra-realistic AI voices"
+  },
+  "multipleFormats": {
+    "supported": true,
+    "description": "Support for MP3, WAV, OGG, and FLAC audio formats"
+  },
+  "speedControl": {
+    "supported": true,
+    "description": "Adjustable speech speed from 0.5x to 2.0x"
+  },
+  "qualityTiers": {
+    "supported": true,
+    "description": "Multiple quality tiers: draft, low, medium, high, premium"
+  },
+  "httpStreaming": {
+    "supported": true,
+    "description": "Stream audio via HTTP for real-time playback"
+  },
+  "webSocketStreaming": {
+    "supported": true,
+    "description": "Stream audio via WebSocket for low-latency real-time applications"
+  },
+  "voiceFiltering": {
+    "supported": true,
+    "description": "Filter available voices by language, gender, and style"
+  },
+  "customPronunciation": {
+    "supported": false,
+    "description": "Custom pronunciation dictionaries (not yet available)"
+  }
+}

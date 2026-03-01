@@ -1,0 +1,69 @@
+{
+  "lastUpdated": "2025-01-26T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "Play3.0-mini",
+      "name": "Play 3.0 Mini",
+      "description": "Fast and cost-effective model for standard quality text-to-speech",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "emotionControl": false,
+        "multilingualSupport": true,
+        "lowLatency": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.00015,
+        "unit": "characters"
+      }
+    },
+    {
+      "id": "PlayHT2.0-turbo",
+      "name": "PlayHT 2.0 Turbo",
+      "description": "Balanced speed and quality with emotion control",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "emotionControl": true,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.00025,
+        "unit": "characters"
+      }
+    },
+    {
+      "id": "PlayHT2.0",
+      "name": "PlayHT 2.0",
+      "description": "Highest quality model with advanced emotion control and 900+ voices",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "emotionControl": true,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.0004,
+        "unit": "characters"
+      }
+    }
+  ]
+}

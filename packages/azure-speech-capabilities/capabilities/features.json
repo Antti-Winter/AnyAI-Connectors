@@ -1,0 +1,66 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time audio streaming for both TTS and STT"
+  },
+  "voiceCloning": {
+    "supported": true,
+    "description": "Create custom neural voices (30-60 min audio for lite, 300-2000 min for pro)"
+  },
+  "ssml": {
+    "supported": true,
+    "description": "Advanced SSML support for prosody, pitch, rate, volume, and phonetic pronunciation"
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 100+ languages and locales"
+  },
+  "emotionControl": {
+    "supported": true,
+    "description": "Control speaking style and emotion (neural voices)"
+  },
+  "realTimeTranscription": {
+    "supported": true,
+    "description": "Real-time speech-to-text transcription with low latency"
+  },
+  "batchTranscription": {
+    "supported": true,
+    "description": "Batch transcription for long audio files"
+  },
+  "speakerDiarization": {
+    "supported": true,
+    "description": "Identify and separate speakers in multi-speaker audio (custom STT)"
+  },
+  "customPronunciation": {
+    "supported": true,
+    "description": "Custom pronunciation with SSML phonemes"
+  },
+  "audioFormats": {
+    "supported": true,
+    "description": "Support for WAV, MP3, OGG, and other formats with customizable sample rates"
+  },
+  "punctuationAndCapitalization": {
+    "supported": true,
+    "description": "Automatic punctuation and capitalization in STT"
+  },
+  "profanityFilter": {
+    "supported": true,
+    "description": "Profanity filtering in speech recognition"
+  },
+  "languageIdentification": {
+    "supported": true,
+    "description": "Automatic language detection in STT"
+  },
+  "customModels": {
+    "supported": true,
+    "description": "Train custom speech models with domain-specific data"
+  },
+  "neuralVoices": {
+    "supported": true,
+    "description": "High-quality neural voices with natural prosody"
+  },
+  "multipleOutputFormats": {
+    "supported": true,
+    "description": "WAV (PCM 16kHz, 24kHz, 48kHz), MP3, OGG/Opus"
+  }
+}

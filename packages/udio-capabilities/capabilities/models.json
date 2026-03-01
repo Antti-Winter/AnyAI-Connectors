@@ -1,0 +1,47 @@
+{
+  "lastUpdated": "2025-01-30T00:00:00Z",
+  "source": "https://udioapi.pro/docs",
+  "models": [
+    {
+      "id": "udio-v1.5",
+      "name": "Udio V1.5",
+      "description": "Latest model with enhanced music quality and creativity",
+      "maxDuration": 240,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "lyrics": true,
+        "genreControl": true,
+        "customDuration": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.02,
+        "unit": "per generation"
+      },
+      "releaseDate": "2025-01"
+    },
+    {
+      "id": "udio-v1.5-allegro",
+      "name": "Udio V1.5 Allegro",
+      "description": "Faster generation with optimized speed",
+      "maxDuration": 240,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "lyrics": true,
+        "genreControl": true,
+        "customDuration": true,
+        "fasterGeneration": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.025,
+        "unit": "per generation"
+      },
+      "releaseDate": "2025-01"
+    }
+  ]
+}

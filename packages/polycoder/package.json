@@ -1,0 +1,55 @@
+{
+  "name": "@anyai/polycoder",
+  "version": "1.0.0",
+  "description": "PolyCoder 2.7B provider for AnyAI - Open-source GPT-2 based code generation model trained on 249GB of code across 12 programming languages",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "ai",
+    "polycoder",
+    "code-generation",
+    "code-completion",
+    "llm",
+    "huggingface",
+    "typescript",
+    "open-source"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anyai/anyai.git",
+    "directory": "packages/polycoder"
+  },
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

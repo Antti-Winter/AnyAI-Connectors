@@ -1,0 +1,20 @@
+{
+  "provider": {
+    "name": "Google Translate",
+    "tagline": "Laaja kielituki neuraalisella konekäännöksellä",
+    "description": "Google Cloud Translation API v2 tarjoaa käännökset yli 130 kielelle käyttäen neuraalista konekäännöstä. Paras valinta laajaan kielitukeen ja yleiskäyttöön."
+  },
+  "strengths": [
+    "Yli 130 tuettua kieltä - laajin kattavuus",
+    "Neuraalinen konekäännös (NMT) korkealaatuiseen tulokseen",
+    "Yksinkertainen API-integraatio",
+    "Ilmainen taso: 500K merkkiä/kk",
+    "Edullinen hinnoittelu: $20/M merkkiä"
+  ],
+  "useCases": [
+    "Laaja kielituki tarvitaan",
+    "Yleiskäyttöinen käännös",
+    "Kustannustehokas ratkaisu",
+    "Monikieliset sovellukset"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "lastUpdated": "2025-01-30T00:00:00Z",
+  "source": "https://docs.aws.amazon.com/textract/latest/dg/what-is.html",
+  "models": [
+    {
+      "id": "detect-document-text",
+      "name": "Detect Document Text",
+      "description": "Basic OCR for extracting text from documents",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"],
+      "capabilities": {
+        "textExtraction": true,
+        "handwriting": true,
+        "print": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.0015,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "analyze-document-tables",
+      "name": "Analyze Document (Tables)",
+      "description": "Extract text, tables, and document structure",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"],
+      "capabilities": {
+        "textExtraction": true,
+        "tables": true,
+        "structureDetection": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.015,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "analyze-document-forms",
+      "name": "Analyze Document (Forms)",
+      "description": "Extract text, forms, and key-value pairs",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"],
+      "capabilities": {
+        "textExtraction": true,
+        "forms": true,
+        "keyValuePairs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.05,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "analyze-expense",
+      "name": "Analyze Expense",
+      "description": "Extract information from receipts and invoices",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"],
+      "capabilities": {
+        "invoiceExtraction": true,
+        "receiptExtraction": true,
+        "lineItems": true,
+        "totals": true,
+        "vendor": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.05,
+        "unit": "page"
+      }
+    },
+    {
+      "id": "analyze-id",
+      "name": "Analyze ID",
+      "description": "Extract information from identity documents",
+      "supportedFormats": ["JPEG", "PNG"],
+      "capabilities": {
+        "passportExtraction": true,
+        "driverLicenseExtraction": true,
+        "idCardExtraction": true,
+        "personalInfo": true,
+        "documentNumber": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perDocument": 1.0,
+        "unit": "document"
+      }
+    },
+    {
+      "id": "analyze-document-queries",
+      "name": "Analyze Document (Queries)",
+      "description": "Answer specific questions about document content",
+      "supportedFormats": ["PDF", "JPEG", "PNG", "TIFF"],
+      "capabilities": {
+        "textExtraction": true,
+        "naturalLanguageQueries": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.065,
+        "unit": "page"
+      }
+    }
+  ]
+}

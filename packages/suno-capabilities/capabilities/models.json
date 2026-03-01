@@ -1,0 +1,106 @@
+{
+  "lastUpdated": "2025-01-28T00:00:00Z",
+  "source": "https://docs.sunoapi.org",
+  "models": [
+    {
+      "id": "chirp-v5",
+      "name": "Suno V5",
+      "description": "Latest model with enhanced quality, tonal variation, and creative approaches",
+      "maxDuration": 480,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "vocalGender": true,
+        "customMode": true,
+        "lyrics": true,
+        "video": true,
+        "multiStem": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.02,
+        "unit": "per generation"
+      },
+      "eloScore": 1293,
+      "releaseDate": "2025-09-23"
+    },
+    {
+      "id": "chirp-v4-5-plus",
+      "name": "Suno V4.5 Plus",
+      "description": "Most advanced v4 model with richer tonal variation",
+      "maxDuration": 480,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "vocalGender": true,
+        "customMode": true,
+        "lyrics": true,
+        "video": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.02,
+        "unit": "per generation"
+      },
+      "eloScore": 1208
+    },
+    {
+      "id": "chirp-v4-5",
+      "name": "Suno V4.5",
+      "description": "Excellent prompt understanding with faster generation",
+      "maxDuration": 480,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "vocalGender": true,
+        "customMode": true,
+        "lyrics": true,
+        "video": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.015,
+        "unit": "per generation"
+      }
+    },
+    {
+      "id": "chirp-v4",
+      "name": "Suno V4",
+      "description": "Enhanced vocal quality",
+      "maxDuration": 240,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "customMode": true,
+        "lyrics": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.01,
+        "unit": "per generation"
+      }
+    },
+    {
+      "id": "chirp-v3-5",
+      "name": "Suno V3.5",
+      "description": "Better song structure with clear verse/chorus",
+      "maxDuration": 240,
+      "supportedModalities": ["music", "audio", "vocals"],
+      "capabilities": {
+        "vocals": true,
+        "instrumental": true,
+        "customMode": true,
+        "lyrics": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perGeneration": 0.01,
+        "unit": "per generation"
+      }
+    }
+  ]
+}

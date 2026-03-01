@@ -1,0 +1,19 @@
+{
+  "currency": "USD",
+  "unit": "1M characters",
+  "models": {
+    "microsoft-translator-v3": {
+      "input": 10.0,
+      "output": 0
+    }
+  },
+  "plans": {
+    "free": {
+      "charactersPerMonth": 2000000,
+      "costPerMonth": 0
+    },
+    "standard": {
+      "costPerMillionChars": 10.0
+    }
+  }
+}

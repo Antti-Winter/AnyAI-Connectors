@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "name": "Google Document AI",
+    "description": "Google Cloud's AI-powered document understanding and data extraction"
+  },
+  "models": {
+    "ocr-processor": {
+      "name": "Enterprise Document OCR",
+      "description": "Detects and extracts text from PDFs and images in 200+ languages",
+      "useCase": "Basic text extraction, multilingual OCR, handwriting recognition"
+    },
+    "form-parser": {
+      "name": "Form Parser",
+      "description": "Extracts fields, values, and tables from standard forms without training",
+      "useCase": "Generic form processing, table extraction, key-value pair detection"
+    },
+    "invoice-parser": {
+      "name": "Invoice Parser",
+      "description": "Specialized processor for extracting data from invoices",
+      "useCase": "Invoice processing, vendor information, line items, totals"
+    },
+    "receipt-parser": {
+      "name": "Receipt Parser",
+      "description": "Extracts data from receipts including items, prices, and merchant info",
+      "useCase": "Expense tracking, receipt digitization, merchant data extraction"
+    },
+    "identity-document-parser": {
+      "name": "Identity Document Parser",
+      "description": "Extracts data from identity documents like passports and driver licenses",
+      "useCase": "Identity verification, KYC processes, document authentication"
+    },
+    "custom-extractor-flash": {
+      "name": "Custom Extractor (Gemini 2.5 Flash)",
+      "description": "Gemini 2.5 Flash-powered custom extraction with up to 15 pages/minute",
+      "useCase": "Custom document types, flexible field extraction, AI-powered parsing"
+    },
+    "custom-extractor-pro": {
+      "name": "Custom Extractor (Gemini 2.5 Pro)",
+      "description": "Gemini 2.5 Pro-powered custom extraction with up to 30 pages/minute",
+      "useCase": "Complex documents, advanced custom extraction, high-volume processing"
+    },
+    "contract-parser": {
+      "name": "Contract Parser",
+      "description": "Extracts clauses, parties, and terms from contracts",
+      "useCase": "Contract analysis, clause extraction, legal document processing"
+    }
+  },
+  "features": {
+    "enterpriseOCR": "Enterprise-grade OCR with 200+ languages",
+    "formParsing": "Form parsing without training",
+    "specializedProcessors": "Pre-trained specialized processors",
+    "customExtractors": "Gemini 2.5-powered custom extraction",
+    "tableExtraction": "Table structure and data extraction",
+    "entityExtraction": "Named entity recognition",
+    "batchProcessing": "Asynchronous batch processing",
+    "onlineProcessing": "Synchronous online processing",
+    "multiLanguage": "200+ language support",
+    "handwritingRecognition": "Handwriting recognition",
+    "documentClassification": "Automatic document classification",
+    "documentSplitting": "Multi-document splitting",
+    "qualityControl": "Confidence scores and quality metrics",
+    "containerDeployment": "On-premises container deployment"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Amazon Nova Canvas",
+    "description": "AWS Bedrocks bildgenereringstjänst för e-handel, reklam och varumärkeskonsistenta visuella element"
+  },
+  "models": {
+    "amazon.nova-canvas-v1:0": {
+      "description": "Grundmodell för högkvalitativ bildgenerering med 2Kx2K-upplösning, virtuell anprovning, precision redigering och företagsfunktioner"
+    }
+  },
+  "features": {
+    "textToImage": "Generera bilder från textbeskrivningar",
+    "inpainting": "Redigera specifika områden inuti masker",
+    "outpainting": "Utvidga bilder bortom gränser",
+    "backgroundRemoval": "Ta bort bakgrunder automatiskt",
+    "virtualTryOn": "Prova kläder och produkter virtuellt",
+    "colorGuidedGeneration": "Använd färgpaletter för att styra generering",
+    "imageVariation": "Skapa variationer och stileffekter",
+    "customDimensions": "Anpassade bilddimensioner (320-4096px)",
+    "stylePresets": "8 förtränade konstnärliga stilar",
+    "invisibleWatermarks": "Inbyggd innehållsautenticitet",
+    "brandCustomization": "Finjustera för varumärkeskonsistens",
+    "promptGuidance": "Detaljerade uppmaningar upp till 5000 tecken",
+    "seedControl": "Reproducerbara resultat med frön",
+    "maskBasedEditing": "Prompt- eller bildbaserad maskning"
+  },
+  "useCases": {
+    "ecommerce": "Produktvisualisering och virtuell anprovning",
+    "advertising": "Varumärkeskonsistenta marknadsföringsmaterial",
+    "contentCreation": "Högkvalitativ visuell innehållsgenerering",
+    "imageEditing": "Professionell bildredigering och förbättring"
+  }
+}

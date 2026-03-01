@@ -1,0 +1,29 @@
+{
+  "provider": {
+    "name": "Hive Moderation",
+    "description": "Visual content moderation with <200ms response time and 100M+ training annotations"
+  },
+  "features": {
+    "visualModeration": "Visual content moderation for images and videos",
+    "fastResponse": "Response time under 200ms for images",
+    "comprehensiveCategories": "25+ subclasses across 5 major categories",
+    "freeTier": "V3 Playground with 100 requests/day limit"
+  },
+  "categories": {
+    "sexual": "Sexual content and nudity",
+    "sexual/minors": "Child safety detection",
+    "violence": "Violence and weapons",
+    "violence/graphic": "Gore and graphic violence",
+    "hate": "Hate symbols and extremist imagery",
+    "harassment": "Bullying and harassment",
+    "self-harm": "Self-harm and suicide-related content",
+    "illicit": "Drugs and illicit substances"
+  },
+  "useCases": [
+    "User-generated content moderation",
+    "Live stream monitoring",
+    "Social media platform protection",
+    "E-commerce marketplace safety",
+    "Community forum moderation"
+  ]
+}

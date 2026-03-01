@@ -1,0 +1,111 @@
+{
+  "serverlessArchitecture": {
+    "supported": true,
+    "description": "Auto-scaling serverless indexes that scale compute independently from storage",
+    "benefits": [
+      "Pay only for what you use",
+      "No infrastructure management",
+      "Automatic scaling",
+      "Multi-cloud support (AWS, Azure, GCP)"
+    ]
+  },
+  "podBasedIndexes": {
+    "supported": true,
+    "description": "Dedicated pod-based indexes with predictable performance and pricing",
+    "podTypes": ["p1 (performance)", "s1 (storage)", "p2 (enhanced performance)"],
+    "features": ["Dedicated resources", "Predictable latency", "Fixed hourly pricing"]
+  },
+  "hybridSearch": {
+    "supported": true,
+    "description": "Combine semantic search with keyword search for better results",
+    "capabilities": [
+      "Sparse + dense embeddings",
+      "BM25 keyword matching",
+      "Semantic understanding",
+      "Combined ranking"
+    ]
+  },
+  "metadataFiltering": {
+    "supported": true,
+    "description": "Filter search results by metadata attributes",
+    "operators": ["$eq", "$ne", "$gt", "$gte", "$lt", "$lte", "$in", "$nin"],
+    "features": [
+      "Pre-filtering before search",
+      "Multiple filter conditions",
+      "Complex boolean logic"
+    ]
+  },
+  "namespaces": {
+    "supported": true,
+    "description": "Logical partitions within an index for data organization",
+    "benefits": ["Multi-tenancy support", "Data isolation", "Efficient querying", "Access control"]
+  },
+  "reranking": {
+    "supported": true,
+    "description": "Add precision to search results with rerankers",
+    "features": ["Boost relevant matches", "Cross-encoder models", "Improved relevance"]
+  },
+  "backupsAndRestores": {
+    "supported": true,
+    "description": "Create backups of indexes and restore from backups",
+    "features": ["Point-in-time backups", "Cross-region restore", "Fast restoration"],
+    "pricing": "$0.15/GB for restore"
+  },
+  "vectorOperations": {
+    "supported": true,
+    "description": "Complete CRUD operations on vectors",
+    "operations": ["upsert", "query", "fetch", "update", "delete", "list"],
+    "batchSupport": true,
+    "maxBatchSize": 100
+  },
+  "similarityMetrics": {
+    "supported": true,
+    "description": "Multiple similarity metrics for vector comparison",
+    "metrics": ["cosine", "euclidean", "dotproduct"],
+    "default": "cosine"
+  },
+  "multiCloudSupport": {
+    "supported": true,
+    "description": "Deploy indexes across multiple cloud providers",
+    "providers": ["AWS", "Microsoft Azure", "Google Cloud Platform"],
+    "regions": [
+      "aws: us-east-1, us-west-2, eu-west-1, ap-southeast-1",
+      "azure: eastus, westeurope",
+      "gcp: us-central1, europe-west1"
+    ]
+  },
+  "realTimeIndexing": {
+    "supported": true,
+    "description": "Vectors are indexed in real-time for immediate searchability",
+    "latency": "< 100ms for upsert to query"
+  },
+  "sdkSupport": {
+    "supported": true,
+    "description": "Official SDKs for multiple programming languages",
+    "languages": ["Python", "Node.js/TypeScript", "Java", "Go"],
+    "features": ["Type-safe APIs", "Automatic retry logic", "Connection pooling", "Error handling"]
+  },
+  "securityAndCompliance": {
+    "supported": true,
+    "description": "Enterprise-grade security and compliance",
+    "features": [
+      "SOC 2 Type II certified",
+      "GDPR compliant",
+      "Encryption at rest and in transit",
+      "Private endpoints (Enterprise)",
+      "Role-based access control",
+      "Audit logging"
+    ]
+  },
+  "monitoringAndObservability": {
+    "supported": true,
+    "description": "Built-in monitoring and metrics",
+    "features": [
+      "Real-time metrics",
+      "Query latency tracking",
+      "Usage analytics",
+      "Cost monitoring",
+      "API logs"
+    ]
+  }
+}

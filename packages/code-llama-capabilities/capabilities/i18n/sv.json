@@ -1,0 +1,92 @@
+{
+  "description": {
+    "summary": "Code Llama är en öppen källkodsmodell för kodgenerering från Meta AI, tillgänglig i flera storlekar (7B-70B parametrar).",
+    "detailed": "Code Llama erbjuder intelligent kodkomplettering, generering, felsökning och förklaring med en öppen källkodsmodell. Modellen finns i fyra storlekar (7B, 13B, 34B, 70B parametrar) och stöder 13+ programmeringsspråk. Gratis att använda via Hugging Face Inference API.",
+    "whenToUse": [
+      "Öppen källkodsprojekt och självständiga lösningar",
+      "Applikationer som kräver modelfinjustering för domänspecifika uppgifter",
+      "Utvecklare som vill ha en fritt tillgänglig kodgenereringsmodell",
+      "Projekt där man vill välja modellstorlek baserat på prestanda"
+    ],
+    "whenNotToUse": [
+      "När man behöver senaste träningsdata (Code Llama: september 2023)",
+      "Projekt som kräver kommersiell support eller SLA",
+      "Applikationer som behöver mycket stora kontextfönster (>16K tokens)"
+    ],
+    "bestFor": [
+      "Utvecklingsverktyg med öppen källkod",
+      "Självständigt värdade lösningar",
+      "Modelfinjustering för domänspecifika uppgifter",
+      "Kostnadseffektiv kodgenerering utan API-avgifter"
+    ],
+    "worstFor": [
+      "Produktionsanvändning som kräver kommersiell support",
+      "Applikationer som behöver senaste träningsdata",
+      "Mycket stora kontextfönster (använd alternativ som Claude eller GPT-4)"
+    ],
+    "quickDecisionGuide": [
+      {
+        "question": "Behöver du en öppen källkodsmodell för kodgenerering?",
+        "answer": "Code Llama är perfekt - Meta AI:s öppen källkodsmodell, gratis att använda"
+      },
+      {
+        "question": "Vill du finjustera modellen för din egen användning?",
+        "answer": "Code Llama stöder finjustering och finns i flera storlekar (7B-70B)"
+      },
+      {
+        "question": "Behöver du olika modeller för olika användningsfall?",
+        "answer": "Välj 7B för snabba uppgifter, 70B för komplexa problem"
+      }
+    ],
+    "expectedResponseTime": "100-500ms med mindre modeller (7B, 13B), 500-2000ms med större (34B, 70B)",
+    "costEstimatePerUse": "$0.00 (gratis via Hugging Face Inference API, med rate limits)"
+  },
+  "strengths": {
+    "openSource": "Öppen källkodsmodell från Meta AI",
+    "multipleModelSizes": "Fyra storlekar: 7B, 13B, 34B, 70B parametrar",
+    "freeTier": "Gratis att använda via Hugging Face Inference API",
+    "fineTuning": "Stöder finjustering för domänspecifika uppgifter",
+    "multiLanguage": "13+ programmeringsspråk stöds",
+    "fillInTheMiddle": "FIM-stöd för inbyggd kodkomplettering",
+    "localDeployment": "Kan köras lokalt eller i självständigt värdade miljöer"
+  },
+  "limitations": {
+    "trainingCutoff": "Träningsdata cutoff september 2023",
+    "apiAvailability": "Gratis API inkluderar rate limits",
+    "noCommercialSupport": "Ingen kommersiell support eller SLA",
+    "contextWindow": "16K token kontextfönster (mindre än nyaste modeller)"
+  },
+  "models": {
+    "codellama/CodeLlama-7b-hf": {
+      "name": "Code Llama 7B",
+      "description": "Snabb och effektiv kodgenerering med 7B parametrar - idealisk för realtids kodkomplettering"
+    },
+    "codellama/CodeLlama-13b-hf": {
+      "name": "Code Llama 13B",
+      "description": "Balanserad kodgenerering med 13B parametrar - bra för allmän användning"
+    },
+    "codellama/CodeLlama-34b-hf": {
+      "name": "Code Llama 34B",
+      "description": "Högkvalitativ kodgenerering med 34B parametrar - utmärkt för komplex kodgenerering"
+    },
+    "codellama/CodeLlama-70b-hf": {
+      "name": "Code Llama 70B",
+      "description": "Premium kodgenerering med 70B parametrar - bäst för komplexa uppgifter och kodgranskning"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med Fill-in-the-Middle (FIM) stöd",
+    "codeGeneration": "Generera kompletta funktioner och klasser från naturliga språkbeskrivningar",
+    "codeReview": "Automatiserad kodgranskning med problemdetektering och förbättringsförslag",
+    "codeExplanation": "Naturliga språkförklaringar av kodfunktionalitet",
+    "fillInTheMiddle": "Avancerat FIM-stöd för inline kodkomplettering",
+    "multiLanguageSupport": "Stöder 13+ programmeringsspråk inklusive TypeScript, Python, Java och mer",
+    "streaming": "Realtids streaming-svar för omedelbar feedback",
+    "openSource": "Öppen källkodsmodell, fritt att använda med flexibla hosting-alternativ",
+    "multipleModelSizes": "Välj från 7B, 13B, 34B eller 70B parametermodeller baserat på dina behov",
+    "contextWindow": "16K token kontextfönster för förståelse av stora kodbaser",
+    "huggingFaceIntegration": "Sömlös integration via Hugging Face Inference API",
+    "customizableParameters": "Finjustera temperatur, max tokens och andra parametrar",
+    "lowLatency": "Snabba inferenstider, särskilt med mindre modellvarianter"
+  }
+}

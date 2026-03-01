@@ -1,0 +1,90 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://docs.x.ai/docs/models",
+  "models": [
+    {
+      "id": "grok-4-fast-reasoning",
+      "name": "Grok-4-Fast (Reasoning)",
+      "description": "Fastest Grok model with chain-of-thought reasoning",
+      "contextWindow": 2000000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "grok-4-fast-non-reasoning",
+      "name": "Grok-4-Fast (Non-Reasoning)",
+      "description": "Fastest Grok model without reasoning for quick responses",
+      "contextWindow": 2000000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "reasoning": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "grok-4",
+      "name": "Grok-4",
+      "description": "Flagship Grok model with enhanced reasoning",
+      "contextWindow": 2000000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "grok-3.5",
+      "name": "Grok-3.5",
+      "description": "Balanced performance and cost",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "reasoning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-08"
+    }
+  ]
+}

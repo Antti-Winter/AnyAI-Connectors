@@ -1,0 +1,43 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "sonar": {
+      "input": 1.33,
+      "output": 1.33,
+      "searchCost": 5.0,
+      "searchUnit": "1000 searches",
+      "description": "Lightweight, cost-effective search model"
+    },
+    "sonar-pro": {
+      "input": 4.0,
+      "output": 20.0,
+      "searchCost": 5.0,
+      "searchUnit": "1000 searches",
+      "description": "Advanced search with enhanced citations"
+    }
+  },
+  "features": {
+    "domainFiltering": {
+      "enabled": true,
+      "description": "Filter search results by specific domains (e.g., academic sources, SEC filings)",
+      "cost": "Included"
+    },
+    "recencyFiltering": {
+      "enabled": true,
+      "description": "Filter search results by recency (hour, day, week, month, year)",
+      "cost": "Included"
+    },
+    "citations": {
+      "enabled": true,
+      "description": "Automatic citations for all search results",
+      "cost": "Included"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Search cost is $5 per 1000 searches (both models)",
+    "Domain and recency filtering are included at no extra cost",
+    "Sonar Pro provides approximately 2x more citations than Sonar"
+  ]
+}

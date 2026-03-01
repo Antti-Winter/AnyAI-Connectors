@@ -1,0 +1,75 @@
+{
+  "asyncGeneration": {
+    "supported": true,
+    "description": "Asynchronous music generation with task polling",
+    "pollingInterval": "5-10 seconds",
+    "typicalGenerationTime": "60-120 seconds"
+  },
+  "vocalGeneration": {
+    "supported": true,
+    "description": "Natural vocal generation with realistic singing",
+    "multiLanguage": true
+  },
+  "instrumentalMode": {
+    "supported": true,
+    "description": "Generate instrumental-only tracks without vocals"
+  },
+  "lyricsGeneration": {
+    "supported": true,
+    "description": "Custom lyrics support",
+    "free": true
+  },
+  "genreControl": {
+    "supported": true,
+    "description": "Control music genre with 20+ options",
+    "genres": [
+      "Pop",
+      "Rock",
+      "Hip Hop",
+      "Electronic",
+      "Jazz",
+      "Classical",
+      "Country",
+      "R&B",
+      "Metal",
+      "Folk",
+      "Blues",
+      "Reggae",
+      "Latin",
+      "Indie",
+      "Alternative",
+      "Punk",
+      "Soul",
+      "Funk",
+      "Dance",
+      "Ambient"
+    ]
+  },
+  "durationControl": {
+    "supported": true,
+    "description": "Customizable track duration",
+    "min": 30,
+    "max": 240,
+    "default": 180,
+    "unit": "seconds"
+  },
+  "formatSupport": {
+    "supported": true,
+    "description": "Multiple audio format support",
+    "formats": ["mp3", "wav", "ogg"]
+  },
+  "modelVersions": {
+    "supported": true,
+    "description": "Multiple model versions available",
+    "versions": ["V1.5", "V1.5 Allegro"]
+  },
+  "commercialUse": {
+    "supported": true,
+    "description": "Output suitable for commercial use"
+  },
+  "taskPolling": {
+    "supported": true,
+    "description": "Task-based async generation with status polling",
+    "statusTypes": ["pending", "processing", "completed", "failed"]
+  }
+}

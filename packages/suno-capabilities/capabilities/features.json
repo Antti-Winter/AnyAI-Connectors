@@ -1,0 +1,105 @@
+{
+  "asyncGeneration": {
+    "supported": true,
+    "description": "Asynchronous music generation with task polling",
+    "pollingInterval": "2-5 seconds",
+    "streamAvailableIn": "30-40 seconds",
+    "downloadAvailableIn": "2-3 minutes"
+  },
+  "vocalGeneration": {
+    "supported": true,
+    "description": "Natural vocal generation with realistic singing",
+    "vocalGender": ["male", "female"],
+    "multiLanguage": true,
+    "eloScore": 1293
+  },
+  "instrumentalMode": {
+    "supported": true,
+    "description": "Generate instrumental-only tracks without vocals"
+  },
+  "customMode": {
+    "supported": true,
+    "description": "Advanced control over music generation",
+    "parameters": ["prompt", "lyrics", "style", "genre", "mood", "tempo", "key"]
+  },
+  "lyricsGeneration": {
+    "supported": true,
+    "description": "AI-generated lyrics or custom lyrics support",
+    "free": true
+  },
+  "semanticControl": {
+    "supported": true,
+    "description": "Control music through semantic prompts",
+    "parameters": {
+      "styleWeight": {
+        "type": "number",
+        "min": 0,
+        "max": 1,
+        "default": 0.65
+      },
+      "weirdnessConstraint": {
+        "type": "number",
+        "min": 0,
+        "max": 1
+      },
+      "audioWeight": {
+        "type": "number",
+        "min": 0,
+        "max": 1
+      }
+    }
+  },
+  "videoGeneration": {
+    "supported": true,
+    "description": "Generate music videos with visualizations",
+    "free": true
+  },
+  "stemExport": {
+    "supported": true,
+    "description": "Multi-stem audio export for v5",
+    "models": ["chirp-v5"]
+  },
+  "extendGeneration": {
+    "supported": true,
+    "description": "Extend existing tracks",
+    "endpoints": ["/api/v1/generate/extend", "/api/v1/generate/upload-extend"]
+  },
+  "coverGeneration": {
+    "supported": true,
+    "description": "Transform audio into new styles while preserving melody",
+    "endpoints": ["/api/v1/generate/upload-cover"]
+  },
+  "vocalRemoval": {
+    "supported": true,
+    "description": "Separate vocals and instruments using stem separation",
+    "endpoints": ["/api/v1/vocal-removal/generate"]
+  },
+  "formatConversion": {
+    "supported": true,
+    "description": "Convert tracks to WAV format",
+    "formats": ["mp3", "wav"],
+    "endpoints": ["/api/v1/wav/generate"]
+  },
+  "webhookCallbacks": {
+    "supported": true,
+    "description": "Real-time notifications when tasks complete",
+    "free": true
+  },
+  "modelVersions": {
+    "supported": true,
+    "description": "Multiple model versions available",
+    "versions": ["V3.5", "V4", "V4.5", "V4.5 Plus", "V5"]
+  },
+  "commercialUse": {
+    "supported": true,
+    "description": "Watermark-free output suitable for commercial use"
+  },
+  "maxDuration": {
+    "v3-5": 240,
+    "v4": 240,
+    "v4-5": 480,
+    "v4-5-plus": 480,
+    "v5": 480,
+    "unit": "seconds"
+  }
+}

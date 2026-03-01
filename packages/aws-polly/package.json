@@ -1,0 +1,53 @@
+{
+  "name": "@anyai/aws-polly",
+  "version": "1.0.0",
+  "description": "AWS Polly Text-to-Speech provider for AnyAI - Neural TTS with SSML support and 100+ voices",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "ai",
+    "tts",
+    "text-to-speech",
+    "aws",
+    "amazon",
+    "polly",
+    "neural-tts",
+    "ssml",
+    "speech-synthesis",
+    "anyai",
+    "audio",
+    "multilingual"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "@aws-sdk/client-polly": "^3.1000.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

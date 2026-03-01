@@ -1,0 +1,31 @@
+{
+  "provider": {
+    "name": "Replicate Image",
+    "description": "Flermodells bildgenereringsplattform som kör FLUX-, Ideogram-, Recraft- och Seedream-modeller"
+  },
+  "models": {
+    "flux-1.1-pro": {
+      "name": "FLUX 1.1 Pro",
+      "description": "Högkvalitativ bildgenerering med FLUX Redux referensbildsstöd och anpassade dimensioner"
+    },
+    "ideogram-v3": {
+      "name": "Ideogram V3 Balanced",
+      "description": "Textåtergivningsspecialist med 60+ stilförinställningar och magisk prompt-förbättring"
+    },
+    "recraft-v3": {
+      "name": "Recraft V3",
+      "description": "Vektor- och SVG-generering med flera konstnärliga stilvarianter"
+    },
+    "bytedance-seedream-3": {
+      "name": "Bytedance Seedream-3",
+      "description": "Avancerad bildgenereringsmodell av Bytedance"
+    }
+  },
+  "features": {
+    "textToImage": "Text-till-bild-generering",
+    "asyncGeneration": "Asynkron jobbbaserad generering",
+    "customDimensions": "Anpassad bredd och höjd",
+    "textRendering": "Exakt textåtergivning",
+    "vectorGeneration": "SVG och vektorgrafik"
+  }
+}

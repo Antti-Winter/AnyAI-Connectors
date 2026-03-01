@@ -1,0 +1,63 @@
+{
+  "provider": {
+    "name": "Sightengine",
+    "description": "Real-time content moderation with customizable rules and multi-model selection. Supports text, image, and video moderation across 110+ categories.",
+    "shortDescription": "Real-time multi-modal content moderation"
+  },
+  "features": {
+    "customRules": "Create custom moderation rules and workflows",
+    "multiModelSelection": "Select and combine multiple models in a single request",
+    "realTimeModeration": "Real-time content moderation with low latency",
+    "asyncVideoModeration": "Asynchronous video moderation with callbacks",
+    "webhookCallbacks": "Receive moderation results via webhook callbacks",
+    "customModels": "Train custom moderation models",
+    "batchProcessing": "Batch process multiple items efficiently",
+    "granularCategories": "110+ detailed moderation categories"
+  },
+  "models": {
+    "nudity-2.1": {
+      "name": "Nudity Detection 2.1",
+      "description": "Advanced nudity and sexual content detection"
+    },
+    "text-content": {
+      "name": "Text Moderation ML",
+      "description": "Machine learning-based text content moderation"
+    },
+    "weapon": {
+      "name": "Weapon Detection",
+      "description": "Detect weapons in images and videos"
+    },
+    "gore-2.0": {
+      "name": "Gore Detection 2.0",
+      "description": "Detect graphic violence and gore content"
+    },
+    "offensive": {
+      "name": "Offensive Content Detection",
+      "description": "Detect offensive gestures and content"
+    },
+    "self-harm": {
+      "name": "Self-Harm Detection",
+      "description": "Detect self-harm related content"
+    }
+  },
+  "categories": {
+    "sexual": "Sexual content",
+    "sexual/minors": "Sexual content involving minors",
+    "violence": "Violence and weapons",
+    "violence/graphic": "Graphic violence and gore",
+    "hate": "Hate speech and symbols",
+    "harassment": "Harassment and bullying",
+    "self-harm": "Self-harm content",
+    "illicit": "Illicit substances and activities"
+  },
+  "useCases": [
+    "User-generated content moderation",
+    "Social media platform safety",
+    "Dating app content filtering",
+    "E-commerce product moderation",
+    "Live stream monitoring",
+    "Custom moderation workflows",
+    "Multi-modal content analysis",
+    "Real-time safety enforcement"
+  ]
+}

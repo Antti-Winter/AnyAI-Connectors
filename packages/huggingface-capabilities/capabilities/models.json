@@ -1,0 +1,120 @@
+{
+  "lastUpdated": "2025-01-20T00:00:00Z",
+  "source": "https://huggingface.co/models",
+  "models": [
+    {
+      "id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "name": "Mistral 7B Instruct v0.3",
+      "description": "Mistral AI 7B parameter instruction-tuned model",
+      "contextWindow": 32768,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.15,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-09"
+    },
+    {
+      "id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "name": "Llama 3.1 8B Instruct",
+      "description": "Meta Llama 3.1 8B instruction-tuned model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.18,
+        "outputTokenPrice": 0.18,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-12"
+    },
+    {
+      "id": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+      "name": "Llama 3.1 70B Instruct",
+      "description": "Meta Llama 3.1 70B instruction-tuned model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.65,
+        "outputTokenPrice": 0.8,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-12"
+    },
+    {
+      "id": "google/gemma-2-9b-it",
+      "name": "Gemma 2 9B IT",
+      "description": "Google Gemma 2 9B instruction-tuned model",
+      "contextWindow": 8192,
+      "maxOutputTokens": 2048,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.27,
+        "outputTokenPrice": 0.27,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-08"
+    },
+    {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "name": "Qwen 2.5 7B Instruct",
+      "description": "Alibaba Qwen 2.5 7B instruction-tuned model",
+      "contextWindow": 32768,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.18,
+        "outputTokenPrice": 0.18,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-06"
+    },
+    {
+      "id": "microsoft/Phi-3-mini-4k-instruct",
+      "name": "Phi-3 Mini 4K Instruct",
+      "description": "Microsoft Phi-3 Mini instruction-tuned model",
+      "contextWindow": 4096,
+      "maxOutputTokens": 2048,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.12,
+        "outputTokenPrice": 0.12,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    }
+  ]
+}

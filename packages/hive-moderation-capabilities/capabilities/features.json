@@ -1,0 +1,84 @@
+{
+  "multimodal": {
+    "supported": true,
+    "description": "Support for image and video moderation",
+    "modalities": ["image", "video"]
+  },
+  "textModeration": {
+    "supported": false,
+    "description": "Text moderation not supported by Hive V3 API"
+  },
+  "imageModeration": {
+    "supported": true,
+    "description": "Visual content moderation with <200ms response time",
+    "categories": ["sexual", "violence", "drugs", "hate", "harassment"]
+  },
+  "videoModeration": {
+    "supported": true,
+    "description": "Video moderation with frame-by-frame analysis",
+    "responseTime": "~10s for 30-second video"
+  },
+  "categories": {
+    "supported": true,
+    "description": "25+ subclasses across 5 major classes",
+    "categories": [
+      {
+        "name": "sexual",
+        "description": "Nudity, sexual content, and sexually suggestive material"
+      },
+      {
+        "name": "sexual/minors",
+        "description": "Child safety detection"
+      },
+      {
+        "name": "violence",
+        "description": "Violence, weapons, and physical harm"
+      },
+      {
+        "name": "violence/graphic",
+        "description": "Gore, blood, and graphic violence"
+      },
+      {
+        "name": "hate",
+        "description": "Hate symbols and extremist imagery"
+      },
+      {
+        "name": "harassment",
+        "description": "Bullying and harassment"
+      },
+      {
+        "name": "self-harm",
+        "description": "Self-harm and suicide-related content"
+      },
+      {
+        "name": "illicit",
+        "description": "Drugs, smoking, pills, and illicit substances"
+      }
+    ]
+  },
+  "categoryScores": {
+    "supported": true,
+    "description": "Confidence scores (0-1) for each classification class"
+  },
+  "customThresholds": {
+    "supported": true,
+    "description": "Configure custom threshold values (default: 0.9)"
+  },
+  "realtime": {
+    "supported": true,
+    "description": "<200ms response time for images, ~10s for videos"
+  },
+  "freeTier": {
+    "supported": true,
+    "description": "V3 Playground: 100 requests/day limit"
+  },
+  "trainingData": {
+    "supported": true,
+    "description": "100M+ training annotations"
+  },
+  "fileFormats": {
+    "supported": true,
+    "description": "jpg, png, gif, webp, mp4, webm",
+    "formats": ["jpg", "png", "gif", "webp", "mp4", "webm"]
+  }
+}

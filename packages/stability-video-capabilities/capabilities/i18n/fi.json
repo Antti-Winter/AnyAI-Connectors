@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Stability AI Video",
+    "description": "Kuva-video-generointi Stable Video Diffusionilla"
+  },
+  "models": {
+    "stable-video-diffusion-img2vid-xt": {
+      "name": "Stable Video Diffusion",
+      "description": "4 sekunnin kuva-video 768x512 resoluutiolla"
+    }
+  },
+  "features": {
+    "imageToVideo": "Kuva-video-generointi",
+    "seedControl": "Toistettava siemenellä",
+    "cfgScale": "CFG-asteikon hallinta",
+    "motionBucketId": "Liikkeen intensiteetin hallinta"
+  }
+}

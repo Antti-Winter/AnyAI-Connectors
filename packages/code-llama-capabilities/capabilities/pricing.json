@@ -1,0 +1,33 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "codellama/CodeLlama-7b-hf": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "codellama/CodeLlama-13b-hf": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "codellama/CodeLlama-34b-hf": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "codellama/CodeLlama-70b-hf": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "notes": [
+    "Code Llama is an open-source model by Meta",
+    "Free access via Hugging Face Inference API with rate limits",
+    "Can be self-hosted for unlimited usage",
+    "Commercial pricing available through Hugging Face Inference Endpoints",
+    "Rate limits: ~100 requests/min, ~100K tokens/min on free tier"
+  ]
+}

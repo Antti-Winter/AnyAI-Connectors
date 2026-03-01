@@ -1,0 +1,37 @@
+{
+  "provider": {
+    "name": "xAI Grok",
+    "description": "Avancerade AI-modeller från xAI med realtidssökfunktioner"
+  },
+  "models": {
+    "grok-4-fast-reasoning": {
+      "name": "Grok-4-Fast (Resonemang)",
+      "description": "Snabbaste Grok-modellen med steg-för-steg resonemang",
+      "useCase": "Komplexa resonemanguppgifter som kräver steg-för-steg analys"
+    },
+    "grok-4-fast-non-reasoning": {
+      "name": "Grok-4-Fast (Utan resonemang)",
+      "description": "Snabbaste Grok-modellen utan resonemang för snabba svar",
+      "useCase": "Realtidsapplikationer, snabba svar, enkla frågor"
+    },
+    "grok-4": {
+      "name": "Grok-4",
+      "description": "Flaggskeppsmodell med förbättrat resonemang",
+      "useCase": "Komplex resonemang, långa kontext uppgifter, forskning"
+    },
+    "grok-3.5": {
+      "name": "Grok-3.5",
+      "description": "Balanserad prestanda och kostnad",
+      "useCase": "Allmänna uppgifter, kostnadseffektiva lösningar"
+    }
+  },
+  "features": {
+    "streaming": "Realtids svarströmning",
+    "toolUse": "Funktionsanrop och verktyg",
+    "vision": "Nativ bildförståelse",
+    "contextWindow": "Upp till 2M token kontextfönster",
+    "reasoning": "Förbättrade resonemangsfunktioner",
+    "realTimeSearch": "Realtids X/web-sökintegration",
+    "jsonMode": "Tvinga strukturerad JSON-utdata"
+  }
+}

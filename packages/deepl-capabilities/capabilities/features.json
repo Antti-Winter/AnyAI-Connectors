@@ -1,0 +1,64 @@
+{
+  "translation": {
+    "supported": true,
+    "description": "High-accuracy neural machine translation",
+    "supportedLanguagePairs": 1860,
+    "languages": 31,
+    "accuracy": "industry-leading"
+  },
+  "glossary": {
+    "supported": true,
+    "description": "Custom terminology glossaries for consistent translations",
+    "maxGlossaries": 1000,
+    "maxEntriesPerGlossary": 5000,
+    "supportedFormats": ["tsv", "json"]
+  },
+  "formality": {
+    "supported": true,
+    "description": "Control translation formality level",
+    "options": ["default", "more", "less", "prefer_more", "prefer_less"],
+    "supportedLanguages": ["de", "fr", "it", "es", "nl", "pl", "pt-BR", "pt-PT", "ja", "ru"]
+  },
+  "contextAwareness": {
+    "supported": true,
+    "description": "Context-aware translation for improved accuracy",
+    "maxContextLength": 10000,
+    "languages": ["all"]
+  },
+  "languageDetection": {
+    "supported": true,
+    "description": "Automatic source language detection",
+    "accuracy": 0.98,
+    "supportedLanguages": 31
+  },
+  "batchProcessing": {
+    "supported": true,
+    "description": "Batch translation for multiple texts",
+    "maxTextsPerBatch": 50,
+    "maxCharsPerBatch": 130000
+  },
+  "preserveFormatting": {
+    "supported": true,
+    "description": "Preserve HTML/XML tags and formatting",
+    "supportedFormats": ["html", "xml", "text"]
+  },
+  "splitSentences": {
+    "supported": true,
+    "description": "Control sentence splitting behavior",
+    "options": ["0", "1", "nonewlines"],
+    "default": "1"
+  },
+  "nextGenLLM": {
+    "supported": true,
+    "description": "Next-generation LLM model for EN/JA/DE/KO/ZH",
+    "languages": ["en", "ja", "de", "ko", "zh"],
+    "enhancedContext": true,
+    "accuracy": 0.99
+  },
+  "deeplWrite": {
+    "supported": true,
+    "description": "Writing improvement and style optimization",
+    "features": ["toneControl", "styleControl", "grammarCorrection", "sentenceStructure"],
+    "supportedLanguages": ["en", "de"]
+  }
+}

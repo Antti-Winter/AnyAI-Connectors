@@ -1,0 +1,54 @@
+{
+  "provider": {
+    "name": "Stability AI",
+    "description": "Avancerad bildgenerering med Stable Diffusion-modeller: Core (balanserad), Ultra (högsta kvalitet), och SD3 (avancerad kontroll)"
+  },
+  "models": {
+    "stable-image-core": {
+      "name": "Stable Image Core",
+      "description": "Balanserad kvalitet och kostnad för allmän användning",
+      "useCase": "Allmän bildgenerering med bra kvalitet-kostnad-förhållande, stilalternativ och bildförhållandekontroll"
+    },
+    "stable-image-ultra": {
+      "name": "Stable Image Ultra",
+      "description": "Högsta kvalitet med överlägsen detalj",
+      "useCase": "Premium-bildgenerering som kräver maximal kvalitet, fina detaljer och fotorealistiska resultat"
+    },
+    "sd3-medium": {
+      "name": "Stable Diffusion 3 Medium",
+      "description": "SD3 medium-modell med avancerade funktioner",
+      "useCase": "Balanserad SD3-generering med CFG-skala, stegkontroll och img2img-funktioner"
+    },
+    "sd3-large": {
+      "name": "Stable Diffusion 3 Large",
+      "description": "SD3 large-modell för högsta kvalitet",
+      "useCase": "Premium SD3-generering med maximal kvalitet och avancerad parameterkontroll"
+    },
+    "sd3-large-turbo": {
+      "name": "Stable Diffusion 3 Large Turbo",
+      "description": "SD3 large turbo för snabb, högkvalitativ generering",
+      "useCase": "Snabb SD3-generering med hög kvalitet, idealisk för realtidsapplikationer och batchbearbetning"
+    }
+  },
+  "features": {
+    "textToImage": "Generera bilder från textbeskrivningar",
+    "img2img": "Transformera befintliga bilder baserat på beskrivningar (endast SD3-modeller, styrka 0.0-1.0)",
+    "inpainting": "Fyll i maskerade områden baserat på beskrivningar",
+    "outpainting": "Utvidga bilder bortom deras gränser (vänster, höger, upp, ner)",
+    "controlSketch": "Transformera grova skisser till polerade resultat",
+    "controlStructure": "Bibehåll strukturell integritet från referens",
+    "controlStyle": "Applicera konstnärlig stil från referensbild",
+    "upscaling": "Skala upp bilder (konservativt, snabbt, kreativt läge)",
+    "stylePresets": "17 fördefinierade konstnärliga stilar (fotografisk, anime, 3d-modell, etc.)",
+    "aspectRatios": "Flera bildförhållanden (1:1, 16:9, 9:16, etc.)",
+    "negativePrompts": "Specificera vad som ska undvikas i genereringen",
+    "seed": "Deterministisk generering med seed-värden",
+    "cfgScale": "Klassificerar-fri vägledningsskalakontroll (SD3)",
+    "steps": "Diffusionsstegkontroll (SD3)",
+    "removeBackground": "Segmentera förgrund och ta bort bakgrund",
+    "searchAndReplace": "Hitta och ersätt specifika element",
+    "erase": "Ta bort objekt med intelligent fyllning",
+    "searchAndRecolor": "Sök och ändra färg på specifika element (hex/RGB färger)",
+    "replaceBackgroundAndRelight": "Byt bakgrund och justera belysning (async operation)"
+  }
+}

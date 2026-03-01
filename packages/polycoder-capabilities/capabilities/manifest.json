@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "PolyCoder",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["code"],
+  "supportedLanguages": [
+    "c",
+    "csharp",
+    "cpp",
+    "go",
+    "java",
+    "javascript",
+    "php",
+    "python",
+    "ruby",
+    "rust",
+    "scala",
+    "typescript",
+    "haskell"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2026-03-01T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://github.com/VHellendoorn/Code-LMs",
+    "documentation": "https://huggingface.co/NinedayWang/PolyCoder-2.7B",
+    "apiDocs": "https://huggingface.co/docs/api-inference"
+  },
+  "authentication": {
+    "type": "api_key",
+    "headerName": "Authorization",
+    "prefix": "Bearer"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 100,
+    "tokensPerMinute": 100000
+  }
+}

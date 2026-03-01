@@ -1,0 +1,35 @@
+{
+  "provider": {
+    "name": "Hive Moderation",
+    "version": "1.0.0",
+    "apiVersion": "v3"
+  },
+  "modalities": ["image", "video"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "authentication": {
+    "type": "token",
+    "required": true,
+    "description": "API token required from Hive"
+  },
+  "rateLimits": {
+    "requestsPerDay": 100,
+    "description": "V3 Playground: 100 requests/day limit"
+  },
+  "lastUpdated": "2025-10-30T00:00:00Z"
+}

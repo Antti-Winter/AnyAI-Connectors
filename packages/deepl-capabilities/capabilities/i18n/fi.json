@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "name": "DeepL",
+    "description": "Alan johtava neuraalikonekäännöspalvelu"
+  },
+  "models": {
+    "deepl-translate-v2": {
+      "name": "DeepL Translate v2",
+      "description": "Tavallinen käännösmalli korkean tarkkuuden kanssa 31 kielelle",
+      "useCase": "Yleiskäyttöinen kääntäminen, asiakirjakäännökset, reaaliaikainen viestintä"
+    },
+    "deepl-translate-llm": {
+      "name": "DeepL Translate Seuraavan Sukupolven LLM",
+      "description": "Seuraavan sukupolven LLM-malli EN/JA/DE/KO/ZH-kielille parannetulla kontekstin ymmärryksellä",
+      "useCase": "Kontekstitietoinen kääntäminen, vivahteikkaat merkitykset, idiomaattiset ilmaisut"
+    },
+    "deepl-write": {
+      "name": "DeepL Write",
+      "description": "Kirjoittamisen parantaminen ja tyylioptimointi EN/DE-kielille",
+      "useCase": "Sisällön hiominen, kieliopin korjaus, sävyn säätäminen"
+    }
+  },
+  "features": {
+    "translation": "Korkean tarkkuuden neuraalikonekäännös",
+    "glossary": "Mukautetut terminologiasanastot johdonmukaisiin käännöksiin",
+    "formality": "Käännöksen muodollisuustason hallinta",
+    "contextAwareness": "Kontekstitietoinen kääntäminen parannetun tarkkuuden saavuttamiseksi",
+    "languageDetection": "Automaattinen lähdekielen tunnistus",
+    "batchProcessing": "Eräkäännös useille teksteille",
+    "preserveFormatting": "HTML/XML-tagien ja muotoilun säilyttäminen",
+    "nextGenLLM": "Seuraavan sukupolven LLM-malli parannettuun kontekstiin",
+    "deeplWrite": "Kirjoittamisen parantaminen ja tyylioptimointi"
+  },
+  "strengths": [
+    "Korkein tarkkuus eurooppalaisille kielille",
+    "Erinomainen kontekstin ymmärrys",
+    "Luonnollisen kuuloiset käännökset",
+    "Säilyttää vivahteikkuuden ja sävyn",
+    "Nopea käsittely",
+    "Erinomainen teknisen sisällön käsittely"
+  ],
+  "useCases": {
+    "bestFor": [
+      "Eurooppalaiset kieliparit (erityisesti DE, FR, ES, IT)",
+      "Yritysviestintä, joka vaatii muodollisuuden hallintaa",
+      "Tekninen dokumentaatio mukautetuilla sanastoilla",
+      "Sisältö, joka vaatii luonnollisia, idiomaattisia käännöksiä",
+      "Suuret käännösprojektit"
+    ],
+    "notIdealFor": [
+      "Kielet, jotka eivät kuulu 31 tuettuun kieleen",
+      "Reaaliaikainen puhekäännös",
+      "Multimodaalinen sisältö (kuvat, ääni, video)"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "WizardCoder",
+    "description": "High-accuracy instruction-tuned code generation model by WizardLM team"
+  },
+  "models": {
+    "WizardLM/WizardCoder-15B-V1.0": {
+      "description": "15B parameter instruction-tuned model for high-accuracy code generation"
+    },
+    "WizardLM/WizardCoder-Python-34B-V1.0": {
+      "description": "34B parameter Python-specialized model for expert-level Python code generation"
+    },
+    "WizardLM/WizardCoder-33B-V1.1": {
+      "description": "33B parameter model with improved performance across all coding tasks"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion with instruction-tuned accuracy",
+    "codeGeneration": "Generate complete code from natural language instructions",
+    "codeReview": "Automated code review with issue detection",
+    "codeExplanation": "Explain code functionality in natural language",
+    "fillInTheMiddle": "FIM support for inline code completion",
+    "instructionTuned": "Evol-Instruct training for superior instruction following",
+    "multiLanguageSupport": "Support for 13+ programming languages",
+    "streaming": "Real-time streaming responses",
+    "multipleModelSizes": "Available in 15B, 33B, and 34B parameter sizes",
+    "contextWindow": "Up to 16K token context window",
+    "huggingFaceIntegration": "Seamless Hugging Face Inference API integration",
+    "automatedBoilerplate": "Automated boilerplate code generation",
+    "customizableParameters": "Configurable temperature, max tokens, and completions"
+  }
+}

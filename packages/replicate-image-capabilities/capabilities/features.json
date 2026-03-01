@@ -1,0 +1,34 @@
+{
+  "textToImage": {
+    "supported": true,
+    "description": "Generate images from text prompts"
+  },
+  "asyncGeneration": {
+    "supported": true,
+    "description": "Job-based asynchronous image generation with polling"
+  },
+  "customDimensions": {
+    "supported": true,
+    "description": "Custom width and height (FLUX: 256-1440px, multiples of 32)"
+  },
+  "imageToImage": {
+    "supported": true,
+    "description": "FLUX Redux - reference image guidance"
+  },
+  "textRendering": {
+    "supported": true,
+    "description": "Accurate text rendering in images (Ideogram V3)"
+  },
+  "vectorGeneration": {
+    "supported": true,
+    "description": "SVG and vector graphics (Recraft V3)"
+  },
+  "stylePresets": {
+    "supported": true,
+    "description": "60+ style presets for Ideogram V3"
+  },
+  "multiModel": {
+    "supported": true,
+    "description": "Multiple models: FLUX, Ideogram, Recraft, Seedream"
+  }
+}

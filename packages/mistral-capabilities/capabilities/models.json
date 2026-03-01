@@ -1,0 +1,190 @@
+{
+  "lastUpdated": "2025-01-17T00:00:00Z",
+  "source": "https://docs.mistral.ai/getting-started/models/",
+  "models": [
+    {
+      "id": "mistral-large-latest",
+      "name": "Mistral Large",
+      "description": "Top-tier reasoning for high-complexity tasks",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false,
+        "agentsAPI": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.0,
+        "outputTokenPrice": 6.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "mistral-small-latest",
+      "name": "Mistral Small",
+      "description": "Cost-efficient reasoning for lightweight tasks",
+      "contextWindow": 32000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.2,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "codestral-latest",
+      "name": "Codestral",
+      "description": "Cutting-edge generative model for code",
+      "contextWindow": 32000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false,
+        "fillInMiddle": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.3,
+        "outputTokenPrice": 0.9,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "pixtral-large-latest",
+      "name": "Pixtral Large",
+      "description": "Frontier-class multimodal model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.0,
+        "outputTokenPrice": 6.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "pixtral-12b-2409",
+      "name": "Pixtral 12B",
+      "description": "Multimodal model for vision tasks",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.15,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-09"
+    },
+    {
+      "id": "ministral-3b-latest",
+      "name": "Ministral 3B",
+      "description": "Edge model for on-device inference",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.04,
+        "outputTokenPrice": 0.04,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "ministral-8b-latest",
+      "name": "Ministral 8B",
+      "description": "Edge model for low-latency workloads",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.1,
+        "outputTokenPrice": 0.1,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "mistral-ocr-latest",
+      "name": "Mistral OCR",
+      "description": "OCR model for text extraction from documents and images",
+      "contextWindow": 128000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": true,
+        "ocr": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.0,
+        "outputTokenPrice": 6.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "voxtral-mini-latest",
+      "name": "Voxtral Mini",
+      "description": "Audio transcription model",
+      "contextWindow": 0,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["audio"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "transcription": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "per minute"
+      },
+      "trainingDataCutoff": "2024-10"
+    }
+  ]
+}

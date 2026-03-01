@@ -1,0 +1,35 @@
+{
+  "provider": {
+    "name": "DALL-E",
+    "description": "OpenAI:n kuvageneraattorimallit: DALL-E 3 (HD-laatu, tyylit), DALL-E 2 (muokkaus), ja GPT-Image-1 (tekstin renderöinti, inpainting)"
+  },
+  "models": {
+    "dall-e-3": {
+      "name": "DALL-E 3",
+      "description": "Korkealaatuinen kuvageneraatio HD-tuella ja tyylivalinnoilla",
+      "useCase": "Premium-kuvageneraatio luonnollisilla tai elävillä tyyleillä, HD-laadulla ja vaaka-/pystymuodoilla"
+    },
+    "dall-e-2": {
+      "name": "DALL-E 2",
+      "description": "Kustannustehokas kuvageneraatio ja -muokkaus",
+      "useCase": "Budjettiystävällinen kuvageneraatio, muokkaus ja inpainting eräkäsittelytuella"
+    },
+    "gpt-image-1": {
+      "name": "GPT-Image-1",
+      "description": "Edistynyt multimodaalinen kuvageneraatio tekstin renderöinnillä ja inpainting-tuella",
+      "useCase": "Monimutkainen kuvageneraatio, joka vaatii tarkkaa tekstin renderöintiä, edistynyttä inpaintingia tai korkealaatuisia tuloksia"
+    }
+  },
+  "features": {
+    "textToImage": "Generoi kuvia tekstikuvauksista",
+    "imageEditing": "Muokkaa olemassa olevia kuvia maskeilla",
+    "inpainting": "Täytä peitetyt alueet kuvauksien perusteella",
+    "textRendering": "Tarkka tekstin renderöinti kuvissa (GPT-Image-1)",
+    "hdQuality": "Teräväpiirtokuvien generointi",
+    "styles": "Luonnollinen tai elävä tyylivalinta (DALL-E 3)",
+    "sizes": "Useita resoluutioita: neliö, vaaka ja pysty",
+    "batchGeneration": "Generoi useita kuvia per pyyntö (DALL-E 2, GPT-Image-1)",
+    "revisedPrompts": "Optimoidut kuvaukset palautetaan (DALL-E 3)",
+    "safetyFilters": "Sisällön moderointi C2PA-metatiedoilla"
+  }
+}

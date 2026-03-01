@@ -1,0 +1,29 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "stable-video-diffusion-img2vid-xt",
+      "name": "Stable Video Diffusion",
+      "description": "Image-to-video model generating 4-second videos at 768x512 resolution",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "imageToVideo": true,
+        "textToVideo": false,
+        "fixedDuration": 4,
+        "fixedResolution": "768x512",
+        "seedControl": true,
+        "cfgScale": true,
+        "motionBucketId": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.05,
+        "unit": "per generation"
+      }
+    }
+  ]
+}

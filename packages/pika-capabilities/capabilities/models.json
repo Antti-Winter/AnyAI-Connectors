@@ -1,0 +1,29 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "pika-2.2",
+      "name": "Pika 2.2",
+      "description": "Latest Pika model with text-to-video and image-to-video capabilities",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "image", "video"],
+      "capabilities": {
+        "textToVideo": true,
+        "imageToVideo": true,
+        "cameraControls": true,
+        "negativePrompts": true,
+        "seedControl": true,
+        "webhookSupport": true,
+        "maxDuration": 10
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.1,
+        "unit": "per generation"
+      }
+    }
+  ]
+}

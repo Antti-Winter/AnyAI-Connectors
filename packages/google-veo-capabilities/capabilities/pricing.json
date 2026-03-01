@@ -1,0 +1,7 @@
+{
+  "currency": "USD",
+  "unit": "per second",
+  "models": {
+    "veo-001": { "input": 0, "output": 0.08, "description": "$0.08 per second of generated video" }
+  }
+}

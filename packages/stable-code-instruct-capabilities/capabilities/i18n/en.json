@@ -1,0 +1,26 @@
+{
+  "provider": {
+    "name": "StableCodeInstruct",
+    "description": "Compact instruction-tuned code generation model by Stability AI, designed for edge deployment"
+  },
+  "models": {
+    "stabilityai/stable-code-instruct-3b": {
+      "description": "2.7B parameter instruction-tuned model with DPO and SFT training for high-accuracy code generation"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion with DPO-optimized accuracy",
+    "codeGeneration": "Generate complete code from natural language instructions",
+    "codeReview": "Automated code review with issue detection",
+    "codeExplanation": "Explain code functionality in natural language",
+    "fillInTheMiddle": "FIM support for inline code completion",
+    "instructionTuned": "DPO + SFT training for superior instruction following",
+    "multiLanguageSupport": "Support for 13+ programming languages",
+    "streaming": "Real-time streaming responses",
+    "edgeDeployment": "Compact 2.7B model designed for edge and laptop deployment",
+    "contextWindow": "16K token context window",
+    "huggingFaceIntegration": "Seamless Hugging Face Inference API integration",
+    "sqlGeneration": "Explicit SQL generation support",
+    "customizableParameters": "Configurable temperature, max tokens, and completions"
+  }
+}

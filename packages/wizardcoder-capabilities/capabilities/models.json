@@ -1,0 +1,78 @@
+{
+  "lastUpdated": "2025-01-28T00:00:00Z",
+  "source": "https://huggingface.co/WizardLM",
+  "models": [
+    {
+      "id": "WizardLM/WizardCoder-15B-V1.0",
+      "name": "WizardCoder 15B V1.0",
+      "description": "15B parameter instruction-tuned model based on StarCoder, trained with Evol-Instruct for high-accuracy code generation",
+      "contextWindow": 8192,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-06"
+    },
+    {
+      "id": "WizardLM/WizardCoder-Python-34B-V1.0",
+      "name": "WizardCoder Python 34B V1.0",
+      "description": "34B parameter Python-specialized model based on Code Llama Python, optimized for Python code generation",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-09"
+    },
+    {
+      "id": "WizardLM/WizardCoder-33B-V1.1",
+      "name": "WizardCoder 33B V1.1",
+      "description": "33B parameter model based on DeepSeek Coder, latest version with improved performance across all coding tasks",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-11"
+    }
+  ]
+}

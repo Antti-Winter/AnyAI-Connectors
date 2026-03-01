@@ -1,0 +1,35 @@
+{
+  "models": [
+    {
+      "id": "amazon.nova-canvas-v1:0",
+      "name": "Amazon Nova Canvas v1.0",
+      "version": "1.0",
+      "maxResolution": "2048x2048",
+      "pricing": {
+        "standard": 0.025
+      },
+      "capabilities": {
+        "textToImage": true,
+        "inpainting": true,
+        "outpainting": true,
+        "backgroundRemoval": true,
+        "virtualTryOn": true,
+        "colorGuidedGeneration": true,
+        "imageVariation": true,
+        "customDimensions": true,
+        "stylePresets": 8,
+        "invisibleWatermarks": true,
+        "brandCustomization": true
+      },
+      "constraints": {
+        "minDimension": 320,
+        "maxDimension": 4096,
+        "maxTotalPixels": 4194304,
+        "dimensionMultiple": 16,
+        "minAspectRatio": 0.25,
+        "maxAspectRatio": 4.0
+      },
+      "regions": ["us-east-1", "eu-west-1", "ap-northeast-1"]
+    }
+  ]
+}

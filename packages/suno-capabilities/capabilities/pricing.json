@@ -1,0 +1,49 @@
+{
+  "currency": "USD",
+  "unit": "per generation",
+  "models": {
+    "chirp-v5": {
+      "perGeneration": 0.02,
+      "description": "Latest model with highest quality"
+    },
+    "chirp-v4-5-plus": {
+      "perGeneration": 0.02,
+      "description": "Advanced model with richer tonal variation"
+    },
+    "chirp-v4-5": {
+      "perGeneration": 0.015,
+      "description": "Fast generation with excellent prompts"
+    },
+    "chirp-v4": {
+      "perGeneration": 0.01,
+      "description": "Enhanced vocal quality"
+    },
+    "chirp-v3-5": {
+      "perGeneration": 0.01,
+      "description": "Better song structure"
+    }
+  },
+  "features": {
+    "lyricsGeneration": {
+      "enabled": true,
+      "cost": 0,
+      "description": "Free lyrics generation"
+    },
+    "videoGeneration": {
+      "enabled": true,
+      "cost": 0,
+      "description": "Free music video generation"
+    },
+    "stemExport": {
+      "enabled": true,
+      "cost": 0,
+      "description": "Multi-stem export for v5"
+    }
+  },
+  "notes": [
+    "Prices are per generation (each request generates 2 songs)",
+    "Third-party API pricing (sunoapi.org)",
+    "Watermark-free output suitable for commercial use",
+    "Webhook callbacks included at no extra cost"
+  ]
+}

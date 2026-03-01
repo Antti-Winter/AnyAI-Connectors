@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Amazon Nova Reel",
+    "description": "Text-till-video och bild-till-video från AWS"
+  },
+  "models": {
+    "amazon.nova-reel-v1:0": {
+      "name": "Amazon Nova Reel v1",
+      "description": "6-sekunders videogenerering"
+    }
+  },
+  "features": {
+    "textToVideo": "Text-till-video",
+    "imageToVideo": "Bild-till-video",
+    "cameraMotionControl": "Kamerarörelse kontroll",
+    "seedControl": "Frökontroll"
+  }
+}

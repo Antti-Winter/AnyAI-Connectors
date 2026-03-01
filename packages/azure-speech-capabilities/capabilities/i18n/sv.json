@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Azure Speech Services",
+    "description": "Microsofts omfattande taltjänster som erbjuder TTS och STT"
+  },
+  "models": {
+    "neural-tts": {
+      "name": "Neural text-till-tal",
+      "description": "Högkvalitativa neurala röster med naturlig prosodi och känsla",
+      "useCase": "Allmän TTS, samtals-AI, innehållsskapande"
+    },
+    "custom-neural-tts": {
+      "name": "Anpassad neural röst",
+      "description": "Skapa anpassade neurala röster skräddarsydda för ditt varumärke",
+      "useCase": "Varumärkesspecifika röstapplikationer, unika röstidentiteter"
+    },
+    "standard-stt": {
+      "name": "Standard tal-till-text",
+      "description": "Realtids- och batchtaligenkänning",
+      "useCase": "Transkription, röstkommandon, tillgänglighetsfunktioner"
+    },
+    "custom-stt": {
+      "name": "Anpassad tal-till-text",
+      "description": "Anpassade talmodeller för domänspecifikt ordförråd",
+      "useCase": "Medicinsk, juridisk, teknisk transkription med specialiserad terminologi"
+    }
+  },
+  "features": {
+    "streaming": "Realtids ljudströmning",
+    "voiceCloning": "Anpassad neural röstskapande",
+    "ssml": "Avancerat SSML-stöd",
+    "multilingualSupport": "100+ språk och lokaliseringar",
+    "emotionControl": "Talstil och känslohantering",
+    "realTimeTranscription": "Låg latens realtidstranskription",
+    "speakerDiarization": "Talaridentifiering och separation",
+    "customPronunciation": "Anpassat uttal med fonem"
+  }
+}

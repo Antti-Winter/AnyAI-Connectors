@@ -1,0 +1,83 @@
+{
+  "provider": {
+    "name": "Pinecone",
+    "description": "Hanterad vektordatabas för RAG och semantisk sökning",
+    "tagline": "Vektordatabasen för att bygga kunnig AI"
+  },
+  "models": {
+    "serverless": {
+      "name": "Serverlös index",
+      "description": "Autoskalande serverlös vektorindex med användningsbaserad prissättning. Perfekt för applikationer med varierande belastning eller för att komma igång med vektorsökning."
+    },
+    "serverless-enterprise": {
+      "name": "Serverlös index (Enterprise)",
+      "description": "Företagsklass serverlös index med 99,95% SLA, professionell support och dedikerad kontohantering."
+    },
+    "pod-p1-x1": {
+      "name": "Pod-index (p1.x1)",
+      "description": "Prestandaoptimerad pod med dedikerade resurser. Idealisk för produktionsarbetsbelastningar som kräver konsekvent låg latens."
+    },
+    "pod-s1-x1": {
+      "name": "Pod-index (s1.x1)",
+      "description": "Lagringsoptimerad pod för kostnadseffektiv lagring av stora vektordataset med bra prestanda."
+    }
+  },
+  "features": {
+    "serverlessArchitecture": {
+      "name": "Serverlös arkitektur",
+      "description": "Autoskalande serverlösa index som skalar beräkning oberoende från lagring. Betala endast för det du använder utan infrastrukturhantering."
+    },
+    "podBasedIndexes": {
+      "name": "Pod-baserade index",
+      "description": "Dedikerade pod-baserade index med förutsägbar prestanda och prissättning. Välj prestandaoptimerad (p1) eller lagringsoptimerad (s1)."
+    },
+    "hybridSearch": {
+      "name": "Hybridsökning",
+      "description": "Kombinera semantisk vektorsökning med nyckelords-BM25-sökning för förbättrad relevans. Få det bästa av både semantisk förståelse och exakt nyckelordsmatchning."
+    },
+    "metadataFiltering": {
+      "name": "Metadatafiltrering",
+      "description": "Filtrera sökresultat efter metadataattribut före semantisk sökning. Stöd för komplex boolesk logik och flera operatörer."
+    },
+    "namespaces": {
+      "name": "Namnrymder",
+      "description": "Logiska partitioner inom ett index för multi-tenancy, dataisolering och effektiv frågning. Perfekt för SaaS-applikationer."
+    },
+    "reranking": {
+      "name": "Omrangordning",
+      "description": "Lägg till ett extra lager av precision med omrangordnare för att boostaast mest relevanta träffar med cross-encoder-modeller."
+    },
+    "backupsAndRestores": {
+      "name": "Säkerhetskopior och återställningar",
+      "description": "Skapa point-in-time säkerhetskopior av dina index och återställ dem snabbt över regioner."
+    },
+    "vectorOperations": {
+      "name": "Vektoroperationer",
+      "description": "Kompletta CRUD-operationer på vektorer inklusive upsert, query, fetch, update, delete och list. Batchoperationer stöds."
+    },
+    "similarityMetrics": {
+      "name": "Likhetsmetriker",
+      "description": "Välj mellan cosine, euclidean eller dotproduct likhetsmått baserat på ditt användningsfall."
+    },
+    "multiCloudSupport": {
+      "name": "Multi-molnstöd",
+      "description": "Distribuera index över AWS, Azure och Google Cloud Platform i flera regioner världen över."
+    },
+    "realTimeIndexing": {
+      "name": "Realtidsindexering",
+      "description": "Vektorer indexeras i realtid med sub-100ms latens från upsert till frågetillgänglighet."
+    },
+    "sdkSupport": {
+      "name": "SDK-stöd",
+      "description": "Officiella SDK:er för Python, Node.js/TypeScript, Java och Go med typsäkra API:er och inbyggd felhantering."
+    },
+    "securityAndCompliance": {
+      "name": "Säkerhet och efterlevnad",
+      "description": "SOC 2 Type II-certifierad, GDPR-kompatibel, med kryptering i vila och transit. Privata slutpunkter och RBAC för Enterprise."
+    },
+    "monitoringAndObservability": {
+      "name": "Övervakning och observerbarhet",
+      "description": "Inbyggd övervakning med realtidsmått, frågelatens spårning, användningsanalys och kostnadsövervakning."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "provider": {
+    "name": "Algolia",
+    "description": "AI-powered search and discovery platform with NeuralSearch"
+  },
+  "models": {
+    "build-free": {
+      "name": "Build (Free)",
+      "description": "Free tier for development and small projects",
+      "useCase": "Development, testing, small websites"
+    },
+    "grow-payg": {
+      "name": "Grow (Pay-as-you-go)",
+      "description": "Flexible pay-as-you-go pricing for growing applications",
+      "useCase": "Growing applications, e-commerce, content platforms"
+    },
+    "grow-plus": {
+      "name": "Grow Plus",
+      "description": "Advanced AI features including NeuralSearch",
+      "useCase": "AI-powered search, semantic search, large-scale applications"
+    },
+    "elevate": {
+      "name": "Elevate",
+      "description": "Full AI Search offering with enterprise features",
+      "useCase": "Enterprise applications, mission-critical search, custom integrations"
+    }
+  },
+  "features": {
+    "neuralsearch": "Hybrid vector + keyword search in single API",
+    "neural-hashing": "10x compression without GPU via neural hashing",
+    "instant-search": "<1ms query latency for real-time search",
+    "typo-tolerance": "Legendary typo tolerance",
+    "faceting": "Advanced faceting and filtering",
+    "multilingual": "45+ languages with single index",
+    "personalization": "Real-time user behavior personalization",
+    "geo-search": "Location-based search",
+    "ai-reranking": "Dynamic AI-powered re-ranking",
+    "analytics": "Search analytics and insights",
+    "ab-testing": "A/B testing for optimization",
+    "security": "API key security with rate limiting",
+    "scalability": "Auto-scaling to billions of records",
+    "rest-api": "Comprehensive REST API with SDKs"
+  }
+}

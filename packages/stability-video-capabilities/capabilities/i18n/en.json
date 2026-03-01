@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Stability AI Video",
+    "description": "Image-to-video generation with Stable Video Diffusion"
+  },
+  "models": {
+    "stable-video-diffusion-img2vid-xt": {
+      "name": "Stable Video Diffusion",
+      "description": "4-second image-to-video at 768x512 resolution"
+    }
+  },
+  "features": {
+    "imageToVideo": "Image-to-video generation",
+    "seedControl": "Reproducible with seed",
+    "cfgScale": "CFG scale control",
+    "motionBucketId": "Motion intensity control"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "DeepSeek Coder",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["code"],
+  "supportedLanguages": [
+    "typescript",
+    "javascript",
+    "python",
+    "java",
+    "csharp",
+    "go",
+    "rust",
+    "cpp",
+    "c",
+    "ruby",
+    "php",
+    "swift",
+    "kotlin"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-28T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://www.deepseek.com",
+    "documentation": "https://api-docs.deepseek.com",
+    "apiDocs": "https://api-docs.deepseek.com"
+  },
+  "authentication": {
+    "type": "api_key",
+    "headerName": "Authorization",
+    "prefix": "Bearer"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 60,
+    "tokensPerMinute": 1000000
+  }
+}

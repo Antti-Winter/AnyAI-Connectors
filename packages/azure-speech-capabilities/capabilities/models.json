@@ -1,0 +1,96 @@
+{
+  "lastUpdated": "2025-01-27T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "neural-tts",
+      "name": "Neural Text-to-Speech",
+      "description": "High-quality neural voices with natural prosody and emotion",
+      "contextWindow": 10000,
+      "maxOutputTokens": 10000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": true,
+        "customPronunciation": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M characters"
+      }
+    },
+    {
+      "id": "custom-neural-tts",
+      "name": "Custom Neural Voice",
+      "description": "Create and use custom neural voices tailored to your brand",
+      "contextWindow": 10000,
+      "maxOutputTokens": 10000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": true,
+        "customPronunciation": true,
+        "brandVoice": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 6.0,
+        "unit": "1000 synthesis requests"
+      }
+    },
+    {
+      "id": "standard-stt",
+      "name": "Standard Speech-to-Text",
+      "description": "Real-time and batch speech recognition",
+      "contextWindow": 60000,
+      "maxOutputTokens": 60000,
+      "supportedModalities": ["audio", "text"],
+      "capabilities": {
+        "streaming": true,
+        "realTimeTranscription": true,
+        "batchTranscription": true,
+        "speakerDiarization": false,
+        "punctuation": true,
+        "profanityFilter": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 1.0,
+        "outputTokenPrice": 0,
+        "unit": "audio hour"
+      }
+    },
+    {
+      "id": "custom-stt",
+      "name": "Custom Speech-to-Text",
+      "description": "Customized speech models for domain-specific vocabulary",
+      "contextWindow": 60000,
+      "maxOutputTokens": 60000,
+      "supportedModalities": ["audio", "text"],
+      "capabilities": {
+        "streaming": true,
+        "realTimeTranscription": true,
+        "batchTranscription": true,
+        "speakerDiarization": true,
+        "punctuation": true,
+        "profanityFilter": true,
+        "customModel": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 1.4,
+        "outputTokenPrice": 0,
+        "unit": "audio hour"
+      }
+    }
+  ]
+}

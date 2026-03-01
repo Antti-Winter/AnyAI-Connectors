@@ -1,0 +1,114 @@
+{
+  "lastUpdated": "2026-03-01T00:00:00Z",
+  "source": "https://huggingface.co/bigcode",
+  "models": [
+    {
+      "id": "bigcode/starcoder",
+      "name": "StarCoder 15.5B",
+      "description": "Original StarCoder model with 15.5B parameters trained on The Stack v1, supporting 80+ programming languages",
+      "contextWindow": 8192,
+      "maxOutputTokens": 4096,
+      "parameters": "15.5B",
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2023-05",
+      "attentionMechanism": "multi-query"
+    },
+    {
+      "id": "bigcode/starcoder2-3b",
+      "name": "StarCoder2 3B",
+      "description": "Compact StarCoder2 model with 3B parameters trained on The Stack v2, ideal for edge deployment",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "parameters": "3B",
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2024-01",
+      "attentionMechanism": "grouped-query"
+    },
+    {
+      "id": "bigcode/starcoder2-7b",
+      "name": "StarCoder2 7B",
+      "description": "Mid-size StarCoder2 model with 7B parameters, balanced performance and efficiency",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "parameters": "7B",
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2024-01",
+      "attentionMechanism": "grouped-query"
+    },
+    {
+      "id": "bigcode/starcoder2-15b",
+      "name": "StarCoder2 15B",
+      "description": "Flagship StarCoder2 model with 15B parameters trained on The Stack v2 with 4+ trillion tokens",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "parameters": "15B",
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2024-01",
+      "attentionMechanism": "grouped-query"
+    }
+  ]
+}

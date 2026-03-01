@@ -1,0 +1,71 @@
+{
+  "lastUpdated": "2025-01-29T00:00:00Z",
+  "source": "https://developers.deepl.com/docs",
+  "models": [
+    {
+      "id": "deepl-translate-v2",
+      "name": "DeepL Translate v2",
+      "description": "Standard translation model with high accuracy",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["translation"],
+      "capabilities": {
+        "glossary": true,
+        "formality": true,
+        "contextAware": true,
+        "batchProcessing": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputCharPrice": 0.000025,
+        "outputCharPrice": 0,
+        "unit": "1 char"
+      },
+      "trainingDataCutoff": "2024-06"
+    },
+    {
+      "id": "deepl-translate-llm",
+      "name": "DeepL Translate Next-Gen LLM",
+      "description": "Next-generation LLM model for EN/JA/DE/KO/ZH with enhanced contextual understanding",
+      "contextWindow": 10000,
+      "maxOutputTokens": 10000,
+      "supportedModalities": ["translation"],
+      "capabilities": {
+        "glossary": true,
+        "formality": true,
+        "contextAware": true,
+        "batchProcessing": true,
+        "enhancedContext": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputCharPrice": 0.000025,
+        "outputCharPrice": 0,
+        "unit": "1 char"
+      },
+      "trainingDataCutoff": "2024-12",
+      "supportedLanguages": ["en", "ja", "de", "ko", "zh"]
+    },
+    {
+      "id": "deepl-write",
+      "name": "DeepL Write",
+      "description": "Writing improvement and style optimization",
+      "contextWindow": 3000,
+      "maxOutputTokens": 3000,
+      "supportedModalities": ["writing"],
+      "capabilities": {
+        "toneControl": true,
+        "styleControl": true,
+        "grammarCorrection": true,
+        "sentenceStructure": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputCharPrice": 0.000025,
+        "outputCharPrice": 0,
+        "unit": "1 char"
+      },
+      "trainingDataCutoff": "2024-10"
+    }
+  ]
+}

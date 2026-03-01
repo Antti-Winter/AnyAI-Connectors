@@ -1,0 +1,31 @@
+{
+  "provider": {
+    "name": "Cohere",
+    "version": "1.0.0",
+    "apiVersion": "v2"
+  },
+  "modalities": ["text"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-16T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://cohere.com",
+    "documentation": "https://docs.cohere.com"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "provider": {
+    "name": "Mistral AI",
+    "description": "Avancerad AI-plattform med Agents API, kodgenerering och multimodala funktioner"
+  },
+  "models": {
+    "mistral-large-latest": {
+      "name": "Mistral Large",
+      "description": "Toppnivå resonemang för komplexa uppgifter",
+      "useCase": "Komplex analys, resonemang, agenter, webbsökning"
+    },
+    "mistral-small-latest": {
+      "name": "Mistral Small",
+      "description": "Kostnadseffektiv resonemang för lätta uppgifter",
+      "useCase": "Allmänna uppgifter, kostnadseffektiva lösningar, enkla förfrågningar"
+    },
+    "codestral-latest": {
+      "name": "Codestral",
+      "description": "Banbrytande generativ modell för kod",
+      "useCase": "Kodgenerering, kodkomplettering, Fill-in-the-Middle"
+    },
+    "pixtral-large-latest": {
+      "name": "Pixtral Large",
+      "description": "Toppmodern multimodal modell",
+      "useCase": "Synuppgifter, bildanalys, multimodal resonemang"
+    },
+    "pixtral-12b-2409": {
+      "name": "Pixtral 12B",
+      "description": "Multimodal modell för synuppgifter",
+      "useCase": "Bildförståelse, kostnadseffektiva synuppgifter"
+    },
+    "ministral-3b-latest": {
+      "name": "Ministral 3B",
+      "description": "Edge-modell för inferens på enhet",
+      "useCase": "Edge-distribution, inferens på enhet, lätta uppgifter"
+    },
+    "ministral-8b-latest": {
+      "name": "Ministral 8B",
+      "description": "Edge-modell för låglatens arbetsbelastningar",
+      "useCase": "Låglatensapplikationer, edge-beräkning"
+    },
+    "mistral-ocr-latest": {
+      "name": "Mistral OCR",
+      "description": "OCR-modell för textextraktion från dokument och bilder",
+      "useCase": "Dokumentbehandling, textextraktion, PDF-parsning"
+    },
+    "voxtral-mini-latest": {
+      "name": "Voxtral Mini",
+      "description": "Ljudtranskriptionsmodell",
+      "useCase": "Tal-till-text, ljudtranskription, undertexter"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "vision": "Bildförståelse och analys",
+    "agentsAPI": "Mistral Agents API med inbyggda kopplingar",
+    "webSearch": "Webbsökning via Agents API (grundläggande och premium)",
+    "imageGeneration": "FLUX-bildgenerering via Agents API",
+    "codeInterpreter": "Kodexekvering via Model Context Protocol",
+    "mistralOCR": "OCR för textextraktion",
+    "voxtral": "Ljudtranskription",
+    "codestral": "Fill-in-the-Middle kodkomplettering",
+    "contextWindow": "Stort kontextfönster (upp till 128K tokens)",
+    "systemPrompts": "Systemnivåinstruktioner"
+  }
+}

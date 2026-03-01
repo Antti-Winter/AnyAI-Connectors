@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Anthropic Claude",
+    "description": "Edistynyt tekoälyavustaja Anthropicilta"
+  },
+  "models": {
+    "claude-sonnet-4-5-20250929": {
+      "name": "Claude Sonnet 4.5",
+      "description": "Korkein älykkyys useimpiin tehtäviin",
+      "useCase": "Monimutkainen analyysi, luova ongelmanratkaisu, edistynyt päättely"
+    },
+    "claude-opus-4-1-20250805": {
+      "name": "Claude Opus 4.1",
+      "description": "Poikkeuksellinen erikoistuneisiin monimutkaisiin tehtäviin",
+      "useCase": "Tutkimus, erikoistunut analyysi, monimutkaiset monivaiheiset työnkulut"
+    },
+    "claude-sonnet-4-20250514": {
+      "name": "Claude Sonnet 4",
+      "description": "Tasapainoinen suorituskyky ja kustannukset",
+      "useCase": "Yleistarkoitukselliset tehtävät, tasapainoiset työkuormat, kustannustehokkaat ratkaisut"
+    },
+    "claude-3-7-sonnet-20250219": {
+      "name": "Claude 3.7 Sonnet",
+      "description": "Laajennettu ajattelukyky monimutkaisiin päättelytehtäviin",
+      "useCase": "Monimutkainen ongelmanratkaisu, syvällinen analyysi, tieteellinen tutkimus"
+    },
+    "claude-3-5-haiku-20241022": {
+      "name": "Claude Haiku 3.5",
+      "description": "Nopein malli yksinkertaisiin tehtäviin ja nopeisiin vastauksiin",
+      "useCase": "Nopeat kyselyt, yksinkertaiset tehtävät, korkean suorituskyvyn sovellukset"
+    },
+    "claude-3-haiku-20240307": {
+      "name": "Claude Haiku 3",
+      "description": "Kustannustehokas suuren volyymin tehtäviin",
+      "useCase": "Massak\u00e4sittely, yksinkertaiset kyselyt, kustannusherkkät sovellukset"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "vision": "Kuvien ymmärtäminen ja analysointi",
+    "contextWindow": "200K tokenin konteksti-ikkuna",
+    "promptCaching": "Kehotevälitys 90% kustannussäästöillä",
+    "batchAPI": "Eräkäsittely 50% alennuksella",
+    "extendedThinking": "Laajennettu ajattelu monimutkaiseen päättelyyn"
+  }
+}

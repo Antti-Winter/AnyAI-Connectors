@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "DeepSeekR1DistillQwenCoder",
+    "description": "Tislatut paeaettelymallit DeepSeek-R1:stae Qwen-arkkitehtuurilla, saatavilla 5 koossa (1.5B-70B parametria)"
+  },
+  "models": {
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+      "description": "Ultrakompakti 1.5B parametrin paeaettelymalli - ihanteellinen nopeaan paeaettelyyn ja reunalaitteisiin"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+      "description": "Tehokas 7B parametrin paeaettelymalli - hyvae tasapaino nopeuden ja laadun vaalillae"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B": {
+      "description": "Keskitason 14B parametrin paeaettelymalli - vahva suorituskyky monimutkaisiin kooditehtaeviin"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": {
+      "description": "Korkean suorituskyvyn 32B parametrin paeaettelymalli - erinomainen edistyneeseen koodigenerointiin"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-70B": {
+      "description": "Premium 70B parametrin paeaettelymalli - paras kilpailulliseen ohjelmointiin ja monimutkaiseen analyysiin"
+    }
+  },
+  "features": {
+    "codeCompletion": "Aelykaeisempi koodin taeydennys tislatulla paeaettelykyvyllae",
+    "codeGeneration": "Taeydennysten koodifunktioiden generointi ketjupaeaettelyllae",
+    "codeReview": "Automaattinen koodikatselmointi syvaellae paeaettelyanalyysillae",
+    "codeExplanation": "Vaiheittaiset koodin selitykset laepinaekyvil lae paeaettelyjaeijillae",
+    "chainOfThought": "Sisaeanrakennettu ketjupaeaettely <think>-tokeneilla",
+    "instructionTuned": "Instruktioviritetty tiedon tislauksella DeepSeek-R1:stae",
+    "multiLanguageSupport": "Tuki 13+ ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto paeaettelyjaeijillae",
+    "contextWindow": "128K tokenin konteksti-ikkuna suurten koodikantojen ymmaerrykseen",
+    "openAICompatible": "OpenAI-yhteensopiva API-raejapinta helppo integraatioon",
+    "functionCalling": "Toimintokutsutuki tyoekaluavusteiseen koodigenerointiin",
+    "multipleModelSizes": "Saatavilla 1.5B, 7B, 14B, 32B ja 70B parametrin kokoina",
+    "competitiveProgramming": "CodeForces 1691 -luokitus 70B-mallilla kilpailulliseen ohjelmointiin"
+  }
+}

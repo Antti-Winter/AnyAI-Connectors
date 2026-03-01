@@ -1,0 +1,57 @@
+{
+  "lastUpdated": "2025-01-21T00:00:00Z",
+  "source": "https://docs.perplexity.ai/guides/model-cards",
+  "models": [
+    {
+      "id": "sonar",
+      "name": "Sonar",
+      "description": "Lightweight, cost-effective search model with grounding",
+      "contextWindow": 127072,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false,
+        "citations": true,
+        "webSearch": true,
+        "domainFiltering": true,
+        "recencyFiltering": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "searchCost": 5.0,
+        "inputTokenPrice": 1.33,
+        "outputTokenPrice": 1.33,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-11"
+    },
+    {
+      "id": "sonar-pro",
+      "name": "Sonar Pro",
+      "description": "Advanced search with double citations and larger context",
+      "contextWindow": 200000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false,
+        "citations": true,
+        "webSearch": true,
+        "domainFiltering": true,
+        "recencyFiltering": true,
+        "enhancedCitations": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "searchCost": 5.0,
+        "inputTokenPrice": 4.0,
+        "outputTokenPrice": 20.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-11"
+    }
+  ]
+}

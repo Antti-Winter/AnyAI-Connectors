@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "unit": "per generation",
+  "models": {
+    "stable-video-diffusion-img2vid-xt": {
+      "input": 0,
+      "output": 0.05,
+      "description": "$0.05 per 4-second video generation"
+    }
+  }
+}

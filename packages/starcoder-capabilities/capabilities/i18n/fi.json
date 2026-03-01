@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "StarCoder",
+    "description": "Avoimen laehdekoodin koodigenerointimalli BigCode-projektista (ServiceNow + Hugging Face), saatavilla useissa koissa (3B-15.5B parametria)"
+  },
+  "models": {
+    "bigcode/starcoder": {
+      "description": "Alkuperaeinen StarCoder 15.5B parametrilla ja Multi-Query Attention -mekanismilla - koulutettu The Stack v1:llae 80+ kielellae"
+    },
+    "bigcode/starcoder2-3b": {
+      "description": "Kompakti StarCoder2 3B parametrilla - ihanteellinen reunalaitteisiin ja nopeaan kooditaeydennykseen"
+    },
+    "bigcode/starcoder2-7b": {
+      "description": "Keskikokoinen StarCoder2 7B parametrilla - tasapainoinen suorituskyky yleiskaeytetoeoen"
+    },
+    "bigcode/starcoder2-15b": {
+      "description": "Lippulaiva StarCoder2 15B parametrilla ja Grouped Query Attention -mekanismilla - koulutettu 4+ biljoonalla tokenilla The Stack v2:sta"
+    }
+  },
+  "features": {
+    "codeCompletion": "Aelykaeisempi koodin taeydennys Fill-in-the-Middle (FIM) -tuella erikoistokeneilla",
+    "codeGeneration": "Taeydennysten koodifunktioiden ja luokkien generointi luonnollisesta kielestae",
+    "codeReview": "Automaattinen koodikatselmointi virheiden tunnistuksella ja parannusehdotuksilla",
+    "codeExplanation": "Koodin toiminnallisuuden selittaeminen luonnollisella kielellae",
+    "fillInTheMiddle": "FIM-tuki StarCoder-erikoistokeneilla (<fim_prefix>, <fim_suffix>, <fim_middle>) inline-taeydennykseen",
+    "multiLanguageSupport": "Tuki 80+ ohjelmointikielelle The Stack -tietoaineistosta",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "contextWindow": "Jopa 16K tokenin konteksti-ikkuna (8K StarCoder 1, 16K StarCoder2)",
+    "groupedQueryAttention": "Grouped Query Attention (GQA) StarCoder2-malleissa parempaan tehokkuuteen",
+    "multiQueryAttention": "Multi-Query Attention (MQA) StarCoder 1:ssae nopeaan paeaettelyyn",
+    "multipleModelSizes": "Saatavilla 3B, 7B, 15B ja 15.5B parametrin kokoina"
+  }
+}

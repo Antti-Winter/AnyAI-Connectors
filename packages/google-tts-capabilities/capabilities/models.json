@@ -1,0 +1,170 @@
+{
+  "lastUpdated": "2025-01-27T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "neural2",
+      "name": "Neural2 Voices",
+      "description": "Google's latest high-quality neural voices with the most natural and expressive speech",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": true,
+        "voiceEffects": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 16.0,
+        "unit": "1M characters"
+      }
+    },
+    {
+      "id": "wavenet",
+      "name": "WaveNet Voices",
+      "description": "High-quality neural voices powered by DeepMind's WaveNet technology",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": true,
+        "voiceEffects": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 16.0,
+        "unit": "1M characters"
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Standard Voices",
+      "description": "Standard-quality voices for basic text-to-speech needs",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": false,
+        "voiceEffects": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 4.0,
+        "unit": "1M characters"
+      }
+    },
+    {
+      "id": "studio",
+      "name": "Studio Voices",
+      "description": "Premium voices optimized for long-form content like audiobooks",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": false,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": true,
+        "voiceEffects": true,
+        "longFormOptimized": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 160.0,
+        "unit": "1M characters"
+      }
+    },
+    {
+      "id": "chirp3-hd",
+      "name": "Chirp 3 HD Voices",
+      "description": "High-definition voices with real-time bidirectional streaming support for low-latency applications",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": false,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": true,
+        "voiceEffects": true,
+        "bidirectionalStreaming": true,
+        "lowLatency": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 16.0,
+        "unit": "1M characters"
+      },
+      "voices": [
+        "en-US-Chirp3-HD-Charon",
+        "en-US-Chirp3-HD-Fenrir",
+        "en-US-Chirp3-HD-Kore",
+        "en-US-Chirp3-HD-Puck"
+      ]
+    },
+    {
+      "id": "chirp3-instant-custom",
+      "name": "Chirp 3 Instant Custom Voice",
+      "description": "Create custom voice clones with just 10 seconds of audio - supports streaming and long-form synthesis",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "ssml": true,
+        "multilingualSupport": true,
+        "emotionControl": false,
+        "customPronunciation": true,
+        "audioProfiles": true,
+        "voiceEffects": true,
+        "longFormOptimized": true,
+        "languageTransfer": true,
+        "instantCloning": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 16.0,
+        "unit": "1M characters"
+      },
+      "requirements": {
+        "minimumAudioDuration": 10,
+        "audioFiles": 2,
+        "requiresConsent": true,
+        "requiresApproval": true
+      },
+      "supportedLanguages": 40,
+      "languageTransferTargets": ["de-DE", "es-ES", "fr-FR", "pt-BR"]
+    }
+  ]
+}

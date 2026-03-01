@@ -1,0 +1,29 @@
+{
+  "provider": {
+    "name": "Hive Moderation",
+    "description": "Visuaalisen sisällön moderaatio alle 200ms vasteajalla ja yli 100M koulutusannotaatiolla"
+  },
+  "features": {
+    "visualModeration": "Visuaalisen sisällön moderaatio kuville ja videoille",
+    "fastResponse": "Vasteaika alle 200ms kuville",
+    "comprehensiveCategories": "Yli 25 alaluokkaa 5 pääkategorian alla",
+    "freeTier": "V3 Playground 100 pyynnön päivärajalla"
+  },
+  "categories": {
+    "sexual": "Seksuaalinen sisältö ja alastomuus",
+    "sexual/minors": "Lasten turvallisuuden havaitseminen",
+    "violence": "Väkivalta ja aseet",
+    "violence/graphic": "Verisyys ja graafinen väkivalta",
+    "hate": "Vihasymboleita ja ääriajattelua",
+    "harassment": "Kiusaaminen ja häirintä",
+    "self-harm": "Itsetuhoinen käyttäytyminen ja itsemurhasisältö",
+    "illicit": "Huumeet ja laittomat aineet"
+  },
+  "useCases": [
+    "Käyttäjien tuottaman sisällön moderaatio",
+    "Livevirtausten seuranta",
+    "Sosiaalisen median alustojen suojaus",
+    "Verkkokaupan turvallisuus",
+    "Yhteisöfoorumeiden moderaatio"
+  ]
+}

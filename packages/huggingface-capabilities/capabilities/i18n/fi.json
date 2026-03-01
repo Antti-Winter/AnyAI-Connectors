@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "HuggingFace",
+    "description": "Avoimen lähdekoodin tekoälyalusta yli 100 000 mallilla tekstin generointiin ja päättelyyn"
+  },
+  "models": {
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "name": "Mistral 7B Instruct v0.3",
+      "description": "Mistral AI:n 7B parametrin ohjeistettu malli",
+      "useCase": "Yleiskäyttöinen keskustelu, ohjeiden seuraaminen, tasapainoinen suorituskyky"
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": {
+      "name": "Llama 3.1 8B Instruct",
+      "description": "Meta Llama 3.1 8B ohjeistettu malli",
+      "useCase": "Pitkän kontekstin tehtävät, monimutkainen päättely, yleiskäyttöiset sovellukset"
+    },
+    "meta-llama/Meta-Llama-3.1-70B-Instruct": {
+      "name": "Llama 3.1 70B Instruct",
+      "description": "Meta Llama 3.1 70B ohjeistettu malli",
+      "useCase": "Edistynyt päättely, monimutkaiset tehtävät, yrityssovellukset"
+    },
+    "google/gemma-2-9b-it": {
+      "name": "Gemma 2 9B IT",
+      "description": "Google Gemma 2 9B ohjeistettu malli",
+      "useCase": "Tehokas päättely, tasapainoinen suorituskyky, kustannustehokkaat ratkaisut"
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "name": "Qwen 2.5 7B Instruct",
+      "description": "Alibaban Qwen 2.5 7B ohjeistettu malli",
+      "useCase": "Monikieliset tehtävät, koodin generointi, yleiskäyttöiset sovellukset"
+    },
+    "microsoft/Phi-3-mini-4k-instruct": {
+      "name": "Phi-3 Mini 4K Instruct",
+      "description": "Microsoftin Phi-3 Mini ohjeistettu malli",
+      "useCase": "Tehokas päättely, reunalaitteisto, kustannustehokkaat ratkaisut"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "contextWindow": "Jopa 128K tokenin konteksti-ikkuna",
+    "modelHub": "Pääsy yli 100 000 avoimen lähdekoodin malliin",
+    "serverlessInference": "Käytön mukainen palvelimeton päättely",
+    "dedicatedEndpoints": "Mukautettujen mallien käyttöönotto omilla resursseilla",
+    "multilingualSupport": "Tuki yli 100 kielelle"
+  }
+}

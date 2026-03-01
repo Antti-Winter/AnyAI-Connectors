@@ -1,0 +1,91 @@
+{
+  "currency": "USD",
+  "unit": "characters",
+  "models": {
+    "Play3.0-mini": {
+      "input": 0,
+      "output": 0.00015,
+      "description": "Fast and cost-effective for standard quality"
+    },
+    "PlayHT2.0-turbo": {
+      "input": 0,
+      "output": 0.00025,
+      "description": "Balanced speed and quality"
+    },
+    "PlayHT2.0": {
+      "input": 0,
+      "output": 0.0004,
+      "description": "Highest quality with advanced features"
+    }
+  },
+  "features": {
+    "tiers": [
+      {
+        "name": "Free",
+        "monthlyPrice": 0,
+        "charactersPerMonth": 2500,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": false,
+          "commercialUse": false
+        }
+      },
+      {
+        "name": "Creator",
+        "monthlyPrice": 31.2,
+        "charactersPerMonth": 300000,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Pro",
+        "monthlyPrice": 79.2,
+        "charactersPerMonth": 1000000,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Ultra",
+        "monthlyPrice": 199.2,
+        "charactersPerMonth": 3000000,
+        "features": {
+          "voiceCloning": "professional",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Enterprise",
+        "monthlyPrice": null,
+        "charactersPerMonth": null,
+        "features": {
+          "voiceCloning": "professional",
+          "apiAccess": true,
+          "commercialUse": true,
+          "customPricing": true,
+          "prioritySupport": true
+        }
+      }
+    ],
+    "characterPricing": {
+      "free": 0,
+      "paid": 0.00015
+    },
+    "voiceCloning": {
+      "instant": {
+        "audioRequired": "30 seconds",
+        "includedInPlans": ["Free", "Creator", "Pro", "Ultra", "Enterprise"]
+      },
+      "professional": {
+        "audioRequired": "2-3 hours",
+        "includedInPlans": ["Ultra", "Enterprise"]
+      }
+    }
+  }
+}

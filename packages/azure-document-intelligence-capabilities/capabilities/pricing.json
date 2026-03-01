@@ -1,0 +1,62 @@
+{
+  "currency": "USD",
+  "unit": "page",
+  "models": {
+    "prebuilt-read": {
+      "perPage": 0.001,
+      "description": "OCR text extraction - $1 per 1000 pages"
+    },
+    "prebuilt-layout": {
+      "perPage": 0.01,
+      "description": "Layout analysis with tables and structure - $10 per 1000 pages"
+    },
+    "prebuilt-invoice": {
+      "perPage": 0.01,
+      "description": "Invoice extraction - $10 per 1000 pages"
+    },
+    "prebuilt-receipt": {
+      "perPage": 0.01,
+      "description": "Receipt extraction - $10 per 1000 pages"
+    },
+    "prebuilt-idDocument": {
+      "perPage": 0.01,
+      "description": "ID document extraction - $10 per 1000 pages"
+    },
+    "prebuilt-businessCard": {
+      "perPage": 0.01,
+      "description": "Business card extraction - $10 per 1000 pages"
+    },
+    "prebuilt-contract": {
+      "perPage": 0.01,
+      "description": "Contract extraction - $10 per 1000 pages"
+    }
+  },
+  "features": {
+    "customModels": {
+      "training": {
+        "minimumDocuments": 5,
+        "cost": "Free tier: 500 pages/month, S0: $50/month + usage"
+      }
+    },
+    "containerDeployment": {
+      "supported": true,
+      "platforms": ["AKS", "ACI", "Docker"],
+      "description": "Deploy on-premises or in private cloud"
+    }
+  },
+  "freeTier": {
+    "available": true,
+    "limits": {
+      "pagesPerMonth": 500,
+      "requestsPerSecond": 1
+    }
+  },
+  "notes": [
+    "Prices are per page processed",
+    "Free tier includes 500 pages per month",
+    "Custom model training requires minimum 5 documents",
+    "Container deployment available for on-premises use",
+    "GPT-4o OCR available through layout model",
+    "Mistral OCR can process 2000+ pages per minute"
+  ]
+}

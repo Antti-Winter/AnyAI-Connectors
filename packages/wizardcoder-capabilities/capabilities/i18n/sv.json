@@ -1,0 +1,61 @@
+{
+  "provider": {
+    "name": "WizardCoder",
+    "description": "Instruktionsjusterad kodgenereringsmodell med hög precision av WizardLM-teamet"
+  },
+  "description": {
+    "summary": "WizardCoder är en instruktionsjusterad kodgenereringsmodell som använder Evol-Instruct-metoden för högprecisionskodgenerering",
+    "detailed": "WizardCoder använder den innovativa Evol-Instruct-träningsmetoden som automatiskt genererar komplexa kodningsinstruktioner. Modellen finns tillgänglig i 15B, 33B och 34B parameterstorlekar och stöder Fill-in-the-Middle (FIM).",
+    "whenToUse": "Använd WizardCoder när du behöver exakt instruktionsbaserad kodgenerering, särskilt för automatisk boilerplate-generering",
+    "whenNotToUse": "Använd inte för mycket stora kontextkrav (max 16K tokens) eller realtidsproduktionsmiljöer utan egen hosting",
+    "bestFor": "Instruktionsbaserad kodgenerering, boilerplate-produktion, kodgranskning",
+    "worstFor": "Mycket stora kontexter, realtidsproduktion utan egen server",
+    "quickDecisionGuide": "Välj WizardCoder för exakt instruktionsbaserad kodgenerering gratis",
+    "expectedResponseTime": "2-10 sekunder beroende på modell",
+    "costEstimatePerUse": "Gratis via Hugging Face Inference API"
+  },
+  "strengths": {
+    "instructionFollowing": "Utmärkt instruktionsföljning tack vare Evol-Instruct-träning",
+    "codeAccuracy": "Hög kodprecision i HumanEval-tester",
+    "boilerplate": "Effektiv automatisk boilerplate-kodgenerering",
+    "multiLanguage": "Stöd för 13+ programmeringsspråk",
+    "freeTier": "Helt gratis via Hugging Face",
+    "fimSupport": "Fill-in-the-Middle-stöd för inline-kompletteringar",
+    "multipleModelSizes": "Flera modellstorlekar för olika behov"
+  },
+  "limitations": {
+    "contextWindow": "Begränsat kontextfönster (max 16K tokens)",
+    "rateLimits": "Hugging Face-begränsningar med gratis prenumeration",
+    "trainingData": "Träningsdatagräns (2023)",
+    "selfHosting": "Större modeller kräver betydande beräkningsresurser"
+  },
+  "models": {
+    "WizardLM/WizardCoder-15B-V1.0": {
+      "name": "WizardCoder 15B V1.0",
+      "description": "15B parameter instruktionsjusterad modell för exakt kodgenerering"
+    },
+    "WizardLM/WizardCoder-Python-34B-V1.0": {
+      "name": "WizardCoder Python 34B V1.0",
+      "description": "34B parameter Python-specialiserad modell för expertnivå Python-kod"
+    },
+    "WizardLM/WizardCoder-33B-V1.1": {
+      "name": "WizardCoder 33B V1.1",
+      "description": "33B parameter modell med förbättrad prestanda i alla kodningsuppgifter"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med instruktionsjusterad precision",
+    "codeGeneration": "Generering av fullständig kod från naturliga språkinstruktioner",
+    "codeReview": "Automatisk kodgranskning med feldetektering",
+    "codeExplanation": "Förklaring av kodens funktionalitet på naturligt språk",
+    "fillInTheMiddle": "FIM-stöd för inline-kodkompletteringar",
+    "instructionTuned": "Evol-Instruct-träning för överlägsen instruktionsföljning",
+    "multiLanguageSupport": "Stöd för 13+ programmeringsspråk",
+    "streaming": "Realtidsströmning av svar",
+    "multipleModelSizes": "Tillgänglig i 15B, 33B och 34B parameterstorlekar",
+    "contextWindow": "Upp till 16K tokens kontextfönster",
+    "huggingFaceIntegration": "Sömlös Hugging Face Inference API-integration",
+    "automatedBoilerplate": "Automatisk boilerplate-kodgenerering",
+    "customizableParameters": "Justerbar temperatur, tokenantal och kompletteringar"
+  }
+}

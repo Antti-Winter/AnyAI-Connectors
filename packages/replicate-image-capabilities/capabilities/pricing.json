@@ -1,0 +1,18 @@
+{
+  "currency": "USD",
+  "unit": "per image",
+  "models": {
+    "flux-1.1-pro": {
+      "perImage": 0.04
+    },
+    "ideogram-v3": {
+      "perImage": 0.08
+    },
+    "recraft-v3": {
+      "perImage": 0.05
+    },
+    "bytedance-seedream-3": {
+      "perImage": 0.06
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "provider": {
+    "name": "Microsoft Translator",
+    "tagline": "Azure-pohjainen käännös 113+ kielellä",
+    "description": "Microsoft Translator Text API v3.0 tarjoaa käännökset 113+ kielelle käyttäen neuraalista konekäännöstä. Paras Microsoft-ekosysteemin integraatioon ja budjettitietoisiin projekteihin."
+  },
+  "strengths": [
+    "113+ tuettua kieltä",
+    "Neuraalinen konekäännös (NMT) korkealaatuiseen käännökseen",
+    "Azure-ekosysteemin integraatio",
+    "Ilmainen taso: 2M merkkiä/kuukausi",
+    "Edullisin: $10/M merkkiä"
+  ],
+  "useCases": [
+    "Microsoft-ekosysteemin integraatio",
+    "Budjettitietoinen käännös",
+    "Azure-natiivit sovellukset",
+    "Yrityksen Microsoft-pino"
+  ]
+}

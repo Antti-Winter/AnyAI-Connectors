@@ -1,0 +1,19 @@
+{
+  "textToVideo": {
+    "supported": true,
+    "description": "Generate videos from text prompts up to 60 seconds"
+  },
+  "imageToVideo": {
+    "supported": false,
+    "description": "Image-to-video not supported in current version"
+  },
+  "highResolution": {
+    "supported": true,
+    "description": "High-resolution video output with cinematic quality"
+  },
+  "cinematicQuality": {
+    "supported": true,
+    "description": "Cinematic quality with realistic motion and effects"
+  },
+  "longVideos": { "supported": true, "description": "Generate videos up to 60 seconds in length" }
+}

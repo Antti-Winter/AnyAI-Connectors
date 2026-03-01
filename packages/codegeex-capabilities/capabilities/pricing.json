@@ -1,0 +1,24 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "THUDM/codegeex4-all-9b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "features": {
+    "freeTier": {
+      "enabled": true,
+      "description": "Free inference via Hugging Face Inference API with rate limits"
+    }
+  },
+  "notes": [
+    "Free via Hugging Face Inference API (rate-limited)",
+    "Self-hosting available via GGUF quantizations for unlimited usage",
+    "Hugging Face PRO subscription provides higher rate limits",
+    "CodeGeeX VS Code extension available for free IDE integration",
+    "Ollama local deployment available as codegeex4"
+  ]
+}

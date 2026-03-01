@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "Perplexity",
+    "description": "Reaaliaikainen tekoälyhaku viittauksilla ja verkkopohjalla"
+  },
+  "models": {
+    "sonar": {
+      "name": "Sonar",
+      "description": "Kevyt, kustannustehokas hakumalli pohjatiedoilla",
+      "useCase": "Nopeat tosiasiakysymykset, aiheyhteenvedot, tuotevertailut, ajankohtaiset asiat"
+    },
+    "sonar-pro": {
+      "name": "Sonar Pro",
+      "description": "Edistynyt haku kaksinkertaisilla viittauksilla ja suuremmalla kontekstilla",
+      "useCase": "Syvällinen tutkimus, monimutkaiset monivaiheiset kyselyt, akateeminen tutkimus, ammattimainen analyysi"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "webSearch": "Reaaliaikainen verkkohakuintegraatio",
+    "citations": "Automaattiset viittaukset kaikille hakutuloksille",
+    "domainFiltering": "Suodata tietyillä verkkotunnuksilla (akateemiset, SEC-ilmoitukset, luotetut lähteet)",
+    "recencyFiltering": "Suodata ajankohdan mukaan (tunti, päivä, viikko, kuukausi, vuosi)",
+    "returnImages": "Palauta kuvia hakutuloksista",
+    "relatedQuestions": "Generoi liittyviä kysymyksiä jatkokyselyille",
+    "contextWindow": "Suuri konteksti-ikkuna monimutkaisille kyselyille"
+  }
+}

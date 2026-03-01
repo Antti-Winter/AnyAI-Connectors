@@ -1,0 +1,27 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "amazon.nova-reel-v1:0",
+      "name": "Amazon Nova Reel v1",
+      "description": "Text-to-video and image-to-video generation with 6-second output",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "image", "video"],
+      "capabilities": {
+        "textToVideo": true,
+        "imageToVideo": true,
+        "fixedDuration": 6,
+        "cameraMotionControl": true,
+        "seedControl": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.06,
+        "unit": "per generation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "textToVideo": { "supported": true, "description": "Generate 6-second videos from text" },
+  "imageToVideo": { "supported": true, "description": "Generate 6-second videos from images" },
+  "cameraMotionControl": {
+    "supported": true,
+    "description": "Control camera motion in generated videos"
+  },
+  "seedControl": { "supported": true, "description": "Reproducible results with seed parameter" }
+}

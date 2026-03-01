@@ -1,0 +1,24 @@
+{
+  "provider": {
+    "name": "StableCode",
+    "description": "Stability AI:n peruskooditäydennysmalli FIM-tuella"
+  },
+  "description": {
+    "summary": "Stable Code 3B on 2.7B parametrin peruskooditäydennysmalli FIM-tuella ja 16K kontekstilla",
+    "whenToUse": "Käytä kun tarvitset nopeaa kooditäydennystä tai FIM-täydennyksiä",
+    "whenNotToUse": "Älä käytä instruktiopohjaisiin tehtäviin - käytä stable-code-instruct",
+    "bestFor": "Kooditäydennys, FIM, reunalaskenta",
+    "worstFor": "Instruktiopohjaiset tehtävät"
+  },
+  "models": {
+    "stabilityai/stable-code-3b": {
+      "name": "Stable Code 3B",
+      "description": "2.7B parametrin peruskooditäydennysmalli FIM-tuella"
+    }
+  },
+  "features": {
+    "codeCompletion": "Vasemmalta-oikealle kooditäydennys",
+    "fillInTheMiddle": "FIM-tuki StarCoder-yhteensopivilla tokeneilla",
+    "edgeDeployment": "Kompakti malli reunalaskentaan"
+  }
+}

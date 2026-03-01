@@ -1,0 +1,86 @@
+{
+  "currency": "USD",
+  "unit": "per second",
+  "models": {
+    "gen4_turbo": {
+      "input": 0,
+      "output": 0.05,
+      "description": "$0.05 per second of generated video"
+    },
+    "gen3a_turbo": {
+      "input": 0,
+      "output": 0.05,
+      "description": "$0.05 per second of generated video"
+    },
+    "veo3": {
+      "input": 0,
+      "output": 0.05,
+      "description": "$0.05 per second of generated video (8s fixed)"
+    },
+    "veo3.1": {
+      "input": 0,
+      "output": 0.05,
+      "description": "$0.05 per second of generated video"
+    },
+    "veo3.1_fast": {
+      "input": 0,
+      "output": 0.04,
+      "description": "$0.04 per second of generated video (faster processing)"
+    }
+  },
+  "features": {
+    "credits": {
+      "perSecond": 1,
+      "description": "1 credit per second of video generation"
+    },
+    "subscriptionTiers": [
+      {
+        "name": "Free",
+        "monthlyPrice": 0,
+        "creditsPerMonth": 125,
+        "features": {
+          "gen4Access": true,
+          "gen3aAccess": true,
+          "veoAccess": false,
+          "resolution": "720p"
+        }
+      },
+      {
+        "name": "Standard",
+        "monthlyPrice": 12,
+        "creditsPerMonth": 625,
+        "features": {
+          "gen4Access": true,
+          "gen3aAccess": true,
+          "veoAccess": true,
+          "resolution": "1080p"
+        }
+      },
+      {
+        "name": "Pro",
+        "monthlyPrice": 28,
+        "creditsPerMonth": 2250,
+        "features": {
+          "gen4Access": true,
+          "gen3aAccess": true,
+          "veoAccess": true,
+          "resolution": "1080p",
+          "priorityProcessing": true
+        }
+      },
+      {
+        "name": "Unlimited",
+        "monthlyPrice": 76,
+        "creditsPerMonth": null,
+        "features": {
+          "gen4Access": true,
+          "gen3aAccess": true,
+          "veoAccess": true,
+          "resolution": "1080p",
+          "priorityProcessing": true,
+          "unlimitedGeneration": true
+        }
+      }
+    ]
+  }
+}

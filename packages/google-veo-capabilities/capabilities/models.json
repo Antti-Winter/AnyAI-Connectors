@@ -1,0 +1,28 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "veo-001",
+      "name": "Veo 1.0",
+      "description": "Text-to-video generation model by Google DeepMind",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "video"],
+      "capabilities": {
+        "textToVideo": true,
+        "imageToVideo": false,
+        "highResolution": true,
+        "cinematicQuality": true,
+        "longVideos": true,
+        "maxDuration": 60
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.08,
+        "unit": "per second"
+      }
+    }
+  ]
+}

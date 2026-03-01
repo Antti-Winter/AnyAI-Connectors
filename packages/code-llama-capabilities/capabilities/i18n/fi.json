@@ -1,0 +1,92 @@
+{
+  "description": {
+    "summary": "Code Llama on avoimen lähdekoodin koodigeneraatio-tekoäly Meta AI:lta, saatavilla useissa kokoissa (7B-70B parametria).",
+    "detailed": "Code Llama tarjoaa älykästä koodin täydennystä, generointia, virheenkorjausta ja selitystä avoimen lähdekoodin mallilla. Malli on saatavilla neljässä koossa (7B, 13B, 34B, 70B parametria), ja se tukee 13+ ohjelmointikieltä. Ilmainen käyttö Hugging Face Inference API:n kautta.",
+    "whenToUse": [
+      "Avoimen lähdekoodin projektit ja itsenäiset ratkaisut",
+      "Sovellukset, jotka vaativat mallin hienosäätöä domain-spesifisiin tehtäviin",
+      "Kehittäjät, jotka haluavat vapaasti käytettävän koodigeneraatio-mallin",
+      "Projektit, joissa halutaan valita mallin koko suorituskyvyn perusteella"
+    ],
+    "whenNotToUse": [
+      "Kun tarvitaan uusinta koulutusdata (Code Llama: syyskuu 2023)",
+      "Projektit, jotka vaativat kaupallista tukea tai SLA:ta",
+      "Sovellukset, jotka tarvitsevat erittäin suuria konteksti-ikkunoita (>16K tokenia)"
+    ],
+    "bestFor": [
+      "Avoimen lähdekoodin kehitystyökalut",
+      "Itsenäisesti isännöidyt ratkaisut",
+      "Mallin hienosäätö domain-spesifisiin tehtäviin",
+      "Kustannustehokas koodigeneraatio ilman API-maksuja"
+    ],
+    "worstFor": [
+      "Tuotanto-käyttö, joka vaatii kaupallista tukea",
+      "Sovellukset, jotka tarvitsevat uusinta koulutusdata",
+      "Erittäin suuret konteksti-ikkunat (käytä vaihtoehtoja kuten Claude tai GPT-4)"
+    ],
+    "quickDecisionGuide": [
+      {
+        "question": "Tarvitsetko avoimen lähdekoodin koodigeneraatio-mallin?",
+        "answer": "Code Llama on täydellinen - Meta AI:n avoimen lähdekoodin malli, ilmainen käyttö"
+      },
+      {
+        "question": "Haluatko hienosäätää mallin omaan käyttöösi?",
+        "answer": "Code Llama tukee hienosäätöä ja on saatavilla useissa kokoissa (7B-70B)"
+      },
+      {
+        "question": "Tarvitsetko erilaisia malleja eri käyttötapauksiin?",
+        "answer": "Valitse 7B nopeisiin tehtäviin, 70B monimutkaisiin ongelmiin"
+      }
+    ],
+    "expectedResponseTime": "100-500ms pienemmillä malleilla (7B, 13B), 500-2000ms suuremmilla (34B, 70B)",
+    "costEstimatePerUse": "$0.00 (ilmainen Hugging Face Inference API:n kautta, rate limits -rajoituksilla)"
+  },
+  "strengths": {
+    "openSource": "Avoimen lähdekoodin malli Meta AI:lta",
+    "multipleModelSizes": "Neljä kokoa: 7B, 13B, 34B, 70B parametria",
+    "freeTier": "Ilmainen käyttö Hugging Face Inference API:n kautta",
+    "fineTuning": "Tukee hienosäätöä domain-spesifisiin tehtäviin",
+    "multiLanguage": "13+ ohjelmointikieltä tuettu",
+    "fillInTheMiddle": "FIM-tuki sisäänrakennettuun koodin täydennykseen",
+    "localDeployment": "Voidaan ajaa paikallisesti tai itsenäisesti isännöidyissä ympäristöissä"
+  },
+  "limitations": {
+    "trainingCutoff": "Koulutusdatan katkaisu syyskuu 2023",
+    "apiAvailability": "Ilmainen API sisältää rate limits -rajoituksia",
+    "noCommercialSupport": "Ei kaupallista tukea tai SLA:ta",
+    "contextWindow": "16K tokenin konteksti-ikkuna (pienempi kuin uusimmat mallit)"
+  },
+  "models": {
+    "codellama/CodeLlama-7b-hf": {
+      "name": "Code Llama 7B",
+      "description": "Nopea ja tehokas koodigeneraatio 7B parametrilla - ihanteellinen reaaliaikaiseen koodin täydennykseen"
+    },
+    "codellama/CodeLlama-13b-hf": {
+      "name": "Code Llama 13B",
+      "description": "Tasapainoinen koodigeneraatio 13B parametrilla - hyvä yleiskäyttöön"
+    },
+    "codellama/CodeLlama-34b-hf": {
+      "name": "Code Llama 34B",
+      "description": "Korkealaatuinen koodigeneraatio 34B parametrilla - erinomainen monimutkaiseen koodin generointiin"
+    },
+    "codellama/CodeLlama-70b-hf": {
+      "name": "Code Llama 70B",
+      "description": "Premium koodigeneraatio 70B parametrilla - paras monimutkaisiin tehtäviin ja koodiarvioihin"
+    }
+  },
+  "features": {
+    "codeCompletion": "Älykäs koodin täydennys Fill-in-the-Middle (FIM) -tuella",
+    "codeGeneration": "Generoi täydelliset funktiot ja luokat luonnollisen kielen kuvauksista",
+    "codeReview": "Automaattinen koodiarvio ongelmien havainnolla ja parannusehdotuksilla",
+    "codeExplanation": "Luonnollisen kielen selitykset koodin toiminnallisuudesta",
+    "fillInTheMiddle": "Edistynyt FIM-tuki sisäänrakennettiin koodin täydennykseen",
+    "multiLanguageSupport": "Tukee 13+ ohjelmointikieltä mukaan lukien TypeScript, Python, Java ja muut",
+    "streaming": "Reaaliaikaiset streaming-vastaukset välittömään palautteeseen",
+    "openSource": "Avoimen lähdekoodin malli, vapaa käyttö joustavilla isännöintivaihtoehdoilla",
+    "multipleModelSizes": "Valitse 7B, 13B, 34B tai 70B parametrin malleista tarpeidesi mukaan",
+    "contextWindow": "16K tokenin konteksti-ikkuna suurten koodikantojen ymmärtämiseen",
+    "huggingFaceIntegration": "Saumaton integraatio Hugging Face Inference API:n kautta",
+    "customizableParameters": "Hienosäädä lämpötila, maksimi tokenit ja muut parametrit",
+    "lowLatency": "Nopeat päättelyajat, erityisesti pienemmillä mallivarianteilla"
+  }
+}

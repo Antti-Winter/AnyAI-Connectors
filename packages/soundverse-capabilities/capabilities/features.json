@@ -1,0 +1,113 @@
+{
+  "textToMusic": {
+    "supported": true,
+    "description": "Generate music from text descriptions",
+    "parameters": ["prompt", "genre", "mood", "duration", "tempo"]
+  },
+  "tempoControl": {
+    "supported": true,
+    "description": "Control tempo/BPM of generated music",
+    "range": {
+      "min": 60,
+      "max": 180,
+      "unit": "BPM"
+    }
+  },
+  "durationControl": {
+    "supported": true,
+    "description": "Specify exact duration for generated tracks",
+    "range": {
+      "min": 5,
+      "max": 300,
+      "unit": "seconds"
+    }
+  },
+  "genreSelection": {
+    "supported": true,
+    "description": "Select from 20+ music genres",
+    "genres": [
+      "Pop",
+      "Rock",
+      "Hip-Hop",
+      "Electronic",
+      "Classical",
+      "Jazz",
+      "Country",
+      "R&B",
+      "Metal",
+      "Folk",
+      "Blues",
+      "Reggae",
+      "Funk",
+      "Soul",
+      "Disco",
+      "House",
+      "Techno",
+      "Trance",
+      "Ambient",
+      "Indie",
+      "Lo-Fi",
+      "Orchestral"
+    ]
+  },
+  "moodControl": {
+    "supported": true,
+    "description": "Control the mood and emotional tone of music"
+  },
+  "licensingOptions": {
+    "supported": true,
+    "description": "Multiple licensing options for commercial use",
+    "types": ["royalty-free", "sample", "distribution", "sync", "full-ownership"]
+  },
+  "formatSupport": {
+    "supported": true,
+    "description": "Multiple audio output formats",
+    "formats": ["mp3", "wav", "ogg"]
+  },
+  "synchronousGeneration": {
+    "supported": true,
+    "description": "Direct audio return without polling",
+    "responseTime": "30-60 seconds typical"
+  },
+  "asyncGeneration": {
+    "supported": false,
+    "description": "Task-based asynchronous generation not supported"
+  },
+  "stemExport": {
+    "supported": false,
+    "description": "Multi-stem audio separation not available"
+  },
+  "vocalGeneration": {
+    "supported": false,
+    "description": "Dedicated vocal synthesis not available"
+  },
+  "lyricsGeneration": {
+    "supported": false,
+    "description": "AI lyrics generation not available"
+  },
+  "commercialUse": {
+    "supported": true,
+    "description": "Watermark-free output suitable for commercial use"
+  },
+  "multiLanguage": {
+    "supported": true,
+    "description": "Multi-language prompt support",
+    "languages": [
+      "en",
+      "fi",
+      "sv",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "ru",
+      "ja",
+      "ko",
+      "zh",
+      "ar"
+    ]
+  }
+}

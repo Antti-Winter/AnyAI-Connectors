@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "name": "Google Document AI",
+    "description": "Google Cloudin tekoälypohjainen dokumenttien ymmärtäminen ja datan poiminta"
+  },
+  "models": {
+    "ocr-processor": {
+      "name": "Enterprise Document OCR",
+      "description": "Tunnistaa ja poimii tekstiä PDF-tiedostoista ja kuvista yli 200 kielellä",
+      "useCase": "Perustekstinpoiminta, monikielinen OCR, käsinkirjoituksen tunnistus"
+    },
+    "form-parser": {
+      "name": "Lomakejäsennin",
+      "description": "Poimii kentät, arvot ja taulukot standardilomakkeista ilman koulutusta",
+      "useCase": "Yleinen lomakkeiden käsittely, taulukoiden poiminta, avain-arvo-parien tunnistus"
+    },
+    "invoice-parser": {
+      "name": "Laskujäsennin",
+      "description": "Erikoistunut prosessori laskuista datan poimintaan",
+      "useCase": "Laskujen käsittely, toimittajatiedot, rivinimikkeet, loppusummat"
+    },
+    "receipt-parser": {
+      "name": "Kuittijäsennin",
+      "description": "Poimii dataa kuiteista mukaan lukien tuotteet, hinnat ja kauppiastiedot",
+      "useCase": "Kulunseuranta, kuittien digitointi, kauppiastietojen poiminta"
+    },
+    "identity-document-parser": {
+      "name": "Henkilöllisyystodistusjäsennin",
+      "description": "Poimii dataa henkilöllisyystodistuksista kuten passeista ja ajokorteista",
+      "useCase": "Henkilöllisyyden varmennus, KYC-prosessit, asiakirjojen todentaminen"
+    },
+    "custom-extractor-flash": {
+      "name": "Mukautettu Poimija (Gemini 2.5 Flash)",
+      "description": "Gemini 2.5 Flash -pohjainen mukautettu poiminta jopa 15 sivua/minuutti",
+      "useCase": "Mukautetut dokumenttityypit, joustava kenttien poiminta, tekoälypohjainen jäsennys"
+    },
+    "custom-extractor-pro": {
+      "name": "Mukautettu Poimija (Gemini 2.5 Pro)",
+      "description": "Gemini 2.5 Pro -pohjainen mukautettu poiminta jopa 30 sivua/minuutti",
+      "useCase": "Monimutkaiset dokumentit, edistynyt mukautettu poiminta, suuren volyymin käsittely"
+    },
+    "contract-parser": {
+      "name": "Sopimusjäsennin",
+      "description": "Poimii lausekkeita, osapuolia ja ehtoja sopimuksista",
+      "useCase": "Sopimusanalyysi, lausekkeiden poiminta, lakidokumenttien käsittely"
+    }
+  },
+  "features": {
+    "enterpriseOCR": "Yritystason OCR yli 200 kielellä",
+    "formParsing": "Lomakkeiden jäsennys ilman koulutusta",
+    "specializedProcessors": "Esikoulutetut erikoistuneet prosessorit",
+    "customExtractors": "Gemini 2.5 -pohjainen mukautettu poiminta",
+    "tableExtraction": "Taulukon rakenteen ja datan poiminta",
+    "entityExtraction": "Nimettyjen entiteettien tunnistus",
+    "batchProcessing": "Asynkroninen eräkäsittely",
+    "onlineProcessing": "Synkroninen online-käsittely",
+    "multiLanguage": "Yli 200 kielen tuki",
+    "handwritingRecognition": "Käsinkirjoituksen tunnistus",
+    "documentClassification": "Automaattinen dokumenttiluokittelu",
+    "documentSplitting": "Monidokumenttien jakaminen",
+    "qualityControl": "Luottamuspisteet ja laatumittarit",
+    "containerDeployment": "Paikallinen konttikäyttöönotto"
+  }
+}

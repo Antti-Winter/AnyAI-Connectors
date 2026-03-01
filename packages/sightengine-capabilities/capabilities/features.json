@@ -1,0 +1,42 @@
+{
+  "customRules": {
+    "supported": true,
+    "description": "Create custom moderation rules and workflows",
+    "requiresPlan": "enterprise"
+  },
+  "multiModelSelection": {
+    "supported": true,
+    "description": "Select and combine multiple models in a single request",
+    "requiresPlan": "standard"
+  },
+  "realTimeModeration": {
+    "supported": true,
+    "description": "Real-time content moderation with low latency",
+    "requiresPlan": "standard"
+  },
+  "asyncVideoModeration": {
+    "supported": true,
+    "description": "Asynchronous video moderation with callbacks",
+    "requiresPlan": "standard"
+  },
+  "webhookCallbacks": {
+    "supported": true,
+    "description": "Receive moderation results via webhook callbacks",
+    "requiresPlan": "standard"
+  },
+  "customModels": {
+    "supported": true,
+    "description": "Train custom moderation models",
+    "requiresPlan": "enterprise"
+  },
+  "batchProcessing": {
+    "supported": true,
+    "description": "Batch process multiple items efficiently",
+    "requiresPlan": "standard"
+  },
+  "granularCategories": {
+    "supported": true,
+    "description": "110+ detailed moderation categories",
+    "requiresPlan": "standard"
+  }
+}

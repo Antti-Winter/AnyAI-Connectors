@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "OpenAI Moderation",
+    "description": "Multimodaalinen sisällönvalvonta GPT-4o:lla"
+  },
+  "models": {
+    "omni-moderation-latest": {
+      "description": "Uusin multimodaalinen malli parannetulla tarkkuudella ja lisäkategorioilla"
+    },
+    "text-moderation-latest": {
+      "description": "Uusin tekstipohjainen malli monikielisellä tuella"
+    },
+    "text-moderation-stable": {
+      "description": "Vakaa tekstipohjainen malli johdonmukaiseen valvontaan"
+    }
+  },
+  "features": {
+    "multimodal": "Multimodaalinen teksti- ja kuvavalvonta",
+    "textModeration": "Kattava tekstisisällön valvonta",
+    "imageModeration": "Tekoälyavusteinen kuvasisisällön valvonta",
+    "multilingual": "42% parantunut tarkkuus yli 40 kielellä",
+    "categories": "11 kattavaa valvontakategoriaa",
+    "categoryScores": "Yksityiskohtaiset luottamuspisteet kullekin kategorialle",
+    "customThresholds": "Mukautettavat kynnysarvot",
+    "realtime": "Nopea reaaliaikainen valvonta",
+    "freeTier": "Ilmainen käyttö anteliailla käyttörajoilla"
+  }
+}

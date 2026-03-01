@@ -1,0 +1,10 @@
+{
+  "provider": {
+    "name": "Replicate Video",
+    "description": "Text-till-video via Replicate-plattformen"
+  },
+  "models": {
+    "minimax-video-01": { "name": "MiniMax Video-01", "description": "6-sekunders text-till-video" }
+  },
+  "features": { "textToVideo": "Text-till-video", "aspectRatioControl": "Bildförhållande kontroll" }
+}

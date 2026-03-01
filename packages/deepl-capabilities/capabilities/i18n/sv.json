@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "name": "DeepL",
+    "description": "Branschledande neural maskinöversättningstjänst"
+  },
+  "models": {
+    "deepl-translate-v2": {
+      "name": "DeepL Translate v2",
+      "description": "Standard översättningsmodell med hög noggrannhet för 31 språk",
+      "useCase": "Allmän översättning, dokumentöversättning, realtidskommunikation"
+    },
+    "deepl-translate-llm": {
+      "name": "DeepL Translate Nästa Generation LLM",
+      "description": "Nästa generations LLM-modell för EN/JA/DE/KO/ZH med förbättrad kontextuell förståelse",
+      "useCase": "Kontextmedveten översättning, nyanserade betydelser, idiomatiska uttryck"
+    },
+    "deepl-write": {
+      "name": "DeepL Write",
+      "description": "Skrivförbättring och stiloptimering för EN/DE",
+      "useCase": "Innehållspolering, grammatikkorrigering, tonjustering"
+    }
+  },
+  "features": {
+    "translation": "Hög noggrannhet neural maskinöversättning",
+    "glossary": "Anpassade terminologiordlistor för konsekventa översättningar",
+    "formality": "Kontroll av översättningens formalitetsnivå",
+    "contextAwareness": "Kontextmedveten översättning för förbättrad noggrannhet",
+    "languageDetection": "Automatisk källspråksdetektering",
+    "batchProcessing": "Batch-översättning för flera texter",
+    "preserveFormatting": "Bevara HTML/XML-taggar och formatering",
+    "nextGenLLM": "Nästa generations LLM-modell för förbättrad kontext",
+    "deeplWrite": "Skrivförbättring och stiloptimering"
+  },
+  "strengths": [
+    "Högsta noggrannhet för europeiska språk",
+    "Överlägsen kontextuell förståelse",
+    "Naturligt klingande översättningar",
+    "Bevarar nyanser och ton",
+    "Snabb bearbetningshastighet",
+    "Utmärkt hantering av tekniskt innehåll"
+  ],
+  "useCases": {
+    "bestFor": [
+      "Europeiska språkpar (särskilt DE, FR, ES, IT)",
+      "Affärskommunikation som kräver formalitetskontroll",
+      "Teknisk dokumentation med anpassade ordlistor",
+      "Innehåll som kräver naturliga, idiomatiska översättningar",
+      "Storskaliga översättningsprojekt"
+    ],
+    "notIdealFor": [
+      "Språk utanför de 31 språk som stöds",
+      "Realtid talöversättning",
+      "Multimodalt innehåll (bilder, ljud, video)"
+    ]
+  }
+}

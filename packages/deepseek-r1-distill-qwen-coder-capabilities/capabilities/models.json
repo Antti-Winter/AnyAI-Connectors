@@ -1,0 +1,136 @@
+{
+  "lastUpdated": "2026-03-01T00:00:00Z",
+  "source": "https://huggingface.co/deepseek-ai",
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "name": "DeepSeek R1 Distill Qwen 1.5B",
+      "description": "Ultra-compact 1.5B parameter reasoning model with chain-of-thought capabilities",
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "chainOfThought": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.18,
+        "outputTokenPrice": 0.18,
+        "unit": "1M tokens",
+        "note": "Affordable pricing for the smallest distilled reasoning model"
+      },
+      "trainingDataCutoff": "2025-01"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "name": "DeepSeek R1 Distill Qwen 7B",
+      "description": "Efficient 7B parameter reasoning model balancing speed and quality",
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "chainOfThought": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.27,
+        "outputTokenPrice": 0.27,
+        "unit": "1M tokens",
+        "note": "Cost-effective reasoning model for general code tasks"
+      },
+      "trainingDataCutoff": "2025-01"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "name": "DeepSeek R1 Distill Qwen 14B",
+      "description": "Mid-range 14B parameter reasoning model with strong code capabilities",
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "chainOfThought": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.27,
+        "outputTokenPrice": 0.27,
+        "unit": "1M tokens",
+        "note": "Balanced reasoning model for complex code tasks"
+      },
+      "trainingDataCutoff": "2025-01"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "name": "DeepSeek R1 Distill Qwen 32B",
+      "description": "High-performance 32B parameter reasoning model for advanced code generation",
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "chainOfThought": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.27,
+        "outputTokenPrice": 0.27,
+        "unit": "1M tokens",
+        "note": "High-quality reasoning model for advanced tasks"
+      },
+      "trainingDataCutoff": "2025-01"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-70B",
+      "name": "DeepSeek R1 Distill Qwen 70B",
+      "description": "Premium 70B parameter reasoning model with competitive programming capabilities (CodeForces 1691 rating)",
+      "contextWindow": 131072,
+      "maxOutputTokens": 32768,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "chainOfThought": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.72,
+        "outputTokenPrice": 0.72,
+        "unit": "1M tokens",
+        "note": "Premium reasoning model for the most demanding code tasks"
+      },
+      "trainingDataCutoff": "2025-01"
+    }
+  ]
+}

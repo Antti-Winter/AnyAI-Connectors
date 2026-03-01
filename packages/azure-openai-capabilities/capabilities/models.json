@@ -1,0 +1,174 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+  "models": [
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "description": "Most capable multimodal model with vision capabilities",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true,
+        "structuredOutputs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.5,
+        "outputTokenPrice": 10.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "description": "Fast and affordable small model with multimodal capabilities",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true,
+        "structuredOutputs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.165,
+        "outputTokenPrice": 0.66,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    },
+    {
+      "id": "gpt-4-turbo",
+      "name": "GPT-4 Turbo",
+      "description": "Previous generation flagship model with vision support",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 10.0,
+        "outputTokenPrice": 30.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-12"
+    },
+    {
+      "id": "gpt-4",
+      "name": "GPT-4",
+      "description": "Original GPT-4 model for complex reasoning tasks",
+      "contextWindow": 8192,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 30.0,
+        "outputTokenPrice": 60.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    },
+    {
+      "id": "gpt-35-turbo",
+      "name": "GPT-3.5 Turbo",
+      "description": "Fast and cost-effective model for simpler tasks",
+      "contextWindow": 16385,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.5,
+        "outputTokenPrice": 1.5,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    },
+    {
+      "id": "text-embedding-ada-002",
+      "name": "Text Embedding Ada 002",
+      "description": "High-performance embedding model for semantic search",
+      "contextWindow": 8191,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "embeddings": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.1,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    },
+    {
+      "id": "text-embedding-3-small",
+      "name": "Text Embedding 3 Small",
+      "description": "Latest small embedding model with improved performance",
+      "contextWindow": 8191,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "embeddings": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.02,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    },
+    {
+      "id": "text-embedding-3-large",
+      "name": "Text Embedding 3 Large",
+      "description": "Latest large embedding model with best-in-class performance",
+      "contextWindow": 8191,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "embeddings": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.13,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    }
+  ]
+}

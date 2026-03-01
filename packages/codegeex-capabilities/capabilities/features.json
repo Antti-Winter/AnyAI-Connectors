@@ -1,0 +1,66 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion with GLM-4-9B backbone for high accuracy"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language instructions"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with issue detection and improvement suggestions"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality in natural language"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support for inline code completion using CodeGeeX FIM tokens"
+  },
+  "instructionTuned": {
+    "supported": true,
+    "description": "Instruction-tuned with ChatML format for superior instruction following"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 300+ programming languages with comprehensive multilingual training",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "128K token context window for large codebase understanding",
+    "contextWindow": 131072
+  },
+  "functionCalling": {
+    "supported": true,
+    "description": "Function calling support for tool-augmented code generation"
+  },
+  "repositoryQA": {
+    "supported": true,
+    "description": "Repository-level question answering for codebase understanding"
+  },
+  "codeInterpreter": {
+    "supported": true,
+    "description": "Built-in code interpreter for executing and validating generated code"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "provider": {
+    "name": "Soundverse AI",
+    "description": "AI-driven musikgenereringsplattform"
+  },
+  "models": {
+    "soundverse-v1": {
+      "name": "Soundverse V1",
+      "description": "Avancerad AI-musikgenerering med text-till-musik-funktioner"
+    }
+  },
+  "features": {
+    "textToMusic": "Text-till-musik-generering",
+    "tempoControl": "Tempo/BPM-kontroll",
+    "durationControl": "Varaktighetskontroll",
+    "genreSelection": "Genreval (20+ genrer)",
+    "moodControl": "Stämningskontroll",
+    "licensingOptions": "Flexibla licensalternativ",
+    "formatSupport": "Flera ljudformat (MP3, WAV, OGG)",
+    "synchronousGeneration": "Direkt ljudretur",
+    "commercialUse": "Kommersiella användarrättigheter",
+    "multiLanguage": "Flerspråkigt prompt-stöd"
+  },
+  "pricing": {
+    "starter": {
+      "name": "Nybörjare",
+      "description": "Perfekt för individuella skapare"
+    },
+    "growth": {
+      "name": "Tillväxt",
+      "description": "För växande team och företag"
+    },
+    "scale": {
+      "name": "Skala",
+      "description": "Företagsnivålösning"
+    }
+  },
+  "genres": {
+    "Pop": "Pop",
+    "Rock": "Rock",
+    "Hip-Hop": "Hip-Hop",
+    "Electronic": "Elektronisk",
+    "Classical": "Klassisk",
+    "Jazz": "Jazz",
+    "Country": "Country",
+    "R&B": "R&B",
+    "Metal": "Metal",
+    "Folk": "Folk",
+    "Blues": "Blues",
+    "Reggae": "Reggae",
+    "Funk": "Funk",
+    "Soul": "Soul",
+    "Disco": "Disco",
+    "House": "House",
+    "Techno": "Techno",
+    "Trance": "Trance",
+    "Ambient": "Ambient",
+    "Indie": "Indie",
+    "Lo-Fi": "Lo-Fi",
+    "Orchestral": "Orkestral"
+  },
+  "licenseTypes": {
+    "royalty-free": "Royaltyfri",
+    "sample": "Provlicens",
+    "distribution": "Distributionslicens",
+    "sync": "Synkroniseringslicens",
+    "full-ownership": "Fullständigt ägande"
+  }
+}

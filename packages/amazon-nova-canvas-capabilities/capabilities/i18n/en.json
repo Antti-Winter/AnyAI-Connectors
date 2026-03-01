@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Amazon Nova Canvas",
+    "description": "AWS Bedrock's image generation service for e-commerce, advertising, and brand-consistent visuals"
+  },
+  "models": {
+    "amazon.nova-canvas-v1:0": {
+      "description": "Foundation model for high-quality image generation with 2Kx2K resolution, virtual try-on, precise editing, and enterprise features"
+    }
+  },
+  "features": {
+    "textToImage": "Generate images from text descriptions",
+    "inpainting": "Edit specific areas inside masks",
+    "outpainting": "Extend images beyond boundaries",
+    "backgroundRemoval": "Remove backgrounds automatically",
+    "virtualTryOn": "Try on clothing and products virtually",
+    "colorGuidedGeneration": "Use color palettes to guide generation",
+    "imageVariation": "Create variations and style effects",
+    "customDimensions": "Custom image dimensions (320-4096px)",
+    "stylePresets": "8 pre-trained artistic styles",
+    "invisibleWatermarks": "Built-in content authenticity",
+    "brandCustomization": "Fine-tune for brand consistency",
+    "promptGuidance": "Detailed prompts up to 5000 characters",
+    "seedControl": "Reproducible results with seeds",
+    "maskBasedEditing": "Prompt or image-based masking"
+  },
+  "useCases": {
+    "ecommerce": "Product visualization and virtual try-on",
+    "advertising": "Brand-consistent marketing materials",
+    "contentCreation": "High-quality visual content generation",
+    "imageEditing": "Professional image editing and enhancement"
+  }
+}

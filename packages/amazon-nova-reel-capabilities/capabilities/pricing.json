@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "unit": "per generation",
+  "models": {
+    "amazon.nova-reel-v1:0": {
+      "input": 0,
+      "output": 0.06,
+      "description": "$0.06 per 6-second video"
+    }
+  }
+}

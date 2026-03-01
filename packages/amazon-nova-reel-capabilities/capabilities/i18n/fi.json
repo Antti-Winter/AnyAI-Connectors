@@ -1,0 +1,15 @@
+{
+  "provider": { "name": "Amazon Nova Reel", "description": "Teksti-video ja kuva-video AWS:ltä" },
+  "models": {
+    "amazon.nova-reel-v1:0": {
+      "name": "Amazon Nova Reel v1",
+      "description": "6 sekunnin videogenerointi"
+    }
+  },
+  "features": {
+    "textToVideo": "Teksti-video",
+    "imageToVideo": "Kuva-video",
+    "cameraMotionControl": "Kameran liikkeen hallinta",
+    "seedControl": "Siemenhallinta"
+  }
+}

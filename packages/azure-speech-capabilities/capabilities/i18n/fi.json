@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Azure Speech Services",
+    "description": "Microsoftin kattavat puhepalvelut, jotka tarjoavat TTS:n ja STT:n"
+  },
+  "models": {
+    "neural-tts": {
+      "name": "Neuraalinen teksti puheeksi",
+      "description": "Laadukkaat neuraaliset äänet luonnollisella prosodialla ja tunneilla",
+      "useCase": "Yleiskäyttöinen TTS, keskustelutekoäly, sisällöntuotanto"
+    },
+    "custom-neural-tts": {
+      "name": "Mukautettu neuraalinen ääni",
+      "description": "Luo brändillesi räätälöityjä neuraalisia ääniä",
+      "useCase": "Brändikohtaiset äänisovellukset, ainutlaatuiset ääni-identiteetit"
+    },
+    "standard-stt": {
+      "name": "Perus puhe tekstiksi",
+      "description": "Reaaliaikainen ja eräpohjainen puheentunnistus",
+      "useCase": "Transkriptio, äänikomennot, esteettömyysominaisuudet"
+    },
+    "custom-stt": {
+      "name": "Mukautettu puhe tekstiksi",
+      "description": "Mukautetut puhemallit aluekohtaiselle sanastolle",
+      "useCase": "Lääketieteellinen, juridinen, tekninen transkriptio erikoistermeillä"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen äänen suoratoisto",
+    "voiceCloning": "Mukautetun neuraalisen äänen luonti",
+    "ssml": "Edistynyt SSML-tuki",
+    "multilingualSupport": "100+ kieltä ja alueasetusta",
+    "emotionControl": "Puhetyylin ja tunteen hallinta",
+    "realTimeTranscription": "Matalan viiveen reaaliaikainen transkriptio",
+    "speakerDiarization": "Puhujan tunnistus ja erottelu",
+    "customPronunciation": "Mukautettu ääntäminen foneemeilla"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://weaviate.io/pricing",
+  "models": [
+    {
+      "id": "self-hosted",
+      "name": "Self-Hosted (Open Source)",
+      "description": "Free open-source deployment on your own infrastructure. Full control, no vendor lock-in.",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "openSource": true,
+        "fullControl": true,
+        "noVendorLockIn": true,
+        "customModules": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "graphqlAPI": true,
+        "grpcAPI": true,
+        "multiVectors": true,
+        "replication": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "free",
+        "cost": 0,
+        "unit": "free (open source)",
+        "notes": "Infrastructure costs depend on your hosting provider (AWS, GCP, Azure, on-premise)"
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "serverless-sandbox",
+      "name": "Weaviate Cloud Sandbox",
+      "description": "Free 14-day serverless instance for learning and prototyping. Auto-expires after trial.",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "autoScaling": true,
+        "multiCloud": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "graphqlAPI": true,
+        "grpcAPI": true,
+        "trialOnly": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "trial",
+        "cost": 0,
+        "unit": "free for 14 days",
+        "trialDuration": "14 days"
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "serverless-standard",
+      "name": "Serverless Cloud (Standard)",
+      "description": "Pay-per-use serverless vector database with auto-scaling. Ideal for variable workloads.",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "autoScaling": true,
+        "multiCloud": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "graphqlAPI": true,
+        "grpcAPI": true,
+        "multiVectors": true,
+        "namedVectors": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "dimensions": {
+          "perMillion": 0.095,
+          "unit": "per million vector dimensions"
+        },
+        "minimumMonthly": 25.0,
+        "notes": "Cost = (objects × dimensions) / 1,000,000 × $0.095"
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "enterprise-dedicated",
+      "name": "Enterprise Cloud (Dedicated)",
+      "description": "Dedicated managed instance with SLA, premium support, and advanced features. Annual commitment required.",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "dedicatedResources": true,
+        "sla": "99.95%",
+        "proSupport": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "graphqlAPI": true,
+        "grpcAPI": true,
+        "multiVectors": true,
+        "namedVectors": true,
+        "multiTenancy": true,
+        "replication": true,
+        "backups": true,
+        "privateLink": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "annual_contract",
+        "estimatedAnnual": 10000,
+        "unit": "custom pricing (contact sales)",
+        "notes": "Starts around $10,000/year. Pricing based on AI Units (AIUs). Contact sales for quote."
+      },
+      "trainingDataCutoff": "2025-10"
+    },
+    {
+      "id": "byoc",
+      "name": "Bring Your Own Cloud (BYOC)",
+      "description": "Weaviate manages your database in your own AWS, GCP, or Azure account. Best of both worlds.",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["semantic-search", "vector-database"],
+      "capabilities": {
+        "managedInYourCloud": true,
+        "dataResidency": true,
+        "securityCompliance": true,
+        "hybridSearch": true,
+        "metadataFiltering": true,
+        "graphqlAPI": true,
+        "grpcAPI": true,
+        "multiVectors": true,
+        "multiTenancy": true,
+        "replication": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "contact_sales",
+        "notes": "Custom pricing. You pay for cloud infrastructure + Weaviate management fee."
+      },
+      "trainingDataCutoff": "2025-10"
+    }
+  ]
+}

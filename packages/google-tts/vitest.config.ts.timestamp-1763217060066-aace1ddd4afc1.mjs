@@ -1,0 +1,17 @@
+// vitest.config.ts
+import { defineConfig } from "file:///C:/Users/AnttiWinter/source/repos/Components/AI%20Connectors/node_modules/.pnpm/vitest@2.1.9_@types+node@22.18.10/node_modules/vitest/dist/config.js";
+var vitest_config_default = defineConfig({
+  test: {
+    globals: true,
+    environment: "node",
+    coverage: {
+      provider: "v8",
+      reporter: ["text", "json", "html"],
+      exclude: ["node_modules/", "dist/", "tests/", "**/*.test.ts", "**/*.config.ts"]
+    }
+  }
+});
+export {
+  vitest_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZXN0LmNvbmZpZy50cyJdLAogICJzb3VyY2VzQ29udGVudCI6IFsiY29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2Rpcm5hbWUgPSBcIkM6XFxcXFVzZXJzXFxcXEFudHRpV2ludGVyXFxcXHNvdXJjZVxcXFxyZXBvc1xcXFxDb21wb25lbnRzXFxcXEFJIENvbm5lY3RvcnNcXFxccGFja2FnZXNcXFxcZ29vZ2xlLXR0c1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9maWxlbmFtZSA9IFwiQzpcXFxcVXNlcnNcXFxcQW50dGlXaW50ZXJcXFxcc291cmNlXFxcXHJlcG9zXFxcXENvbXBvbmVudHNcXFxcQUkgQ29ubmVjdG9yc1xcXFxwYWNrYWdlc1xcXFxnb29nbGUtdHRzXFxcXHZpdGVzdC5jb25maWcudHNcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfaW1wb3J0X21ldGFfdXJsID0gXCJmaWxlOi8vL0M6L1VzZXJzL0FudHRpV2ludGVyL3NvdXJjZS9yZXBvcy9Db21wb25lbnRzL0FJJTIwQ29ubmVjdG9ycy9wYWNrYWdlcy9nb29nbGUtdHRzL3ZpdGVzdC5jb25maWcudHNcIjtpbXBvcnQgeyBkZWZpbmVDb25maWcgfSBmcm9tICd2aXRlc3QvY29uZmlnJztcblxuZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHtcbiAgdGVzdDoge1xuICAgIGdsb2JhbHM6IHRydWUsXG4gICAgZW52aXJvbm1lbnQ6ICdub2RlJyxcbiAgICBjb3ZlcmFnZToge1xuICAgICAgcHJvdmlkZXI6ICd2OCcsXG4gICAgICByZXBvcnRlcjogWyd0ZXh0JywgJ2pzb24nLCAnaHRtbCddLFxuICAgICAgZXhjbHVkZTogWydub2RlX21vZHVsZXMvJywgJ2Rpc3QvJywgJ3Rlc3RzLycsICcqKi8qLnRlc3QudHMnLCAnKiovKi5jb25maWcudHMnXSxcbiAgICB9LFxuICB9LFxufSk7XG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQW9iLFNBQVMsb0JBQW9CO0FBRWpkLElBQU8sd0JBQVEsYUFBYTtBQUFBLEVBQzFCLE1BQU07QUFBQSxJQUNKLFNBQVM7QUFBQSxJQUNULGFBQWE7QUFBQSxJQUNiLFVBQVU7QUFBQSxNQUNSLFVBQVU7QUFBQSxNQUNWLFVBQVUsQ0FBQyxRQUFRLFFBQVEsTUFBTTtBQUFBLE1BQ2pDLFNBQVMsQ0FBQyxpQkFBaUIsU0FBUyxVQUFVLGdCQUFnQixnQkFBZ0I7QUFBQSxJQUNoRjtBQUFBLEVBQ0Y7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=

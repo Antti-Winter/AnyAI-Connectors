@@ -1,0 +1,111 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://platform.openai.com/docs/models",
+  "models": [
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "description": "Most capable multimodal model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true,
+        "structuredOutputs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.5,
+        "outputTokenPrice": 10.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "description": "Fast and affordable small model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 16384,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true,
+        "structuredOutputs": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    },
+    {
+      "id": "gpt-4-turbo",
+      "name": "GPT-4 Turbo",
+      "description": "Previous generation flagship model",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true,
+        "jsonMode": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 10.0,
+        "outputTokenPrice": 30.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-12"
+    },
+    {
+      "id": "gpt-4",
+      "name": "GPT-4",
+      "description": "Original GPT-4 model",
+      "contextWindow": 8192,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "jsonMode": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 30.0,
+        "outputTokenPrice": 60.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    },
+    {
+      "id": "gpt-3.5-turbo",
+      "name": "GPT-3.5 Turbo",
+      "description": "Fast and cost-effective model",
+      "contextWindow": 16385,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "jsonMode": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.5,
+        "outputTokenPrice": 1.5,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2021-09"
+    }
+  ]
+}

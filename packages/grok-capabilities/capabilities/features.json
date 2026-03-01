@@ -1,0 +1,86 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "maxTokensPerSecond": 100,
+    "eventTypes": ["content", "tool_call", "usage", "done"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use",
+    "maxToolsPerRequest": 64,
+    "parallelToolCalls": true,
+    "toolChoiceOptions": ["auto", "any", "none"]
+  },
+  "vision": {
+    "supported": true,
+    "description": "Native image understanding and analysis",
+    "supportedFormats": ["jpeg", "png", "webp", "gif"],
+    "maxImageSize": 20971520,
+    "maxImagesPerRequest": 10,
+    "base64Support": true,
+    "urlSupport": true
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context window",
+    "maxTokens": 2000000,
+    "effectiveContext": 2000000
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 100000
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 4,
+    "maxLengthPerSequence": 100
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 2.0,
+    "default": 1.0
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "frequencyPenalty": {
+    "supported": true,
+    "description": "Frequency penalty for token repetition",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "presencePenalty": {
+    "supported": true,
+    "description": "Presence penalty for token usage",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "jsonMode": {
+    "supported": true,
+    "description": "Force JSON output",
+    "strictValidation": true
+  },
+  "reasoning": {
+    "supported": true,
+    "description": "Enhanced reasoning capabilities",
+    "dualMode": true,
+    "reasoningTokens": true
+  },
+  "realTimeSearch": {
+    "supported": true,
+    "description": "Real-time X/web search integration",
+    "cost": "$25 per 1K sources",
+    "sources": ["X", "Web"]
+  }
+}

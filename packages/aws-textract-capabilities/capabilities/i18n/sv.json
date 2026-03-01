@@ -1,0 +1,50 @@
+{
+  "provider": {
+    "name": "AWS Textract",
+    "description": "ML-baserad text- och dataextraktion från dokument"
+  },
+  "models": {
+    "detect-document-text": {
+      "name": "Upptäck dokumenttext",
+      "description": "Grundläggande OCR för textextraktion",
+      "useCase": "Enkel textextraktion, dokumentdigitalisering"
+    },
+    "analyze-document-tables": {
+      "name": "Analysera dokument (Tabeller)",
+      "description": "Extrahera tabeller och strukturerad data",
+      "useCase": "Finansiella rapporter, datatabeller, kalkylblad"
+    },
+    "analyze-document-forms": {
+      "name": "Analysera dokument (Formulär)",
+      "description": "Extrahera formulär och nyckel-värdepar",
+      "useCase": "Formulärbehandling, undersökningar, ansökningar"
+    },
+    "analyze-expense": {
+      "name": "Analysera utgifter",
+      "description": "Extrahera data från kvitton och fakturor",
+      "useCase": "Utgiftshantering, bokföring, fakturabehandling"
+    },
+    "analyze-id": {
+      "name": "Analysera ID",
+      "description": "Extrahera information från identitetshandlingar",
+      "useCase": "Identitetsverifiering, KYC, onboarding"
+    },
+    "analyze-document-queries": {
+      "name": "Analysera dokument (Frågor)",
+      "description": "Besvara frågor om dokumentinnehåll",
+      "useCase": "Dokumentsökning, frågor och svar, informationsextraktion"
+    }
+  },
+  "features": {
+    "textDetection": "Textdetektion och OCR",
+    "tableExtraction": "Tabell- och strukturerad dataextraktion",
+    "formExtraction": "Formulär- och nyckel-värdeextraktion",
+    "handwritingRecognition": "Handskriftskännedom",
+    "expenseAnalysis": "Kvitto- och fakturaanalys",
+    "identityAnalysis": "Identitetshandlingsanalys",
+    "queries": "Naturliga språkdokumentfrågor",
+    "signatures": "Signaturdetektering",
+    "asyncProcessing": "Asynkron bearbetning för stora dokument",
+    "awsIntegration": "Nativ AWS-ekosystemintegration"
+  }
+}

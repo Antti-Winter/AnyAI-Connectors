@@ -1,0 +1,160 @@
+{
+  "textToImage": {
+    "supported": true,
+    "description": "Generate images from text prompts",
+    "models": [
+      "stable-image-core",
+      "stable-image-ultra",
+      "sd3-medium",
+      "sd3-large",
+      "sd3-large-turbo"
+    ],
+    "maxPromptLength": 10000
+  },
+  "img2img": {
+    "supported": true,
+    "description": "Transform existing images based on prompts (image-to-image generation)",
+    "models": ["sd3-medium", "sd3-large", "sd3-large-turbo"],
+    "strengthRange": [0.0, 1.0],
+    "defaultStrength": 0.5,
+    "notes": "Requires SD3 models. Not supported on Core or Ultra models.",
+    "inputFormats": ["Buffer", "base64 string"],
+    "useCases": ["style transfer", "image transformation", "guided generation"]
+  },
+  "inpainting": {
+    "supported": true,
+    "description": "Fill in masked areas of images based on prompts",
+    "maskSupport": "alpha channel or separate mask image"
+  },
+  "outpainting": {
+    "supported": true,
+    "description": "Extend image beyond its boundaries",
+    "directions": ["left", "right", "up", "down"],
+    "seed": true
+  },
+  "controlSketch": {
+    "supported": true,
+    "description": "Transform rough sketches into polished outputs",
+    "controlStrength": [0.0, 1.0],
+    "useCase": "Edge-guided refinement, sketch-to-image"
+  },
+  "controlStructure": {
+    "supported": true,
+    "description": "Maintain structural integrity from reference image",
+    "controlStrength": [0.0, 1.0],
+    "useCase": "Scene reconstruction, character rendering"
+  },
+  "controlStyle": {
+    "supported": true,
+    "description": "Apply artistic style from reference image",
+    "controlStrength": [0.0, 1.0],
+    "useCase": "Style transfer, artistic consistency"
+  },
+  "upscaling": {
+    "supported": true,
+    "description": "Upscale images with various quality/speed tradeoffs",
+    "modes": ["conservative", "fast", "creative"],
+    "conservative": {
+      "factor": "20-40x",
+      "description": "Preserve image integrity, minimal modifications"
+    },
+    "fast": {
+      "description": "Quick upscaling"
+    },
+    "creative": {
+      "description": "Heavily degraded images, significant reinterpretation",
+      "async": true
+    }
+  },
+  "stylePresets": {
+    "supported": true,
+    "description": "17 predefined artistic styles",
+    "count": 17,
+    "models": ["stable-image-core", "stable-image-ultra"],
+    "presets": [
+      "3d-model",
+      "analog-film",
+      "anime",
+      "cinematic",
+      "comic-book",
+      "digital-art",
+      "enhance",
+      "fantasy-art",
+      "isometric",
+      "line-art",
+      "low-poly",
+      "modeling-compound",
+      "neon-punk",
+      "origami",
+      "photographic",
+      "pixel-art",
+      "tile-texture"
+    ]
+  },
+  "aspectRatios": {
+    "supported": true,
+    "description": "Multiple aspect ratios",
+    "ratios": ["1:1", "16:9", "21:9", "2:3", "3:2", "4:5", "5:4", "9:16", "9:21"]
+  },
+  "outputFormats": {
+    "supported": true,
+    "description": "Multiple output formats",
+    "formats": ["png", "webp", "jpeg"]
+  },
+  "negativePrompts": {
+    "supported": true,
+    "description": "Specify what to avoid in generation",
+    "maxLength": 10000
+  },
+  "seed": {
+    "supported": true,
+    "description": "Deterministic generation with seed values",
+    "range": [0, 4294967294]
+  },
+  "cfgScale": {
+    "supported": true,
+    "description": "Classifier-free guidance scale (SD3 models)",
+    "models": ["sd3-medium", "sd3-large", "sd3-large-turbo"],
+    "range": [0.0, 35.0]
+  },
+  "steps": {
+    "supported": true,
+    "description": "Number of diffusion steps (SD3 models)",
+    "models": ["sd3-medium", "sd3-large", "sd3-large-turbo"],
+    "range": [10, 50]
+  },
+  "removeBackground": {
+    "supported": true,
+    "description": "Segment foreground and remove background",
+    "outputFormat": "png with transparency"
+  },
+  "searchAndReplace": {
+    "supported": true,
+    "description": "Find and replace specific elements in images"
+  },
+  "erase": {
+    "supported": true,
+    "description": "Remove objects from images with intelligent fill"
+  },
+  "searchAndRecolor": {
+    "supported": true,
+    "description": "Find and recolor specific elements in images",
+    "colorFormats": ["hex", "RGB"]
+  },
+  "replaceBackgroundAndRelight": {
+    "supported": true,
+    "description": "Replace background and adjust lighting",
+    "async": true,
+    "lightingDirections": [
+      "top",
+      "top-left",
+      "top-right",
+      "left",
+      "right",
+      "bottom",
+      "bottom-left",
+      "bottom-right"
+    ],
+    "preservationStrength": [0.0, 1.0]
+  }
+}

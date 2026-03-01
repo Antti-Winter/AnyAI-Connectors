@@ -1,0 +1,70 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion with DPO-optimized accuracy"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language instructions"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with issue detection and suggestions"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality in natural language"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support for inline code completion using StarCoder-compatible tokens"
+  },
+  "instructionTuned": {
+    "supported": true,
+    "description": "DPO + SFT training for superior instruction following with ChatML format"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 13+ programming languages including Python, JavaScript, Java, C++",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "edgeDeployment": {
+    "supported": true,
+    "description": "Designed for edge and laptop deployment with 2.7B parameter compact architecture"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "16K token context window with multi-stage training extension",
+    "contextWindow": 16384
+  },
+  "huggingFaceIntegration": {
+    "supported": true,
+    "description": "Seamless integration via Hugging Face Inference API"
+  },
+  "sqlGeneration": {
+    "supported": true,
+    "description": "Explicit SQL generation support with high accuracy"
+  },
+  "customizableParameters": {
+    "supported": true,
+    "description": "Control temperature, max tokens, and multiple completion candidates"
+  }
+}

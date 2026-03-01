@@ -1,0 +1,25 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming for text generation"
+  },
+  "multiModel": {
+    "supported": true,
+    "description": "Access to thousands of open-source models",
+    "modelCount": 10000
+  },
+  "serverlessInference": {
+    "supported": true,
+    "description": "Auto-scaling serverless inference",
+    "autoScaling": true
+  },
+  "customModels": {
+    "supported": true,
+    "description": "Deploy custom fine-tuned models"
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling support on compatible models",
+    "models": ["openai/gpt-5", "anthropic/claude-4-sonnet"]
+  }
+}

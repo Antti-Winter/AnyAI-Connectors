@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "Runway ML",
+    "description": "Edistynyt videogenerointi kuvasta videoksi ja tekstistä videoksi"
+  },
+  "models": {
+    "gen4_turbo": {
+      "name": "Gen-4 Turbo",
+      "description": "Nopea kuva-video-muunnos ~30s käsittelyajalla (2-10s kesto)"
+    },
+    "gen3a_turbo": {
+      "name": "Gen-3a Turbo",
+      "description": "Korkealaatuinen kuva-video-muunnos (5s tai 10s kesto)"
+    },
+    "veo3": {
+      "name": "Veo3",
+      "description": "Teksti-video Googlen Veolla (kiinteä 8s kesto)"
+    },
+    "veo3.1": {
+      "name": "Veo3.1",
+      "description": "Edistynyt teksti-video joustavalla kestolla (4s, 6s tai 8s)"
+    },
+    "veo3.1_fast": {
+      "name": "Veo3.1 Fast",
+      "description": "Nopea teksti-video-generointi (4s, 6s tai 8s)"
+    }
+  },
+  "features": {
+    "imageToVideo": "Kuva-video-generointi",
+    "textToVideo": "Teksti-video-generointi",
+    "asyncGeneration": "Asynkroninen työnhallinta",
+    "highResolution": "720p ja 1080p tuki",
+    "seedControl": "Toistettavat tulokset siemenellä",
+    "flexibleDuration": "Vaihtelevan keston tuki",
+    "multipleFormats": "MP4-lähtöformaatti",
+    "jobManagement": "Työn seuranta ja hallinta",
+    "fastProcessing": "Nopea käsittely Turbo-malleilla"
+  }
+}

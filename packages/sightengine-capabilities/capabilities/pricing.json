@@ -1,0 +1,37 @@
+{
+  "currency": "USD",
+  "unit": "per request",
+  "models": {
+    "nudity-2.1": {
+      "perRequest": 0.0035,
+      "description": "Image/video nudity detection"
+    },
+    "text-content": {
+      "perRequest": 0.001,
+      "description": "Text content moderation (ML mode)"
+    },
+    "weapon": {
+      "perRequest": 0.0035,
+      "description": "Image/video weapon detection"
+    },
+    "gore-2.0": {
+      "perRequest": 0.0035,
+      "description": "Image/video gore detection"
+    },
+    "offensive": {
+      "perRequest": 0.0035,
+      "description": "Image/video offensive content detection"
+    },
+    "self-harm": {
+      "perRequest": 0.001,
+      "description": "Text self-harm detection"
+    }
+  },
+  "notes": [
+    "Pricing shown is for standard plan",
+    "Volume discounts available for > 1M requests/month",
+    "Response time < 500ms for visual content",
+    "Response time < 300ms for text content",
+    "Custom models and rules available with enterprise plan"
+  ]
+}

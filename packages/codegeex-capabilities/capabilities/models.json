@@ -1,0 +1,30 @@
+{
+  "lastUpdated": "2026-03-01T00:00:00Z",
+  "source": "https://huggingface.co/THUDM/codegeex4-all-9b",
+  "models": [
+    {
+      "id": "THUDM/codegeex4-all-9b",
+      "name": "CodeGeeX4 All 9B",
+      "description": "9B parameter multilingual code generation model with FIM support and instruction tuning based on GLM-4-9B",
+      "contextWindow": 131072,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "instructionTuned": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-06"
+    }
+  ]
+}

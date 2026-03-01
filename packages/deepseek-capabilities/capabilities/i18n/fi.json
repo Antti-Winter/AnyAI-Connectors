@@ -1,0 +1,27 @@
+{
+  "provider": {
+    "name": "DeepSeek",
+    "description": "Edistyneet tekoälymallit parannetulla päättelyllä ja kustannustehokkaalla kontekstien välimuistilla"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Nopea, ei-päättelytila DeepSeek-V3.2-Exp:stä",
+      "useCase": "Yleistehtävät, nopeat vastaukset, yksinkertaiset kyselyt"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Päättelytila näkyvällä päättelyprosessilla (DeepSeek-V3.2-Exp)",
+      "useCase": "Monimutkaiset päättelytehtävät, jotka vaativat vaiheittaista analyysia"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktiokutsu ja työkalut",
+    "vision": "Kuvien ymmärrys ei tuettuna (vain teksti)",
+    "contextWindow": "128K tokenin konteksti-ikkuna automaattisella välimuistilla",
+    "reasoning": "Parannetut päättelyominaisuudet deepseek-reasoner-mallin kautta",
+    "contextCaching": "Automaattinen kontekstin välimuisti (90% kustannussäästö välimuistiosumissa)",
+    "jsonMode": "Pakota strukturoitu JSON-tuloste"
+  }
+}

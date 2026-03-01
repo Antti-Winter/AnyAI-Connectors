@@ -1,0 +1,23 @@
+{
+  "currency": "USD",
+  "unit": "per request",
+  "models": {
+    "omni-moderation-latest": {
+      "perRequest": 0.0,
+      "description": "Free to use"
+    },
+    "text-moderation-latest": {
+      "perRequest": 0.0,
+      "description": "Free to use"
+    },
+    "text-moderation-stable": {
+      "perRequest": 0.0,
+      "description": "Free to use"
+    }
+  },
+  "notes": [
+    "All OpenAI moderation models are free to use",
+    "Rate limits apply based on your OpenAI account tier",
+    "No additional costs for multimodal moderation"
+  ]
+}

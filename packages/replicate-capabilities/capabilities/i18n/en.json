@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "Replicate",
+    "description": "Run open-source AI models in the cloud"
+  },
+  "models": {
+    "deepseek-ai/deepseek-r1": {
+      "name": "DeepSeek R1",
+      "description": "Reasoning model trained with reinforcement learning"
+    },
+    "meta/meta-llama-3.1-405b-instruct": {
+      "name": "Meta Llama 3.1 405B",
+      "description": "Meta's flagship 405B parameter language model"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "multiModel": "Access to 10,000+ open-source models",
+    "serverlessInference": "Auto-scaling serverless inference"
+  }
+}

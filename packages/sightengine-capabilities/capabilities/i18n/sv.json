@@ -1,0 +1,63 @@
+{
+  "provider": {
+    "name": "Sightengine",
+    "description": "Realtidsmoderering av innehåll med anpassningsbara regler och val av flera modeller. Stödjer text-, bild- och videomoderering över 110+ kategorier.",
+    "shortDescription": "Realtidsmoderering av multimodalt innehåll"
+  },
+  "features": {
+    "customRules": "Skapa anpassade modereringsregler och arbetsflöden",
+    "multiModelSelection": "Välj och kombinera flera modeller i en enda begäran",
+    "realTimeModeration": "Realtidsmoderering av innehåll med låg latens",
+    "asyncVideoModeration": "Asynkron videomoderering med återuppringningar",
+    "webhookCallbacks": "Ta emot modereringsresultat via webhook-återuppringningar",
+    "customModels": "Träna anpassade modereringsmodeller",
+    "batchProcessing": "Batch-bearbeta flera objekt effektivt",
+    "granularCategories": "110+ detaljerade modereringskategorier"
+  },
+  "models": {
+    "nudity-2.1": {
+      "name": "Nakenhetsdetektering 2.1",
+      "description": "Avancerad nakenhet och sexuellt innehåll detektering"
+    },
+    "text-content": {
+      "name": "Textmoderering ML",
+      "description": "Maskininlärningsbaserad textinnehållsmoderering"
+    },
+    "weapon": {
+      "name": "Vapendetektering",
+      "description": "Upptäck vapen i bilder och videor"
+    },
+    "gore-2.0": {
+      "name": "Grafisk våldsdetektering 2.0",
+      "description": "Upptäck grafiskt våld och blodigt innehåll"
+    },
+    "offensive": {
+      "name": "Stötande innehållsdetektering",
+      "description": "Upptäck stötande gester och innehåll"
+    },
+    "self-harm": {
+      "name": "Självskadedetektering",
+      "description": "Upptäck självskaderelaterat innehåll"
+    }
+  },
+  "categories": {
+    "sexual": "Sexuellt innehåll",
+    "sexual/minors": "Sexuellt innehåll som involverar minderåriga",
+    "violence": "Våld och vapen",
+    "violence/graphic": "Grafiskt våld",
+    "hate": "Hatpropaganda och symboler",
+    "harassment": "Trakasserier och mobbning",
+    "self-harm": "Självskadeinnehåll",
+    "illicit": "Olagliga ämnen och aktiviteter"
+  },
+  "useCases": [
+    "Moderering av användargenererat innehåll",
+    "Säkerhet för sociala medieplattformar",
+    "Filtrering av innehåll i dejtingappar",
+    "Produktmoderering i e-handel",
+    "Övervakning av livestreaming",
+    "Anpassade modereringsarbetsflöden",
+    "Multimodal innehållsanalys",
+    "Realtidsverkställande av säkerhet"
+  ]
+}

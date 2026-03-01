@@ -1,0 +1,55 @@
+{
+  "lastUpdated": "2025-01-28T00:00:00Z",
+  "source": "https://soundverse.ai/docs",
+  "models": [
+    {
+      "id": "soundverse-v1",
+      "name": "Soundverse V1",
+      "description": "Advanced AI music generation with text-to-music capabilities",
+      "maxDuration": 300,
+      "supportedModalities": ["music", "audio"],
+      "capabilities": {
+        "textToMusic": true,
+        "tempoControl": true,
+        "durationControl": true,
+        "genreSelection": true,
+        "moodControl": true,
+        "promptBased": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "model": "subscription",
+        "tiers": {
+          "starter": 99,
+          "growth": 599,
+          "scale": 5999
+        }
+      },
+      "supportedFormats": ["mp3", "wav", "ogg"],
+      "supportedGenres": [
+        "Pop",
+        "Rock",
+        "Hip-Hop",
+        "Electronic",
+        "Classical",
+        "Jazz",
+        "Country",
+        "R&B",
+        "Metal",
+        "Folk",
+        "Blues",
+        "Reggae",
+        "Funk",
+        "Soul",
+        "Disco",
+        "House",
+        "Techno",
+        "Trance",
+        "Ambient",
+        "Indie",
+        "Lo-Fi",
+        "Orchestral"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "provider": {
+    "name": "Weaviate",
+    "description": "Avoimen lähdekoodin vektoritietokanta GraphQL-rajapinnalla, hybridihakutoiminnolla ja joustavilla käyttöönottovaihtoehdoilla",
+    "tagline": "AI-natiivi vektoritietokanta, joka antaa sinulle hallinnan"
+  },
+  "models": {
+    "self-hosted": {
+      "name": "Itse Isännöity (Avoin Lähdekoodi)",
+      "description": "Ilmainen avoimen lähdekoodin vektoritietokanta, jonka voit ottaa käyttöön missä tahansa infrastruktuurissa. Täysi hallinta, ei toimittajalukkiutumista, kaikki ominaisuudet avattuna."
+    },
+    "serverless-sandbox": {
+      "name": "Weaviate Cloud Sandbox",
+      "description": "Ilmainen 14 päivän serverless-instanssi, joka sopii täydellisesti oppimiseen, prototyyppien tekemiseen ja Weaviaten arviointiin ennen tuotantokäyttöä."
+    },
+    "serverless-standard": {
+      "name": "Serverless Cloud (Standard)",
+      "description": "Käytön mukaan hinnoiteltu hallinnoitu serverless-vektoritietokanta automaattisella skaalautuvuudella. Ihanteellinen vaihtelevan kuormituksen ja kasvavien sovellusten tarpeisiin."
+    },
+    "enterprise-dedicated": {
+      "name": "Enterprise Cloud (Dedikoitu)",
+      "description": "Dedikoitu hallinnoitu instanssi 99,95% SLA:lla, premium-tuella, edistyneillä ominaisuuksilla ja vuosisopimuksella ennustettavien kustannusten takaamiseksi."
+    },
+    "byoc": {
+      "name": "Bring Your Own Cloud (BYOC)",
+      "description": "Weaviate hallinnoi tietokantaasi omassa AWS-, GCP- tai Azure-tilissäsi. Molempien maailmojen parhaat puolet: hallinnoitu palvelu datan sijainnin hallinnalla."
+    }
+  },
+  "features": {
+    "openSource": {
+      "name": "Avoin Lähdekoodi",
+      "description": "Weaviate on täysin avointa lähdekoodia BSD-3-Clause-lisenssillä. Lataa, ota käyttöön ja mukauta vapaasti ilman toimittajalukkiutumista."
+    },
+    "selfHosted": {
+      "name": "Itse Isännöity Käyttöönotto",
+      "description": "Ota käyttöön omassa infrastruktuurissasi: AWS, GCP, Azure, Kubernetes, Docker tai omat palvelimet. Omistat datasi täysin."
+    },
+    "managedCloud": {
+      "name": "Hallinnoitu Pilvipalvelu",
+      "description": "Täysin hallinnoidut serverless- ja dedikoidut pilvi-instanssit. Weaviate hoitaa infrastruktuurin, skaalautumisen, päivitykset ja monitoroinnin."
+    },
+    "hybridSearch": {
+      "name": "Hybridihaku",
+      "description": "Yhdistä semanttinen vektorihaku avainsanaperusteiseen BM25-hakuun. Alpha-parametri säätelee tasapainoa puhtaasta avainsanahakusta (0) puhtaaseen vektorihakuun (1)."
+    },
+    "graphqlAPI": {
+      "name": "GraphQL-rajapinta",
+      "description": "Natiivi GraphQL-kyselykieli joustavaan, tarkkaan datan hakemiseen. Hae täsmälleen se mitä tarvitset sisäkkäisillä kyselyillä ja suodattimilla."
+    },
+    "grpcAPI": {
+      "name": "gRPC-rajapinta",
+      "description": "Suorituskykyinen gRPC-rajapinta nopeampiin erätoimintoihin ja reaaliaikaisiin sovelluksiin. Merkittävästi nopeampi kuin REST suurilla tietoaineistoilla."
+    },
+    "metadataFiltering": {
+      "name": "Metadatan Suodatus",
+      "description": "Edistynyt suodatus metadatakentillä boolealaisilla operaattoreilla (AND, OR, NOT, Equal, GreaterThan, LessThan jne.)."
+    },
+    "multiVectors": {
+      "name": "Useita Vektoreita",
+      "description": "Tallenna useita vektoriesityksiä objektia kohden eri upotusmalleille tai modaliteeteille (teksti, kuva, ääni)."
+    },
+    "namedVectors": {
+      "name": "Nimetyt Vektorit",
+      "description": "Määritä nimiä eri vektoriavaruuksille saman kokoelman sisällä. Kysy tiettyjä upotuksia nimen perusteella."
+    },
+    "modules": {
+      "name": "Modulaarinen Arkkitehtuuri",
+      "description": "Laajenna Weaviatea mukautetuilla moduuleilla: vektorisaattorit (OpenAI, Cohere, Hugging Face), uudelleensijoittajat tai omat mukautetut moduulit."
+    },
+    "multiTenancy": {
+      "name": "Monivuokralaisuus",
+      "description": "Eristä data vuokralaista kohden saman kokoelman sisällä SaaS-sovelluksille. Tehokas resurssien jako datan eristämisen kanssa."
+    },
+    "replication": {
+      "name": "Replikointi",
+      "description": "Datan replikointi useiden solmujen välillä korkeaa saatavuutta, vikasietoisuutta ja katastrofipalautusta varten."
+    },
+    "backups": {
+      "name": "Varmuuskopiot ja Palautus",
+      "description": "Automaattiset ja manuaaliset varmuuskopio- ja palautustoiminnot. Suojaa datasi ajoitetuilla varmuuskopioilla pilvitallennukseen."
+    },
+    "distanceMetrics": {
+      "name": "Etäisyysmitat",
+      "description": "Tuki kosini-, euklidiselle (l2-squared) ja pistetulolle. Valitse paras mittari upotuksiisi."
+    },
+    "multiCloud": {
+      "name": "Monen Pilven Tuki",
+      "description": "Ota käyttöön AWS:ssä, Google Cloud Platformissa tai Microsoft Azuressa. Valitse tarpeisiisi sopiva pilvipalveluntarjoaja."
+    }
+  },
+  "useCases": {
+    "ragApplications": "Retrieval-Augmented Generation (RAG) LLM-sovelluksille",
+    "semanticSearch": "Semanttinen haku dokumenttien, tietokantojen ja sisältökirjastojen yli",
+    "recommendationSystems": "Tuote-, sisältö- ja mediasuosittelukoneet",
+    "imageSimilarity": "Kuvien ja videoiden samankaltaisuushaku",
+    "anomalyDetection": "Poikkeavuuksien ja petosten havaitseminen vektoriesitysten avulla",
+    "knowledgeGraphs": "AI-pohjaiset tietograafit vektorihakutoiminnolla"
+  },
+  "advantages": {
+    "openSource": "100% avointa lähdekoodia - ei koskaan toimittajalukkiutumista",
+    "flexibility": "Ota käyttöön missä tahansa: pilvi, omat palvelimet tai oma Kubernetes-klusteri",
+    "graphql": "GraphQL-rajapinta tarjoaa tarkan, joustavan datan haun",
+    "hybridSearch": "Aito hybridihaku yhdistää semanttisen ja avainsanapohjaisen haun",
+    "modular": "Laajennettava arkkitehtuuri mukautetuilla moduuleilla ja vektorisaattoreilla",
+    "performance": "gRPC-rajapinta suorituskykyisiin erätoimintoihin",
+    "freeTier": "Ilmainen itse isännöity vaihtoehto kaikilla ominaisuuksilla"
+  }
+}

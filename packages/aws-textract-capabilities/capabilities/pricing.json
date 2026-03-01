@@ -1,0 +1,47 @@
+{
+  "currency": "USD",
+  "unit": "page",
+  "models": {
+    "detect-document-text": {
+      "perPage": 0.0015,
+      "description": "Basic text detection"
+    },
+    "analyze-document-tables": {
+      "perPage": 0.015,
+      "description": "Table extraction"
+    },
+    "analyze-document-forms": {
+      "perPage": 0.05,
+      "description": "Form and key-value extraction"
+    },
+    "analyze-expense": {
+      "perPage": 0.05,
+      "description": "Receipt and invoice extraction"
+    },
+    "analyze-id": {
+      "perDocument": 1.0,
+      "description": "Identity document extraction"
+    },
+    "analyze-document-queries": {
+      "perPage": 0.065,
+      "description": "Natural language queries"
+    }
+  },
+  "features": {
+    "asyncProcessing": {
+      "enabled": true,
+      "description": "Process large documents asynchronously via S3"
+    },
+    "freeTier": {
+      "enabled": true,
+      "detectDocumentText": "1000 pages/month for 3 months",
+      "analyzeDocument": "100 pages/month for 3 months"
+    }
+  },
+  "notes": [
+    "Prices are per page for PDF/images",
+    "Identity document analysis is priced per document",
+    "Free tier available for first 3 months",
+    "Async processing via S3 available for large documents"
+  ]
+}

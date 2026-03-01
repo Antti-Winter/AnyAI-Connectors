@@ -1,0 +1,58 @@
+{
+  "currency": "USD",
+  "unit": "varies",
+  "models": {
+    "neural2": {
+      "input": 0,
+      "output": 16.0,
+      "description": "Per 1 million characters (Neural2 voices)"
+    },
+    "wavenet": {
+      "input": 0,
+      "output": 16.0,
+      "description": "Per 1 million characters (WaveNet voices)"
+    },
+    "standard": {
+      "input": 0,
+      "output": 4.0,
+      "description": "Per 1 million characters (Standard voices)"
+    },
+    "studio": {
+      "input": 0,
+      "output": 160.0,
+      "description": "Per 1 million characters (Studio voices, long-form content)"
+    }
+  },
+  "features": {
+    "tiers": [
+      {
+        "name": "Free Tier",
+        "monthlyPrice": 0,
+        "features": {
+          "wavenetVoices": "1M characters/month",
+          "standardVoices": "4M characters/month",
+          "neural2Voices": "0 characters/month",
+          "studioVoices": "0 characters/month"
+        }
+      },
+      {
+        "name": "Pay-as-you-go",
+        "monthlyPrice": null,
+        "features": {
+          "standardVoices": "$4/1M characters",
+          "wavenetVoices": "$16/1M characters",
+          "neural2Voices": "$16/1M characters",
+          "studioVoices": "$160/1M characters",
+          "audioProfiles": "Included",
+          "ssmlSupport": "Included"
+        }
+      }
+    ],
+    "additionalCosts": {
+      "apiRequests": "Free (included in character pricing)",
+      "voiceEffects": "Included",
+      "audioProfiles": "Included",
+      "customPronunciation": "Included"
+    }
+  }
+}

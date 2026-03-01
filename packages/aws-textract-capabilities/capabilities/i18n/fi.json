@@ -1,0 +1,50 @@
+{
+  "provider": {
+    "name": "AWS Textract",
+    "description": "Koneoppimispohjainen tekstin ja tiedon poiminta dokumenteista"
+  },
+  "models": {
+    "detect-document-text": {
+      "name": "Tekstin tunnistus",
+      "description": "Perus OCR tekstin poimintaan",
+      "useCase": "Yksinkertainen tekstin poiminta, dokumenttien digitointi"
+    },
+    "analyze-document-tables": {
+      "name": "Dokumenttianalyysi (Taulukot)",
+      "description": "Poimi taulukoita ja rakenteista dataa",
+      "useCase": "Rahoitusraportit, datataulukot, laskentataulukot"
+    },
+    "analyze-document-forms": {
+      "name": "Dokumenttianalyysi (Lomakkeet)",
+      "description": "Poimi lomakkeita ja avain-arvo-pareja",
+      "useCase": "Lomakkeiden käsittely, kyselyt, hakemukset"
+    },
+    "analyze-expense": {
+      "name": "Kuluerittely",
+      "description": "Poimi tietoja kuiteista ja laskuista",
+      "useCase": "Kulujenhallinta, kirjanpito, laskujen käsittely"
+    },
+    "analyze-id": {
+      "name": "Henkilöllisyystodistuksen analyysi",
+      "description": "Poimi tietoja henkilöllisyystodistuksista",
+      "useCase": "Henkilöllisyyden varmennus, KYC, perehdytys"
+    },
+    "analyze-document-queries": {
+      "name": "Dokumenttianalyysi (Kyselyt)",
+      "description": "Vastaa kysymyksiin dokumentin sisällöstä",
+      "useCase": "Dokumenttihaku, kysymykset ja vastaukset, tiedon poiminta"
+    }
+  },
+  "features": {
+    "textDetection": "Tekstin tunnistus ja OCR",
+    "tableExtraction": "Taulukon ja rakenteisen datan poiminta",
+    "formExtraction": "Lomakkeen ja avain-arvo-parien poiminta",
+    "handwritingRecognition": "Käsinkirjoitetun tekstin tunnistus",
+    "expenseAnalysis": "Kuittien ja laskujen analyysi",
+    "identityAnalysis": "Henkilöllisyystodistuksen analyysi",
+    "queries": "Luonnollisen kielen dokumenttikyselyt",
+    "signatures": "Allekirjoitusten tunnistus",
+    "asyncProcessing": "Asynkroninen käsittely suurille dokumenteille",
+    "awsIntegration": "Natiivi AWS-ekosysteemin integraatio"
+  }
+}

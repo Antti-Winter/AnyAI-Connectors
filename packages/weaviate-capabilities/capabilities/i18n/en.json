@@ -1,0 +1,108 @@
+{
+  "provider": {
+    "name": "Weaviate",
+    "description": "Open-source vector database with GraphQL API, hybrid search, and flexible deployment options",
+    "tagline": "The AI-native vector database that puts you in control"
+  },
+  "models": {
+    "self-hosted": {
+      "name": "Self-Hosted (Open Source)",
+      "description": "Free open-source vector database deployable on any infrastructure. Full control, no vendor lock-in, all features unlocked."
+    },
+    "serverless-sandbox": {
+      "name": "Weaviate Cloud Sandbox",
+      "description": "Free 14-day serverless instance perfect for learning, prototyping, and evaluating Weaviate before production deployment."
+    },
+    "serverless-standard": {
+      "name": "Serverless Cloud (Standard)",
+      "description": "Pay-per-use managed serverless vector database with auto-scaling. Ideal for variable workloads and growing applications."
+    },
+    "enterprise-dedicated": {
+      "name": "Enterprise Cloud (Dedicated)",
+      "description": "Dedicated managed instance with 99.95% SLA, premium support, advanced features, and annual commitment for predictable costs."
+    },
+    "byoc": {
+      "name": "Bring Your Own Cloud (BYOC)",
+      "description": "Weaviate manages your database within your AWS, GCP, or Azure account. Best of both worlds: managed service with data residency control."
+    }
+  },
+  "features": {
+    "openSource": {
+      "name": "Open Source",
+      "description": "Weaviate is fully open-source under BSD-3-Clause license. Download, deploy, and customize freely with no vendor lock-in."
+    },
+    "selfHosted": {
+      "name": "Self-Hosted Deployment",
+      "description": "Deploy on your own infrastructure: AWS, GCP, Azure, Kubernetes, Docker, or on-premise servers. You own your data completely."
+    },
+    "managedCloud": {
+      "name": "Managed Cloud",
+      "description": "Fully managed serverless and dedicated cloud instances. Weaviate handles infrastructure, scaling, updates, and monitoring."
+    },
+    "hybridSearch": {
+      "name": "Hybrid Search",
+      "description": "Combine semantic vector search with keyword BM25 search. Alpha parameter controls the balance from pure keyword (0) to pure vector (1)."
+    },
+    "graphqlAPI": {
+      "name": "GraphQL API",
+      "description": "Native GraphQL query language for flexible, precise data retrieval. Fetch exactly what you need with nested queries and filters."
+    },
+    "grpcAPI": {
+      "name": "gRPC API",
+      "description": "High-performance gRPC API for faster batch operations and real-time applications. Significantly faster than REST for large datasets."
+    },
+    "metadataFiltering": {
+      "name": "Metadata Filtering",
+      "description": "Advanced filtering on metadata fields with boolean operators (AND, OR, NOT, Equal, GreaterThan, LessThan, etc.)."
+    },
+    "multiVectors": {
+      "name": "Multi-Vectors",
+      "description": "Store multiple vector representations per object for different embedding models or modalities (text, image, audio)."
+    },
+    "namedVectors": {
+      "name": "Named Vectors",
+      "description": "Assign names to different vector spaces within the same collection. Query specific embeddings by name."
+    },
+    "modules": {
+      "name": "Modular Architecture",
+      "description": "Extend Weaviate with custom modules: vectorizers (OpenAI, Cohere, Hugging Face), rerankers, or your own custom modules."
+    },
+    "multiTenancy": {
+      "name": "Multi-Tenancy",
+      "description": "Isolate data per tenant within the same collection for SaaS applications. Efficient resource sharing with data isolation."
+    },
+    "replication": {
+      "name": "Replication",
+      "description": "Data replication across multiple nodes for high availability, fault tolerance, and disaster recovery."
+    },
+    "backups": {
+      "name": "Backups & Restore",
+      "description": "Automated and manual backup/restore capabilities. Protect your data with scheduled backups to cloud storage."
+    },
+    "distanceMetrics": {
+      "name": "Distance Metrics",
+      "description": "Support for cosine, euclidean (l2-squared), and dot product distance metrics. Choose the best metric for your embeddings."
+    },
+    "multiCloud": {
+      "name": "Multi-Cloud Support",
+      "description": "Deploy on AWS, Google Cloud Platform, or Microsoft Azure. Choose the cloud provider that fits your needs."
+    }
+  },
+  "useCases": {
+    "ragApplications": "Retrieval-Augmented Generation (RAG) for LLM applications",
+    "semanticSearch": "Semantic search over documents, knowledge bases, and content libraries",
+    "recommendationSystems": "Product, content, and media recommendation engines",
+    "imageSimilarity": "Image and video similarity search",
+    "anomalyDetection": "Anomaly and fraud detection using vector representations",
+    "knowledgeGraphs": "AI-powered knowledge graphs with vector search"
+  },
+  "advantages": {
+    "openSource": "100% open source - no vendor lock-in ever",
+    "flexibility": "Deploy anywhere: cloud, on-premise, or your own Kubernetes cluster",
+    "graphql": "GraphQL API provides precise, flexible data retrieval",
+    "hybridSearch": "True hybrid search combining semantic and keyword matching",
+    "modular": "Extensible architecture with custom modules and vectorizers",
+    "performance": "gRPC API for high-performance batch operations",
+    "freeTier": "Free self-hosted option with all features unlocked"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "Azure Document Intelligence",
+    "version": "1.0.0",
+    "apiVersion": "2024-11-30"
+  },
+  "modalities": ["documents"],
+  "supportedLanguages": ["en", "fi", "sv", "de", "fr", "es", "it", "pt", "nl", "ja", "ko", "zh"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence",
+    "documentation": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/",
+    "apiDocs": "https://learn.microsoft.com/en-us/rest/api/aiservices/operation-groups?view=rest-aiservices-v4.0%20(2024-11-30)"
+  },
+  "authentication": {
+    "type": "api_key",
+    "required": true,
+    "description": "Azure subscription key (Ocp-Apim-Subscription-Key)"
+  }
+}

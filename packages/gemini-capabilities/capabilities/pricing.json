@@ -1,0 +1,51 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "gemini-2.0-flash-exp": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free during experimental phase"
+    },
+    "gemini-exp-1206": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free during experimental phase"
+    },
+    "gemini-1.5-pro": {
+      "input": 1.25,
+      "output": 5.0,
+      "cachedInput": 0.3125,
+      "description": "Most capable model with 2M context"
+    },
+    "gemini-1.5-flash": {
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.01875,
+      "description": "Fast and efficient model"
+    },
+    "gemini-1.5-flash-8b": {
+      "input": 0.0375,
+      "output": 0.15,
+      "cachedInput": 0.009375,
+      "description": "Smallest and fastest model"
+    }
+  },
+  "features": {
+    "contextCaching": {
+      "enabled": true,
+      "savings": "75% on cached input tokens",
+      "minCacheSize": 32768
+    },
+    "batchAPI": {
+      "enabled": false,
+      "description": "Not yet available"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Context caching reduces costs by 75% on repeated input (minimum 32K tokens)",
+    "Experimental models are free during preview period",
+    "Prices for prompts longer than 128K tokens may vary"
+  ]
+}

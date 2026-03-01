@@ -1,0 +1,58 @@
+{
+  "textToImage": {
+    "supported": true,
+    "description": "Generate high-quality images from text prompts up to 2048x2048 resolution"
+  },
+  "inpainting": {
+    "supported": true,
+    "description": "Modify specific areas inside a masked region of an existing image"
+  },
+  "outpainting": {
+    "supported": true,
+    "description": "Extend images beyond their original boundaries by painting outside masked regions"
+  },
+  "backgroundRemoval": {
+    "supported": true,
+    "description": "Automatically remove backgrounds and replace with transparent pixels"
+  },
+  "virtualTryOn": {
+    "supported": true,
+    "description": "Superimpose objects from reference images onto source images (e.g., clothing try-on)"
+  },
+  "colorGuidedGeneration": {
+    "supported": true,
+    "description": "Apply hexadecimal color palettes to guide image generation with optional reference imagery"
+  },
+  "imageVariation": {
+    "supported": true,
+    "description": "Create variations of input images or achieve creative style effects"
+  },
+  "customDimensions": {
+    "supported": true,
+    "description": "Generate images with custom dimensions (320-4096px, divisible by 16, aspect ratio 1:4 to 4:1)"
+  },
+  "stylePresets": {
+    "supported": true,
+    "description": "8 pre-trained style options for generating images with artistic consistency"
+  },
+  "invisibleWatermarks": {
+    "supported": true,
+    "description": "Built-in invisible watermarks for content authenticity and traceability"
+  },
+  "brandCustomization": {
+    "supported": true,
+    "description": "Fine-tune models for brand-consistent image generation"
+  },
+  "promptGuidance": {
+    "supported": true,
+    "description": "Text prompts up to 5000 characters for detailed image descriptions"
+  },
+  "seedControl": {
+    "supported": true,
+    "description": "Use seed values (0-858,993,459) for reproducible results"
+  },
+  "maskBasedEditing": {
+    "supported": true,
+    "description": "Define editing regions via natural language prompts or black-and-white mask images"
+  }
+}

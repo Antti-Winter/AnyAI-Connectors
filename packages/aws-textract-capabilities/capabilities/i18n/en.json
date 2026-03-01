@@ -1,0 +1,50 @@
+{
+  "provider": {
+    "name": "AWS Textract",
+    "description": "ML-based text and data extraction from documents"
+  },
+  "models": {
+    "detect-document-text": {
+      "name": "Detect Document Text",
+      "description": "Basic OCR for text extraction",
+      "useCase": "Simple text extraction, document digitization"
+    },
+    "analyze-document-tables": {
+      "name": "Analyze Document (Tables)",
+      "description": "Extract tables and structured data",
+      "useCase": "Financial reports, data tables, spreadsheets"
+    },
+    "analyze-document-forms": {
+      "name": "Analyze Document (Forms)",
+      "description": "Extract forms and key-value pairs",
+      "useCase": "Forms processing, surveys, applications"
+    },
+    "analyze-expense": {
+      "name": "Analyze Expense",
+      "description": "Extract data from receipts and invoices",
+      "useCase": "Expense management, accounting, invoice processing"
+    },
+    "analyze-id": {
+      "name": "Analyze ID",
+      "description": "Extract information from identity documents",
+      "useCase": "Identity verification, KYC, onboarding"
+    },
+    "analyze-document-queries": {
+      "name": "Analyze Document (Queries)",
+      "description": "Answer questions about document content",
+      "useCase": "Document search, Q&A, information extraction"
+    }
+  },
+  "features": {
+    "textDetection": "Text detection and OCR",
+    "tableExtraction": "Table and structured data extraction",
+    "formExtraction": "Form and key-value pair extraction",
+    "handwritingRecognition": "Handwriting recognition",
+    "expenseAnalysis": "Receipt and invoice analysis",
+    "identityAnalysis": "Identity document analysis",
+    "queries": "Natural language document queries",
+    "signatures": "Signature detection",
+    "asyncProcessing": "Asynchronous processing for large documents",
+    "awsIntegration": "Native AWS ecosystem integration"
+  }
+}

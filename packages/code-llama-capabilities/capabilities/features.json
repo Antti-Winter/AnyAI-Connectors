@@ -1,0 +1,71 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion with Fill-in-the-Middle (FIM) support"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with issue detection and suggestions"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality in natural language"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support for inline code completion and infilling"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 13+ programming languages",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "openSource": {
+    "supported": true,
+    "description": "Open-source model by Meta, free to use with various hosting options"
+  },
+  "multipleModelSizes": {
+    "supported": true,
+    "description": "Available in 7B, 13B, 34B, and 70B parameter sizes",
+    "sizes": ["7B", "13B", "34B", "70B"]
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "16K token context window for base models",
+    "contextWindow": 16384
+  },
+  "huggingFaceIntegration": {
+    "supported": true,
+    "description": "Seamless integration via Hugging Face Inference API"
+  },
+  "customizableParameters": {
+    "supported": true,
+    "description": "Control temperature, max tokens, and multiple completion candidates"
+  },
+  "lowLatency": {
+    "supported": true,
+    "description": "Fast inference times, especially with smaller models (7B, 13B)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "@anyai/starcoder",
+  "version": "1.0.0",
+  "description": "StarCoder/StarCoder2 code generation provider for AnyAI - Open-source BigCode models with FIM support and 16K context window",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "ai",
+    "starcoder",
+    "starcoder2",
+    "bigcode",
+    "code-generation",
+    "code-completion",
+    "code-review",
+    "fim",
+    "fill-in-the-middle",
+    "huggingface",
+    "open-source",
+    "typescript"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anyai/anyai.git",
+    "directory": "packages/starcoder"
+  },
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

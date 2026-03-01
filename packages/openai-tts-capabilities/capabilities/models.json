@@ -1,0 +1,69 @@
+{
+  "lastUpdated": "2025-01-26T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "tts-1",
+      "name": "TTS-1",
+      "description": "Standard quality text-to-speech model optimized for speed",
+      "contextWindow": 4096,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "speedControl": true,
+        "emotionControl": false,
+        "multilingualSupport": true,
+        "lowLatency": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.015,
+        "unit": "1K characters"
+      }
+    },
+    {
+      "id": "tts-1-hd",
+      "name": "TTS-1-HD",
+      "description": "High-definition quality text-to-speech model",
+      "contextWindow": 4096,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "speedControl": true,
+        "emotionControl": false,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.03,
+        "unit": "1K characters"
+      }
+    },
+    {
+      "id": "gpt-4o-mini-tts",
+      "name": "GPT-4o Mini TTS",
+      "description": "Advanced TTS model with emotion control capabilities",
+      "contextWindow": 4096,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": false,
+        "speedControl": true,
+        "emotionControl": true,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.02,
+        "unit": "1K characters"
+      }
+    }
+  ]
+}

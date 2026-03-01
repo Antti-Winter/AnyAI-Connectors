@@ -1,0 +1,75 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "gpt-4o": {
+      "input": 2.5,
+      "output": 10.0,
+      "description": "Most capable multimodal model"
+    },
+    "gpt-4o-mini": {
+      "input": 0.165,
+      "output": 0.66,
+      "description": "Fast and affordable multimodal model"
+    },
+    "gpt-4-turbo": {
+      "input": 10.0,
+      "output": 30.0,
+      "description": "Previous generation flagship model"
+    },
+    "gpt-4": {
+      "input": 30.0,
+      "output": 60.0,
+      "description": "Original GPT-4 model"
+    },
+    "gpt-35-turbo": {
+      "input": 0.5,
+      "output": 1.5,
+      "description": "Fast and cost-effective model"
+    },
+    "text-embedding-ada-002": {
+      "input": 0.1,
+      "output": 0.0,
+      "description": "High-performance embedding model"
+    },
+    "text-embedding-3-small": {
+      "input": 0.02,
+      "output": 0.0,
+      "description": "Latest small embedding model"
+    },
+    "text-embedding-3-large": {
+      "input": 0.13,
+      "output": 0.0,
+      "description": "Latest large embedding model"
+    }
+  },
+  "features": {
+    "deploymentTypes": {
+      "standard": {
+        "description": "Pay-as-you-go pricing",
+        "costMultiplier": 1.0
+      },
+      "provisioned": {
+        "description": "Committed throughput with reserved capacity",
+        "costMultiplier": 0.0,
+        "note": "Custom pricing based on provisioned throughput units (PTUs)"
+      }
+    },
+    "dataResidency": {
+      "enabled": true,
+      "description": "Data residency options available in multiple Azure regions"
+    },
+    "sla": {
+      "enabled": true,
+      "uptime": "99.9%",
+      "description": "Enterprise SLA with 99.9% uptime guarantee"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens for Standard deployments",
+    "Provisioned deployments use PTU-based pricing (contact Azure for details)",
+    "Regional pricing may vary slightly",
+    "Data processing charges may apply for certain regions",
+    "Enterprise features (VNet, Private Endpoints, RBAC) included at no extra cost"
+  ]
+}

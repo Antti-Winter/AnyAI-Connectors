@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure OpenAI",
+    "description": "Enterprise-grade OpenAI models with Azure security and compliance"
+  },
+  "models": {
+    "gpt-4o": {
+      "name": "GPT-4o",
+      "description": "Most capable multimodal model with vision capabilities",
+      "useCase": "Complex analysis, multimodal tasks, creative problem solving"
+    },
+    "gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Fast and affordable small model with multimodal capabilities",
+      "useCase": "Quick queries, simple tasks, cost-effective multimodal applications"
+    },
+    "gpt-4-turbo": {
+      "name": "GPT-4 Turbo",
+      "description": "Previous generation flagship model with vision support",
+      "useCase": "Advanced reasoning, code generation, vision tasks"
+    },
+    "gpt-4": {
+      "name": "GPT-4",
+      "description": "Original GPT-4 model for complex reasoning tasks",
+      "useCase": "Complex reasoning, detailed analysis, professional writing"
+    },
+    "gpt-35-turbo": {
+      "name": "GPT-3.5 Turbo",
+      "description": "Fast and cost-effective model for simpler tasks",
+      "useCase": "Chatbots, simple queries, high-throughput applications"
+    },
+    "text-embedding-ada-002": {
+      "name": "Text Embedding Ada 002",
+      "description": "High-performance embedding model for semantic search",
+      "useCase": "Semantic search, document similarity, RAG applications"
+    },
+    "text-embedding-3-small": {
+      "name": "Text Embedding 3 Small",
+      "description": "Latest small embedding model with improved performance",
+      "useCase": "Cost-effective embeddings, semantic search, clustering"
+    },
+    "text-embedding-3-large": {
+      "name": "Text Embedding 3 Large",
+      "description": "Latest large embedding model with best-in-class performance",
+      "useCase": "High-accuracy semantic search, advanced RAG, document analysis"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Image understanding and analysis",
+    "contextWindow": "Large context windows up to 128K tokens",
+    "jsonMode": "Constrained JSON output mode",
+    "structuredOutputs": "Structured outputs with JSON schema validation",
+    "embeddings": "Text embeddings for semantic search",
+    "enterpriseFeatures": "Enterprise security and compliance features",
+    "contentFiltering": "Azure Content Safety integration",
+    "deploymentTypes": "Standard and provisioned deployment options"
+  }
+}

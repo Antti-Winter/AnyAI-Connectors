@@ -1,0 +1,15 @@
+{
+  "provider": {
+    "name": "Google Veo",
+    "description": "Cinematic text-to-video generation by Google DeepMind"
+  },
+  "models": {
+    "veo-001": { "name": "Veo 1.0", "description": "High-quality text-to-video up to 60 seconds" }
+  },
+  "features": {
+    "textToVideo": "Text-to-video generation",
+    "highResolution": "High-resolution output",
+    "cinematicQuality": "Cinematic quality",
+    "longVideos": "Long video support"
+  }
+}

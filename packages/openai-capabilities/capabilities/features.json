@@ -1,0 +1,98 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "maxTokensPerSecond": 100,
+    "eventTypes": ["content", "tool_call", "usage", "done"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use",
+    "maxToolsPerRequest": 128,
+    "parallelToolCalls": true,
+    "toolChoiceOptions": ["auto", "required", "none"]
+  },
+  "vision": {
+    "supported": true,
+    "description": "Image understanding and analysis",
+    "supportedFormats": ["jpeg", "png", "gif", "webp"],
+    "maxImageSize": 20971520,
+    "maxImagesPerRequest": 10,
+    "base64Support": true,
+    "urlSupport": true
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context window",
+    "maxTokens": 128000,
+    "effectiveContext": 128000
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 32768
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 4,
+    "maxLengthPerSequence": 256
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 2.0,
+    "default": 1.0
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "frequencyPenalty": {
+    "supported": true,
+    "description": "Frequency penalty for reducing repetition",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "presencePenalty": {
+    "supported": true,
+    "description": "Presence penalty for encouraging topic diversity",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "jsonMode": {
+    "supported": true,
+    "description": "Structured JSON output mode",
+    "requiresSystemPrompt": true,
+    "guaranteedValidJSON": true
+  },
+  "structuredOutputs": {
+    "supported": true,
+    "description": "Strict schema-based JSON outputs",
+    "maxSchemaDepth": 5,
+    "supportedModels": ["gpt-4o", "gpt-4o-mini"]
+  },
+  "embeddings": {
+    "supported": true,
+    "description": "Text embeddings for semantic search and similarity",
+    "models": ["text-embedding-3-small", "text-embedding-3-large", "text-embedding-ada-002"],
+    "maxInputTokens": 8191,
+    "dimensions": {
+      "text-embedding-3-small": 1536,
+      "text-embedding-3-large": 3072,
+      "text-embedding-ada-002": 1536
+    },
+    "pricing": {
+      "text-embedding-3-small": 0.02,
+      "text-embedding-3-large": 0.13,
+      "text-embedding-ada-002": 0.1,
+      "unit": "1M tokens"
+    }
+  }
+}

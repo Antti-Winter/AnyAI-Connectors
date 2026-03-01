@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "Google Cloud Text-to-Speech",
+    "description": "Googles neurala text-till-tal-tjänst med 100+ röster och språk"
+  },
+  "models": {
+    "neural2": {
+      "name": "Neural2-röster",
+      "description": "Senaste högkvalitativa neurala röster med mest naturligt och uttrycksfullt tal",
+      "useCase": "Allmän TTS, konversations-AI, innehållsskapande, tillgänglighet"
+    },
+    "wavenet": {
+      "name": "WaveNet-röster",
+      "description": "Högkvalitativa neurala röster drivna av DeepMinds WaveNet-teknologi",
+      "useCase": "Premiumapplikationer, röstassistenter, ljudinnehåll"
+    },
+    "standard": {
+      "name": "Standardröster",
+      "description": "Standardkvalitetsröster för grundläggande text-till-tal-behov",
+      "useCase": "Kostnadseffektiv TTS, aviseringar, meddelanden"
+    },
+    "studio": {
+      "name": "Studioröster",
+      "description": "Premiumröster optimerade för långt innehåll som ljudböcker",
+      "useCase": "Ljudböcker, podcasts, långform-berättande"
+    }
+  },
+  "features": {
+    "ssml": "Avancerat SSML-stöd för prosodi och uttal",
+    "multilingualSupport": "100+ språk och lokaliteter",
+    "audioProfiles": "Ljudprofiler för olika uppspelningsscenarier",
+    "voiceEffects": "Rösteffekter och transformationer",
+    "customPronunciation": "Anpassat uttal med fonem och IPA",
+    "timepoint": "Ordnivåtidsinformation",
+    "audioFormats": "Flera ljudformat (WAV, MP3, OGG)",
+    "customSampleRates": "Flexibla samplingsfrekvenser (8-48kHz)"
+  }
+}

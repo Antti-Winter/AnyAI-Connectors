@@ -1,0 +1,87 @@
+{
+  "streaming": {
+    "supported": false,
+    "description": "AWS Polly does not support real-time bidirectional streaming"
+  },
+  "voiceCloning": {
+    "supported": false,
+    "description": "AWS Polly does not support public voice cloning API"
+  },
+  "ssml": {
+    "supported": true,
+    "description": "Full SSML (Speech Synthesis Markup Language) support for advanced speech control",
+    "tags": ["speak", "break", "emphasis", "prosody", "say-as", "sub", "phoneme", "lang", "mark"]
+  },
+  "audioFormats": {
+    "supported": true,
+    "formats": [
+      {
+        "format": "mp3",
+        "sampleRates": ["8000", "16000", "22050", "24000"],
+        "default": "24000"
+      },
+      {
+        "format": "ogg_vorbis",
+        "sampleRates": ["8000", "16000", "22050"],
+        "default": "22050"
+      },
+      {
+        "format": "pcm",
+        "sampleRates": ["8000", "16000"],
+        "default": "16000"
+      }
+    ]
+  },
+  "speechMarks": {
+    "supported": true,
+    "description": "Word-level timing information for synchronized playback",
+    "types": ["sentence", "ssml", "viseme", "word"]
+  },
+  "prosodyControl": {
+    "supported": true,
+    "description": "Control speaking rate, pitch, and volume",
+    "parameters": ["rate", "pitch", "volume"]
+  },
+  "lexicons": {
+    "supported": true,
+    "description": "Custom pronunciation lexicons",
+    "maxLexicons": 5
+  },
+  "neuralVoices": {
+    "supported": true,
+    "description": "High-quality neural text-to-speech voices",
+    "voiceCount": 60
+  },
+  "generativeVoices": {
+    "supported": true,
+    "description": "Advanced generative AI voices for natural-sounding speech",
+    "voiceCount": 26
+  },
+  "longFormSynthesis": {
+    "supported": true,
+    "description": "Optimized voices for long-form content like audiobooks",
+    "voiceCount": 6
+  },
+  "asyncSynthesis": {
+    "supported": true,
+    "description": "Asynchronous speech synthesis tasks for large documents with S3 output",
+    "outputFormats": ["mp3", "ogg_vorbis", "pcm"],
+    "maxTaskDuration": "14 days"
+  },
+  "speakingStyles": {
+    "supported": true,
+    "description": "Neural voice speaking styles for specialized use cases",
+    "styles": [
+      {
+        "name": "news",
+        "description": "News anchor speaking style",
+        "supportedVoices": ["Joanna", "Matthew"]
+      },
+      {
+        "name": "conversational",
+        "description": "Natural conversational speaking style",
+        "supportedVoices": ["Joanna", "Matthew"]
+      }
+    ]
+  }
+}

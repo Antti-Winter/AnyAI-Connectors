@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "HuggingFace",
+    "description": "Öppen källkod AI-plattform med 100K+ modeller för textgenerering och inferens"
+  },
+  "models": {
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "name": "Mistral 7B Instruct v0.3",
+      "description": "Mistral AI 7B parameter instruktionsanpassad modell",
+      "useCase": "Allmän chatt, instruktionsföljning, balanserad prestanda"
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": {
+      "name": "Llama 3.1 8B Instruct",
+      "description": "Meta Llama 3.1 8B instruktionsanpassad modell",
+      "useCase": "Långkontextuppgifter, komplex resonemang, allmänna tillämpningar"
+    },
+    "meta-llama/Meta-Llama-3.1-70B-Instruct": {
+      "name": "Llama 3.1 70B Instruct",
+      "description": "Meta Llama 3.1 70B instruktionsanpassad modell",
+      "useCase": "Avancerad resonemang, komplexa uppgifter, företagstillämpningar"
+    },
+    "google/gemma-2-9b-it": {
+      "name": "Gemma 2 9B IT",
+      "description": "Google Gemma 2 9B instruktionsanpassad modell",
+      "useCase": "Effektiv inferens, balanserad prestanda, kostnadseffektiva lösningar"
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "name": "Qwen 2.5 7B Instruct",
+      "description": "Alibaba Qwen 2.5 7B instruktionsanpassad modell",
+      "useCase": "Flerspråkiga uppgifter, kodgenerering, allmänna tillämpningar"
+    },
+    "microsoft/Phi-3-mini-4k-instruct": {
+      "name": "Phi-3 Mini 4K Instruct",
+      "description": "Microsoft Phi-3 Mini instruktionsanpassad modell",
+      "useCase": "Effektiv inferens, edge-distribution, kostnadseffektiva lösningar"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmmande svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "contextWindow": "Upp till 128K token kontextfönster",
+    "modelHub": "Tillgång till 100K+ öppen källkodsmodeller",
+    "serverlessInference": "Användningsbaserad serverlös inferens",
+    "dedicatedEndpoints": "Distribuera anpassade modeller med dedikerade resurser",
+    "multilingualSupport": "Stöd för 100+ språk"
+  }
+}

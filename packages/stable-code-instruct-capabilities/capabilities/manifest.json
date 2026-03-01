@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "StableCodeInstruct",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["code"],
+  "supportedLanguages": [
+    "typescript",
+    "javascript",
+    "python",
+    "java",
+    "csharp",
+    "go",
+    "rust",
+    "cpp",
+    "c",
+    "ruby",
+    "php",
+    "swift",
+    "kotlin"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2026-02-27T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://stability.ai/news/introducing-stable-code-instruct-3b",
+    "documentation": "https://huggingface.co/stabilityai/stable-code-instruct-3b",
+    "apiDocs": "https://huggingface.co/docs/api-inference"
+  },
+  "authentication": {
+    "type": "api_key",
+    "headerName": "Authorization",
+    "prefix": "Bearer"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 100,
+    "tokensPerMinute": 100000
+  }
+}

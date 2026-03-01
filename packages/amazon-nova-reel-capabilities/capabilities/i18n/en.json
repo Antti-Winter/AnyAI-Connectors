@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Amazon Nova Reel",
+    "description": "Text-to-video and image-to-video by AWS"
+  },
+  "models": {
+    "amazon.nova-reel-v1:0": {
+      "name": "Amazon Nova Reel v1",
+      "description": "6-second video generation"
+    }
+  },
+  "features": {
+    "textToVideo": "Text-to-video",
+    "imageToVideo": "Image-to-video",
+    "cameraMotionControl": "Camera motion control",
+    "seedControl": "Seed control"
+  }
+}

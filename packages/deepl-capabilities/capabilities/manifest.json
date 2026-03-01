@@ -1,0 +1,62 @@
+{
+  "provider": {
+    "name": "DeepL",
+    "version": "1.0.0",
+    "apiVersion": "v2"
+  },
+  "modalities": ["translation"],
+  "languageCount": 29,
+  "supportedLanguages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "it",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "bg",
+    "cs",
+    "da",
+    "el",
+    "et",
+    "fi",
+    "hu",
+    "id",
+    "lv",
+    "lt",
+    "ro",
+    "sk",
+    "sl",
+    "sv",
+    "tr",
+    "uk"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-29T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://www.deepl.com",
+    "documentation": "https://developers.deepl.com/docs",
+    "apiDocs": "https://developers.deepl.com/docs/api-reference"
+  },
+  "authentication": {
+    "type": "apiKey",
+    "header": "Authorization",
+    "format": "DeepL-Auth-Key {apiKey}"
+  },
+  "rateLimits": {
+    "free": {
+      "charactersPerMonth": 500000,
+      "requestsPerSecond": 5
+    },
+    "pro": {
+      "charactersPerMonth": "unlimited",
+      "requestsPerSecond": "contactSales"
+    }
+  }
+}

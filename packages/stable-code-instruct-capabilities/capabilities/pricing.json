@@ -1,0 +1,24 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "stabilityai/stable-code-instruct-3b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "features": {
+    "freeTier": {
+      "enabled": true,
+      "description": "Free inference via Hugging Face Inference API with rate limits"
+    }
+  },
+  "notes": [
+    "Free via Hugging Face Inference API (rate-limited)",
+    "Self-hosting available via GGUF quantizations for unlimited usage",
+    "Hugging Face PRO subscription provides higher rate limits",
+    "Stability AI Professional membership ($20/month) for commercial API access",
+    "Ollama local deployment available as stable-code:3b-instruct"
+  ]
+}

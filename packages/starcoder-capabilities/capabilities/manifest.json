@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "StarCoder",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["code"],
+  "supportedLanguages": [
+    "typescript",
+    "javascript",
+    "python",
+    "java",
+    "csharp",
+    "go",
+    "rust",
+    "cpp",
+    "c",
+    "ruby",
+    "php",
+    "swift",
+    "kotlin"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2026-03-01T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://huggingface.co/bigcode",
+    "documentation": "https://huggingface.co/bigcode/starcoder2-15b",
+    "apiDocs": "https://huggingface.co/docs/api-inference"
+  },
+  "authentication": {
+    "type": "api_key",
+    "headerName": "Authorization",
+    "prefix": "Bearer"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 100,
+    "tokensPerMinute": 100000
+  }
+}

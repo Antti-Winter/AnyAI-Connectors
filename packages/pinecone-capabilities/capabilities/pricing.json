@@ -1,0 +1,76 @@
+{
+  "currency": "USD",
+  "tiers": {
+    "starter": {
+      "name": "Starter (Free)",
+      "minimumMonthly": 0,
+      "included": {
+        "storage": "Up to 2GB",
+        "writeUnits": "2M write units/month",
+        "readUnits": "1M read units/month"
+      },
+      "limits": {
+        "regions": ["AWS us-east-1"],
+        "support": "Community"
+      }
+    },
+    "standard": {
+      "name": "Standard",
+      "minimumMonthly": 50,
+      "trial": {
+        "duration": "3 weeks",
+        "credit": 300
+      },
+      "pricing": {
+        "storage": 0.33,
+        "storageUnit": "per GB/month",
+        "readUnits": 16.0,
+        "readUnitsUnit": "per million",
+        "writeUnits": 4.0,
+        "writeUnitsUnit": "per million"
+      },
+      "features": [
+        "All cloud regions (AWS, Azure, GCP)",
+        "Unlimited storage and operations",
+        "Standard support"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "minimumMonthly": 500,
+      "pricing": {
+        "storage": 0.33,
+        "storageUnit": "per GB/month",
+        "readUnits": 24.0,
+        "readUnitsUnit": "per million",
+        "writeUnits": 6.0,
+        "writeUnitsUnit": "per million"
+      },
+      "features": [
+        "Everything in Standard",
+        "99.95% uptime SLA",
+        "Pro support",
+        "Private endpoints",
+        "Dedicated account manager"
+      ]
+    }
+  },
+  "additionalServices": {
+    "storageImport": {
+      "price": 1.0,
+      "unit": "per GB"
+    },
+    "backupRestore": {
+      "price": 0.15,
+      "unit": "per GB"
+    }
+  },
+  "notes": [
+    "Serverless pricing: Pay only for storage and operations used",
+    "Pod-based pricing: Fixed hourly cost per pod regardless of usage",
+    "Free Starter tier: 2GB storage, 2M writes/month, 1M reads/month",
+    "Standard trial: 3 weeks, $300 credit",
+    "No charge for index creation or deletion",
+    "Multi-cloud support: AWS, Azure, GCP"
+  ]
+}

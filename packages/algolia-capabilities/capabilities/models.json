@@ -1,0 +1,122 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://www.algolia.com/pricing",
+  "models": [
+    {
+      "id": "build-free",
+      "name": "Build (Free)",
+      "description": "Free tier for development and small projects",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["keyword-search", "semantic-search", "hybrid-search"],
+      "capabilities": {
+        "searches": 10000,
+        "records": 1000000,
+        "typoTolerance": true,
+        "faceting": true,
+        "multilingual": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "free",
+        "unit": "per month",
+        "cost": 0,
+        "searches": {
+          "included": 10000,
+          "unit": "searches per month"
+        },
+        "records": {
+          "included": 1000000,
+          "unit": "records"
+        }
+      }
+    },
+    {
+      "id": "grow-payg",
+      "name": "Grow (Pay-as-you-go)",
+      "description": "Flexible pay-as-you-go pricing for growing applications",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["keyword-search", "semantic-search", "hybrid-search"],
+      "capabilities": {
+        "searches": -1,
+        "records": -1,
+        "typoTolerance": true,
+        "faceting": true,
+        "multilingual": true,
+        "personalization": true,
+        "geoSearch": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "payg",
+        "unit": "per usage",
+        "searches": {
+          "included": 10000,
+          "perThousand": 0.5,
+          "unit": "per 1K searches"
+        },
+        "records": {
+          "included": 100000,
+          "perThousand": 0.4,
+          "unit": "per 1K records/month"
+        }
+      }
+    },
+    {
+      "id": "grow-plus",
+      "name": "Grow Plus",
+      "description": "Advanced AI features including NeuralSearch for self-serve",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["keyword-search", "semantic-search", "hybrid-search"],
+      "capabilities": {
+        "searches": -1,
+        "records": -1,
+        "neuralSearch": true,
+        "typoTolerance": true,
+        "faceting": true,
+        "multilingual": true,
+        "personalization": true,
+        "geoSearch": true,
+        "aiReranking": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "contact_sales",
+        "unit": "per month",
+        "notes": "Pricing available on request. Includes NeuralSearch and advanced AI features."
+      }
+    },
+    {
+      "id": "elevate",
+      "name": "Elevate",
+      "description": "Full AI Search offering with NeuralSearch, Smart Groups, and AI Collections",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["keyword-search", "semantic-search", "hybrid-search"],
+      "capabilities": {
+        "searches": -1,
+        "records": -1,
+        "neuralSearch": true,
+        "neuralHashing": true,
+        "typoTolerance": true,
+        "faceting": true,
+        "multilingual": true,
+        "personalization": true,
+        "geoSearch": true,
+        "aiReranking": true,
+        "smartGroups": true,
+        "aiCollections": true,
+        "analytics": true,
+        "abTesting": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "type": "annual_contract",
+        "unit": "per year",
+        "notes": "Annual commitment required. Full AI Search capabilities with priority support."
+      }
+    }
+  ]
+}

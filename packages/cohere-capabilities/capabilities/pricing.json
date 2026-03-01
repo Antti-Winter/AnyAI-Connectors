@@ -1,0 +1,54 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "command-a-03-2025": {
+      "input": 2.5,
+      "output": 10.0,
+      "description": "Advanced model with 256K context window, RAG-optimized"
+    },
+    "command-r-plus": {
+      "input": 2.5,
+      "output": 10.0,
+      "description": "Enhanced model for complex reasoning tasks"
+    },
+    "command-r": {
+      "input": 0.15,
+      "output": 0.6,
+      "description": "Balanced model for general tasks"
+    },
+    "embed-english-v4.0": {
+      "input": 0.1,
+      "output": 0.0,
+      "description": "Best-in-class English embeddings with Matryoshka support"
+    },
+    "embed-multilingual-v4.0": {
+      "input": 0.1,
+      "output": 0.0,
+      "description": "Multilingual embeddings for 100+ languages"
+    },
+    "rerank-v3.5": {
+      "input": 2.0,
+      "output": 0.0,
+      "description": "State-of-the-art reranking for RAG and search"
+    }
+  },
+  "features": {
+    "embeddings": {
+      "enabled": true,
+      "description": "Embed v4 with Matryoshka embeddings",
+      "dimensions": [256, 512, 1024, 1536]
+    },
+    "rerank": {
+      "enabled": true,
+      "description": "Rerank 3.5 for improved search relevance",
+      "maxDocuments": 1000
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Embed models support Matryoshka embeddings with flexible dimensions",
+    "Rerank model supports up to 1000 documents per request",
+    "All models support 100+ languages"
+  ]
+}

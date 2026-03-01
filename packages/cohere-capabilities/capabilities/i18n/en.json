@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Cohere",
+    "description": "Enterprise AI platform for RAG, search, and embeddings"
+  },
+  "models": {
+    "command-a-03-2025": {
+      "name": "Command A",
+      "description": "Advanced model with 256K context window, RAG-optimized",
+      "useCase": "Retrieval-augmented generation, complex search, enterprise applications"
+    },
+    "command-r-plus": {
+      "name": "Command R+",
+      "description": "Enhanced model for complex reasoning tasks",
+      "useCase": "Advanced reasoning, multi-step workflows, complex analysis"
+    },
+    "command-r": {
+      "name": "Command R",
+      "description": "Balanced model for general tasks",
+      "useCase": "General-purpose chat, cost-effective solutions, balanced workloads"
+    },
+    "embed-english-v4.0": {
+      "name": "Embed English v4",
+      "description": "Best-in-class English embeddings with Matryoshka support",
+      "useCase": "Semantic search, document similarity, clustering, classification"
+    },
+    "embed-multilingual-v4.0": {
+      "name": "Embed Multilingual v4",
+      "description": "Multilingual embeddings for 100+ languages",
+      "useCase": "Cross-lingual search, multilingual applications, global content"
+    },
+    "rerank-v3.5": {
+      "name": "Rerank 3.5",
+      "description": "State-of-the-art reranking for RAG and search",
+      "useCase": "Search result reranking, RAG optimization, relevance scoring"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "embeddings": "Text embeddings with Matryoshka support",
+    "rerank": "Document reranking for improved search",
+    "contextWindow": "256K token context window",
+    "ragOptimization": "Optimized for Retrieval-Augmented Generation",
+    "multilingualSupport": "Support for 100+ languages"
+  }
+}

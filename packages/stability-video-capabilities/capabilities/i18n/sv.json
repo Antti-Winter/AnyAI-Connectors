@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Stability AI Video",
+    "description": "Bild-till-video-generering med Stable Video Diffusion"
+  },
+  "models": {
+    "stable-video-diffusion-img2vid-xt": {
+      "name": "Stable Video Diffusion",
+      "description": "4-sekunders bild-till-video i 768x512 upplösning"
+    }
+  },
+  "features": {
+    "imageToVideo": "Bild-till-video-generering",
+    "seedControl": "Reproducerbar med frö",
+    "cfgScale": "CFG-skalakontroll",
+    "motionBucketId": "Rörelseintensitetskontroll"
+  }
+}

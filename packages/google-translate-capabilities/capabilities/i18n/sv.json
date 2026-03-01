@@ -1,0 +1,20 @@
+{
+  "provider": {
+    "name": "Google Translate",
+    "tagline": "Bred språktäckning med Neural Machine Translation",
+    "description": "Google Cloud Translation API v2 erbjuder översättning för 130+ språk med Neural Machine Translation. Bäst för bred språktäckning och allmän översättning."
+  },
+  "strengths": [
+    "130+ språk som stöds - bredast täckning",
+    "Neural Machine Translation (NMT) för hög kvalitet",
+    "Enkel API-integration",
+    "Gratis nivå: 500K tecken/månad",
+    "Prisvärd prissättning: $20/M tecken"
+  ],
+  "useCases": [
+    "Brett språkstöd behövs",
+    "Allmän översättning",
+    "Kostnadseffektiv lösning",
+    "Flerspråkiga applikationer"
+  ]
+}

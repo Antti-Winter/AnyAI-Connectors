@@ -1,0 +1,120 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "maxTokensPerSecond": 100,
+    "eventTypes": ["content", "tool_call", "usage", "done"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use (Claude models)",
+    "maxToolsPerRequest": 128,
+    "parallelToolCalls": true,
+    "toolChoiceOptions": ["auto", "any", "tool"]
+  },
+  "vision": {
+    "supported": true,
+    "description": "Image understanding and analysis (Claude 3, Nova models)",
+    "supportedFormats": ["jpeg", "png", "gif", "webp"],
+    "maxImageSize": 5242880,
+    "maxImagesPerRequest": 20,
+    "base64Support": true,
+    "urlSupport": false
+  },
+  "video": {
+    "supported": true,
+    "description": "Video understanding (Nova models only)",
+    "supportedFormats": ["mp4", "mov", "avi", "mkv"],
+    "maxVideoSize": 524288000,
+    "maxVideosPerRequest": 1,
+    "maxDuration": 3600
+  },
+  "audio": {
+    "supported": false,
+    "description": "Audio understanding not yet available"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context windows up to 300K tokens (Nova models)",
+    "maxTokens": 300000,
+    "effectiveContext": 300000
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 100000
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 4,
+    "maxLengthPerSequence": 256
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "topK": {
+    "supported": true,
+    "description": "Top-K sampling (Claude and Titan models)",
+    "min": 0,
+    "max": 500,
+    "default": 250
+  },
+  "batchInference": {
+    "supported": true,
+    "description": "Batch inference for large-scale processing with 50% discount",
+    "maxBatchSize": 50000,
+    "turnaroundTime": "24 hours",
+    "discount": 0.5
+  },
+  "guardrails": {
+    "supported": true,
+    "description": "AWS Bedrock Guardrails for content filtering and safety",
+    "features": [
+      "Denied topics",
+      "Content filters (hate, insults, sexual, violence, misconduct)",
+      "Word filters",
+      "Sensitive information filters (PII redaction)",
+      "Contextual grounding checks"
+    ],
+    "customizable": true
+  },
+  "enterpriseFeatures": {
+    "supported": true,
+    "description": "Enterprise-grade security and compliance",
+    "features": [
+      "VPC integration",
+      "Private endpoints (AWS PrivateLink)",
+      "IAM-based access control",
+      "AWS CloudWatch integration",
+      "AWS CloudTrail audit logging",
+      "Customer-managed keys (AWS KMS)",
+      "Data residency control",
+      "Compliance certifications (ISO, SOC, HIPAA, PCI DSS, etc.)",
+      "Model customization",
+      "Fine-tuning support"
+    ]
+  },
+  "modelCustomization": {
+    "supported": true,
+    "description": "Fine-tuning and continued pre-training",
+    "methods": ["fine-tuning", "continued-pre-training"],
+    "supportedModels": ["Claude", "Titan"]
+  },
+  "crossRegion": {
+    "supported": true,
+    "description": "Cross-region inference for high availability",
+    "regions": ["us-east-1", "us-west-2", "eu-central-1", "ap-southeast-1", "ap-northeast-1"]
+  }
+}

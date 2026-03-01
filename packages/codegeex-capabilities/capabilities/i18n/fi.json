@@ -1,0 +1,51 @@
+{
+  "provider": {
+    "name": "CodeGeeX",
+    "description": "Monikielinen koodigenerointimalli Tsinghua-yliopistolta, perustuu GLM-4-9B:hen 128K kontekstilla"
+  },
+  "description": {
+    "summary": "CodeGeeX4 on 9B parametrin monikielinen koodigenerointimalli, joka perustuu GLM-4-9B:hen ja tukee FIM-taydennyksia",
+    "detailed": "CodeGeeX4 on Tsinghua-yliopiston kehittama koodigenerointimalli, joka perustuu GLM-4-9B-pohjamalliin. Malli tukee 300+ ohjelmointikielta, 128K konteksti-ikkunaa ja sisaltaa toimintokutsutuen.",
+    "whenToUse": "Kayta CodeGeeX4:aa kun tarvitset tarkkaa koodigenerointia laajalla kielituella ja suurella konteksti-ikkunalla",
+    "whenNotToUse": "Ala kayta erittain erikoistuneisiin tehtaviin, joissa toimialaspesifi malli olisi tarkempi",
+    "bestFor": "Monikielinen koodigenerointi, FIM-taydennys, repositoriotason kysymykset, koodin tulkinta",
+    "worstFor": "Erittain erikoistuneet toimialaspesifit koodaustehtavat",
+    "quickDecisionGuide": "Valitse CodeGeeX4 kun tarvitset monikielista koodigenerointia suurella konteksti-ikkunalla",
+    "expectedResponseTime": "2-8 sekuntia mallin koon vuoksi",
+    "costEstimatePerUse": "Ilmainen Hugging Face Inference API:n kautta"
+  },
+  "strengths": {
+    "largeContext": "128K tokenin konteksti-ikkuna suurten koodikantojen ymmarrykseen",
+    "multilingual": "Tuki 300+ ohjelmointikielelle",
+    "glm4Base": "GLM-4-9B-pohjamalli erinomaiseen suorituskykyyn",
+    "fimSupport": "FIM-tuki inline-kooditaydennyksin",
+    "freeTier": "Ilmainen Hugging Facen kautta",
+    "functionCalling": "Toimintokutsutuki tyokaluavusteiseen koodigenerointiin",
+    "repositoryQA": "Repositoriotason kysymyksiin vastaaminen"
+  },
+  "limitations": {
+    "modelSize": "9B parametria - kompromissi koon ja tarkkuuden valilla",
+    "rateLimits": "Hugging Face -rajoitukset ilmaisella tilauksella",
+    "chineseOrigin": "Paaasiallinen kehitys kiinalaisella datalla"
+  },
+  "models": {
+    "THUDM/codegeex4-all-9b": {
+      "name": "CodeGeeX4 All 9B",
+      "description": "9B parametrin monikielinen koodigenerointimalli FIM-tuella ja instruktiovirityksella GLM-4-9B:n pohjalta"
+    }
+  },
+  "features": {
+    "codeCompletion": "Alykäs koodin taydennys GLM-4-9B-pohjalla",
+    "codeGeneration": "Taydellisen koodin generointi luonnollisen kielen ohjeista",
+    "codeReview": "Automaattinen koodikatselmointi virheiden tunnistuksella",
+    "codeExplanation": "Koodin toiminnallisuuden selittaminen luonnollisella kielella",
+    "fillInTheMiddle": "FIM-tuki inline-kooditaydennyksin CodeGeeX-tokeneilla",
+    "instructionTuned": "Instruktioviritetty ChatML-muodolla",
+    "multiLanguageSupport": "Tuki 300+ ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "contextWindow": "128K tokenin konteksti-ikkuna",
+    "functionCalling": "Toimintokutsut tyokaluavusteiseen koodigenerointiin",
+    "repositoryQA": "Repositoriotason kysymyksiin vastaaminen",
+    "codeInterpreter": "Sisaanrakennettu koodin tulkki validointiin"
+  }
+}

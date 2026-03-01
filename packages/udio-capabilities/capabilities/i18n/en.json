@@ -1,0 +1,26 @@
+{
+  "provider": {
+    "name": "Udio AI",
+    "description": "AI-powered music generation platform"
+  },
+  "models": {
+    "udio-v1.5": {
+      "description": "Latest model with enhanced music quality and creativity"
+    },
+    "udio-v1.5-allegro": {
+      "description": "Faster generation with optimized speed"
+    }
+  },
+  "features": {
+    "asyncGeneration": "Asynchronous music generation",
+    "vocalGeneration": "Natural vocal generation",
+    "instrumentalMode": "Instrumental-only tracks",
+    "lyricsGeneration": "Custom lyrics support",
+    "genreControl": "20+ music genres",
+    "durationControl": "Customizable duration",
+    "formatSupport": "MP3, WAV, OGG formats",
+    "modelVersions": "Multiple model versions",
+    "commercialUse": "Commercial use supported",
+    "taskPolling": "Task-based async generation"
+  }
+}

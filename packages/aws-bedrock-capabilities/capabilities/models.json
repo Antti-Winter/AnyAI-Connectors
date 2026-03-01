@@ -1,0 +1,228 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://aws.amazon.com/bedrock/pricing/",
+  "models": [
+    {
+      "id": "anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "name": "Claude 3.5 Sonnet",
+      "description": "Most intelligent Claude model with best-in-class performance",
+      "contextWindow": 200000,
+      "maxOutputTokens": 8192,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-04"
+    },
+    {
+      "id": "anthropic.claude-3-opus-20240229-v1:0",
+      "name": "Claude 3 Opus",
+      "description": "Most powerful Claude 3 model for highly complex tasks",
+      "contextWindow": 200000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 15.0,
+        "outputTokenPrice": 75.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-08"
+    },
+    {
+      "id": "anthropic.claude-3-sonnet-20240229-v1:0",
+      "name": "Claude 3 Sonnet",
+      "description": "Balanced Claude 3 model with strong performance and speed",
+      "contextWindow": 200000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 3.0,
+        "outputTokenPrice": 15.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-08"
+    },
+    {
+      "id": "anthropic.claude-3-haiku-20240307-v1:0",
+      "name": "Claude 3 Haiku",
+      "description": "Fastest and most cost-effective Claude 3 model",
+      "contextWindow": 200000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text", "image"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.25,
+        "outputTokenPrice": 1.25,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-08"
+    },
+    {
+      "id": "amazon.nova-micro-v1:0",
+      "name": "Amazon Nova Micro",
+      "description": "Text-only model, lowest latency and cost",
+      "contextWindow": 128000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.035,
+        "outputTokenPrice": 0.14,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "amazon.nova-lite-v1:0",
+      "name": "Amazon Nova Lite",
+      "description": "Multimodal model with low cost, supports text, image, and video",
+      "contextWindow": 300000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "image", "video"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.06,
+        "outputTokenPrice": 0.24,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "amazon.nova-pro-v1:0",
+      "name": "Amazon Nova Pro",
+      "description": "Highest capability Amazon model, multimodal with best accuracy",
+      "contextWindow": 300000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "image", "video"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.8,
+        "outputTokenPrice": 3.2,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "amazon.titan-text-express-v1",
+      "name": "Amazon Titan Text Express",
+      "description": "Fast and cost-effective text generation model",
+      "contextWindow": 8000,
+      "maxOutputTokens": 8000,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.2,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-01"
+    },
+    {
+      "id": "amazon.titan-text-lite-v1",
+      "name": "Amazon Titan Text Lite",
+      "description": "Lightweight and ultra-low-cost text model",
+      "contextWindow": 4000,
+      "maxOutputTokens": 4000,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": false,
+        "vision": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.2,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-01"
+    },
+    {
+      "id": "amazon.titan-embed-text-v1",
+      "name": "Amazon Titan Embeddings Text",
+      "description": "Text embeddings for semantic search and RAG",
+      "contextWindow": 8000,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "embeddings": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.1,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-01"
+    },
+    {
+      "id": "amazon.titan-embed-text-v2:0",
+      "name": "Amazon Titan Embeddings Text V2",
+      "description": "Latest embedding model with improved performance",
+      "contextWindow": 8000,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": false,
+        "toolUse": false,
+        "vision": false,
+        "embeddings": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.02,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-04"
+    }
+  ]
+}

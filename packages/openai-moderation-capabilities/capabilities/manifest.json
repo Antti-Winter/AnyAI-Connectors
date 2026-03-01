@@ -1,0 +1,37 @@
+{
+  "provider": {
+    "name": "OpenAI Moderation",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["text", "image"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "auto"
+  ],
+  "authentication": {
+    "type": "bearer",
+    "required": true,
+    "description": "API key required from OpenAI"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 60,
+    "requestsPerDay": 10000,
+    "description": "Free tier with generous limits"
+  },
+  "lastUpdated": "2025-01-30T00:00:00Z"
+}

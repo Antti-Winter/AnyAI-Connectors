@@ -1,0 +1,51 @@
+{
+  "name": "@anyai/amazon-nova-canvas",
+  "version": "1.0.0",
+  "description": "Amazon Nova Canvas provider for AnyAI - image generation, inpainting, outpainting, background removal, virtual try-on",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "ai",
+    "image-generation",
+    "aws",
+    "bedrock",
+    "nova",
+    "canvas",
+    "inpainting",
+    "outpainting",
+    "virtual-try-on",
+    "anyai"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "@aws-sdk/client-bedrock-runtime": "^3.1000.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

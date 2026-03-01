@@ -1,0 +1,47 @@
+{
+  "provider": {
+    "name": "Cohere",
+    "description": "Enterprise AI-plattform för RAG, sökning och inbäddningar"
+  },
+  "models": {
+    "command-a-03-2025": {
+      "name": "Command A",
+      "description": "Avancerad modell med 256K kontextfönster, RAG-optimerad",
+      "useCase": "Retrieval-augmented generation, komplex sökning, företagsapplikationer"
+    },
+    "command-r-plus": {
+      "name": "Command R+",
+      "description": "Förbättrad modell för komplexa resonemangsuppgifter",
+      "useCase": "Avancerat resonemang, flerstegsarbetsflöden, komplex analys"
+    },
+    "command-r": {
+      "name": "Command R",
+      "description": "Balanserad modell för allmänna uppgifter",
+      "useCase": "Allmän chatt, kostnadseffektiva lösningar, balanserade arbetsbelastningar"
+    },
+    "embed-english-v4.0": {
+      "name": "Embed English v4",
+      "description": "Bästa engelska inbäddningar i sin klass med Matryoshka-stöd",
+      "useCase": "Semantisk sökning, dokumentlikhet, klustring, klassificering"
+    },
+    "embed-multilingual-v4.0": {
+      "name": "Embed Multilingual v4",
+      "description": "Flerspråkiga inbäddningar för 100+ språk",
+      "useCase": "Tvärspråkig sökning, flerspråkiga applikationer, globalt innehåll"
+    },
+    "rerank-v3.5": {
+      "name": "Rerank 3.5",
+      "description": "Toppmodern omrangering för RAG och sökning",
+      "useCase": "Omrangering av sökresultat, RAG-optimering, relevanspoängsättning"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "embeddings": "Textinbäddningar med Matryoshka-stöd",
+    "rerank": "Dokumentomrangering för förbättrad sökning",
+    "contextWindow": "256K token kontextfönster",
+    "ragOptimization": "Optimerad för Retrieval-Augmented Generation",
+    "multilingualSupport": "Stöd för 100+ språk"
+  }
+}

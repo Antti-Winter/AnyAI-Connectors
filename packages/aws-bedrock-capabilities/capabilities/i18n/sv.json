@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "AWS Bedrock",
+    "description": "Tillgång till flera basmodeller med företagsklass AWS-säkerhet"
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "vision": "Bildförståelse och analys",
+    "video": "Videoförståelse",
+    "contextWindow": "Stort kontextfönster upp till 300K tokens",
+    "batchInference": "Batchinferens med 50% rabatt",
+    "guardrails": "AWS Bedrock Guardrails för innehållssäkerhet",
+    "enterpriseFeatures": "Företagssäkerhet (VPC, IAM, CloudWatch)",
+    "modelCustomization": "Finjustering och fortsatt förträning",
+    "crossRegion": "Inferens över regioner för hög tillgänglighet"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "Perplexity",
+    "version": "1.0.0",
+    "apiVersion": "2025-01"
+  },
+  "modalities": ["text"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-21T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://www.perplexity.ai",
+    "documentation": "https://docs.perplexity.ai",
+    "apiDocs": "https://docs.perplexity.ai"
+  }
+}

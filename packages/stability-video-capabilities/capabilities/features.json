@@ -1,0 +1,26 @@
+{
+  "imageToVideo": {
+    "supported": true,
+    "description": "Generate 4-second videos from static images"
+  },
+  "textToVideo": {
+    "supported": false,
+    "description": "Text-to-video not supported, image-to-video only"
+  },
+  "seedControl": {
+    "supported": true,
+    "description": "Reproducible results with seed parameter"
+  },
+  "cfgScale": {
+    "supported": true,
+    "description": "Classifier-free guidance scale for image adherence control"
+  },
+  "motionBucketId": {
+    "supported": true,
+    "description": "Control motion intensity with motion_bucket_id parameter"
+  },
+  "fixedResolution": {
+    "supported": true,
+    "description": "Fixed 768x512 resolution output"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "StarCoder",
+    "description": "Open-source code generation model by BigCode (ServiceNow + Hugging Face), available in multiple sizes (3B-15.5B parameters)"
+  },
+  "models": {
+    "bigcode/starcoder": {
+      "description": "Original StarCoder with 15.5B parameters and Multi-Query Attention - trained on The Stack v1 with 80+ languages"
+    },
+    "bigcode/starcoder2-3b": {
+      "description": "Compact StarCoder2 with 3B parameters - ideal for edge deployment and low-latency code completion"
+    },
+    "bigcode/starcoder2-7b": {
+      "description": "Mid-size StarCoder2 with 7B parameters - balanced performance for general-purpose code generation"
+    },
+    "bigcode/starcoder2-15b": {
+      "description": "Flagship StarCoder2 with 15B parameters and Grouped Query Attention - trained on 4+ trillion tokens from The Stack v2"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion with Fill-in-the-Middle (FIM) support using special tokens",
+    "codeGeneration": "Generate complete functions and classes from natural language descriptions",
+    "codeReview": "Automated code review with issue detection and improvement suggestions",
+    "codeExplanation": "Natural language explanations of code functionality",
+    "fillInTheMiddle": "Advanced FIM support using <fim_prefix>, <fim_suffix>, <fim_middle> tokens for inline completion",
+    "multiLanguageSupport": "Supports 80+ programming languages including TypeScript, Python, Java, and more",
+    "streaming": "Real-time streaming responses for immediate feedback",
+    "contextWindow": "Up to 16K token context window (8K StarCoder 1, 16K StarCoder2)",
+    "groupedQueryAttention": "Grouped Query Attention (GQA) in StarCoder2 for improved efficiency",
+    "multiQueryAttention": "Multi-Query Attention (MQA) in StarCoder 1 for fast inference",
+    "multipleModelSizes": "Choose from 3B, 7B, 15B, or 15.5B parameter models based on your needs"
+  }
+}

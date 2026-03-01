@@ -1,0 +1,54 @@
+{
+  "name": "@anyai/replit-code-capabilities",
+  "version": "1.0.0",
+  "description": "Replit Code v1.5 3B capabilities metadata for AnyAI - JSON-based provider capabilities",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "capabilities",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "ai",
+    "replit-code",
+    "capabilities",
+    "metadata",
+    "code-generation",
+    "typescript"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anyai/anyai.git",
+    "directory": "packages/replit-code-capabilities"
+  },
+  "dependencies": {
+    "@anyai/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

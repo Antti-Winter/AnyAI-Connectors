@@ -1,0 +1,83 @@
+{
+  "provider": {
+    "name": "Pinecone",
+    "description": "Managed vector database for RAG and semantic search applications",
+    "tagline": "The vector database to build knowledgeable AI"
+  },
+  "models": {
+    "serverless": {
+      "name": "Serverless Index",
+      "description": "Auto-scaling serverless vector index with pay-per-use pricing. Perfect for applications with variable load or getting started with vector search."
+    },
+    "serverless-enterprise": {
+      "name": "Serverless Index (Enterprise)",
+      "description": "Enterprise-grade serverless index with 99.95% SLA, pro support, and dedicated account management."
+    },
+    "pod-p1-x1": {
+      "name": "Pod Index (p1.x1)",
+      "description": "Performance-optimized pod with dedicated resources. Ideal for production workloads requiring consistent low latency."
+    },
+    "pod-s1-x1": {
+      "name": "Pod Index (s1.x1)",
+      "description": "Storage-optimized pod for cost-effective storage of large vector datasets with good performance."
+    }
+  },
+  "features": {
+    "serverlessArchitecture": {
+      "name": "Serverless Architecture",
+      "description": "Auto-scaling serverless indexes that scale compute independently from storage. Pay only for what you use with no infrastructure management."
+    },
+    "podBasedIndexes": {
+      "name": "Pod-Based Indexes",
+      "description": "Dedicated pod-based indexes with predictable performance and pricing. Choose performance-optimized (p1) or storage-optimized (s1) pods."
+    },
+    "hybridSearch": {
+      "name": "Hybrid Search",
+      "description": "Combine semantic vector search with keyword BM25 search for improved relevance. Get the best of both semantic understanding and exact keyword matching."
+    },
+    "metadataFiltering": {
+      "name": "Metadata Filtering",
+      "description": "Filter search results by metadata attributes before semantic search. Support for complex boolean logic and multiple operators."
+    },
+    "namespaces": {
+      "name": "Namespaces",
+      "description": "Logical partitions within an index for multi-tenancy, data isolation, and efficient querying. Perfect for SaaS applications."
+    },
+    "reranking": {
+      "name": "Reranking",
+      "description": "Add an extra layer of precision with rerankers to boost the most relevant matches using cross-encoder models."
+    },
+    "backupsAndRestores": {
+      "name": "Backups and Restores",
+      "description": "Create point-in-time backups of your indexes and restore them quickly across regions."
+    },
+    "vectorOperations": {
+      "name": "Vector Operations",
+      "description": "Complete CRUD operations on vectors including upsert, query, fetch, update, delete, and list. Batch operations supported."
+    },
+    "similarityMetrics": {
+      "name": "Similarity Metrics",
+      "description": "Choose from cosine, euclidean, or dotproduct similarity metrics based on your use case."
+    },
+    "multiCloudSupport": {
+      "name": "Multi-Cloud Support",
+      "description": "Deploy indexes across AWS, Azure, and Google Cloud Platform in multiple regions worldwide."
+    },
+    "realTimeIndexing": {
+      "name": "Real-Time Indexing",
+      "description": "Vectors are indexed in real-time with sub-100ms latency from upsert to query availability."
+    },
+    "sdkSupport": {
+      "name": "SDK Support",
+      "description": "Official SDKs for Python, Node.js/TypeScript, Java, and Go with type-safe APIs and built-in error handling."
+    },
+    "securityAndCompliance": {
+      "name": "Security and Compliance",
+      "description": "SOC 2 Type II certified, GDPR compliant, with encryption at rest and in transit. Private endpoints and RBAC for Enterprise."
+    },
+    "monitoringAndObservability": {
+      "name": "Monitoring and Observability",
+      "description": "Built-in monitoring with real-time metrics, query latency tracking, usage analytics, and cost monitoring."
+    }
+  }
+}

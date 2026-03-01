@@ -1,0 +1,54 @@
+{
+  "provider": {
+    "name": "Stability AI",
+    "description": "Advanced image generation with Stable Diffusion models: Core (balanced), Ultra (highest quality), and SD3 (advanced control)"
+  },
+  "models": {
+    "stable-image-core": {
+      "name": "Stable Image Core",
+      "description": "Balanced quality and cost for general-purpose image generation",
+      "useCase": "General-purpose image generation with good quality-to-cost ratio, style presets, and aspect ratio control"
+    },
+    "stable-image-ultra": {
+      "name": "Stable Image Ultra",
+      "description": "Highest quality image generation with superior detail",
+      "useCase": "Premium image generation requiring maximum quality, fine details, and photorealistic results"
+    },
+    "sd3-medium": {
+      "name": "Stable Diffusion 3 Medium",
+      "description": "SD3 medium model with advanced capabilities",
+      "useCase": "Balanced SD3 generation with CFG scale, steps control, and img2img capabilities"
+    },
+    "sd3-large": {
+      "name": "Stable Diffusion 3 Large",
+      "description": "SD3 large model for highest quality",
+      "useCase": "Premium SD3 generation with maximum quality and advanced parameter control"
+    },
+    "sd3-large-turbo": {
+      "name": "Stable Diffusion 3 Large Turbo",
+      "description": "SD3 large turbo for fast, high-quality generation",
+      "useCase": "Fast SD3 generation with high quality, ideal for real-time applications and batch processing"
+    }
+  },
+  "features": {
+    "textToImage": "Generate images from text prompts",
+    "img2img": "Transform existing images based on prompts (SD3 models only, strength 0.0-1.0)",
+    "inpainting": "Fill in masked areas based on prompts",
+    "outpainting": "Extend images beyond their boundaries (left, right, up, down)",
+    "controlSketch": "Transform rough sketches into polished outputs",
+    "controlStructure": "Maintain structural integrity from reference",
+    "controlStyle": "Apply artistic style from reference image",
+    "upscaling": "Upscale images (conservative, fast, creative modes)",
+    "stylePresets": "17 predefined artistic styles (photographic, anime, 3d-model, etc.)",
+    "aspectRatios": "Multiple aspect ratios (1:1, 16:9, 9:16, etc.)",
+    "negativePrompts": "Specify what to avoid in generation",
+    "seed": "Deterministic generation with seed values",
+    "cfgScale": "Classifier-free guidance scale control (SD3)",
+    "steps": "Diffusion steps control (SD3)",
+    "removeBackground": "Segment foreground and remove background",
+    "searchAndReplace": "Find and replace specific elements",
+    "erase": "Remove objects with intelligent fill",
+    "searchAndRecolor": "Find and recolor specific elements (hex/RGB colors)",
+    "replaceBackgroundAndRelight": "Replace background and adjust lighting (async operation)"
+  }
+}

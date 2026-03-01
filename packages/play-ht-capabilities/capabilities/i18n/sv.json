@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Play.ht",
+    "description": "Ultrarealistisk text-till-tal med 900+ röster och 142 språk"
+  },
+  "models": {
+    "Play3-0-mini": {
+      "name": "Play 3.0 Mini",
+      "description": "Snabb och kostnadseffektiv modell för standardkvalitet text-till-tal"
+    },
+    "PlayHT2-0-turbo": {
+      "name": "PlayHT 2.0 Turbo",
+      "description": "Balanserad hastighet och kvalitet med emotionskontroll"
+    },
+    "PlayHT2-0": {
+      "name": "PlayHT 2.0",
+      "description": "Högsta kvalitet med avancerad emotionskontroll och 900+ röster"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av ljud (HTTP och WebSocket)",
+    "voiceCloning": "Röstkloning med 99% noggrannhet (omedelbar: 30s, professionell: 2-3h)",
+    "emotionControl": "Kontrollera röstemotion och stil med avancerade parametrar",
+    "multilingualSupport": "142 språk med automatisk detektering",
+    "multipleVoices": "Tillgång till 900+ ultrarealistiska AI-röster",
+    "multipleFormats": "MP3, WAV, OGG, FLAC-format",
+    "speedControl": "Justerbar talhastighet (0.5x - 2.0x)",
+    "qualityTiers": "Flera kvalitetsnivåer (utkast, låg, medium, hög, premium)",
+    "httpStreaming": "HTTP-strömning för realtidsuppspelning",
+    "webSocketStreaming": "WebSocket-strömning för låglatensapplikationer",
+    "voiceFiltering": "Filtrera röster efter språk, kön och stil"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "ElevenLabs",
+    "description": "Högkvalitativ text-till-tal-tjänst med röstkloning och ultralåg latens"
+  },
+  "models": {
+    "eleven_turbo_v2_5": {
+      "name": "Turbo v2.5",
+      "description": "Ultralåg latens-modell optimerad för realtidsapplikationer (<75ms)"
+    },
+    "eleven_flash_v2_5": {
+      "name": "Flash v2.5",
+      "description": "Balanserad hastighet och kvalitet för allmänt bruk"
+    },
+    "eleven_multilingual_v2": {
+      "name": "Multilingual v2",
+      "description": "Högsta kvalitet, stöder 70+ språk med naturligt klingande röster"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av ljud",
+    "voiceCloning": "Röstkloning (omedelbar och professionell)",
+    "emotionControl": "Finjustera röstemotion och uttryck",
+    "ssml": "SSML-stöd för avancerad talkontroll",
+    "multilingualSupport": "70+ språk stöds",
+    "lowLatency": "Ultralåg latens (<75ms med Turbo)",
+    "multipleFormats": "MP3, WAV, OGG-format",
+    "customSampleRate": "Konfigurerbara samplingsfrekvenser",
+    "speakerBoost": "Talarförstärkning för tydlighet",
+    "languageFiltering": "Filtrera röster efter språk"
+  }
+}

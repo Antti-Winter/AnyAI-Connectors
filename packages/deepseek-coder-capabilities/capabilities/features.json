@@ -1,0 +1,76 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion with FIM (Fill-in-the-Middle)"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with issue detection and suggestions"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality in natural language"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support for inline code completion"
+  },
+  "contextCaching": {
+    "supported": true,
+    "description": "Built-in context caching for 10x cost reduction",
+    "costReduction": "up to 74%"
+  },
+  "reasoning": {
+    "supported": true,
+    "description": "Advanced reasoning mode with exposed thought process (deepseek-reasoner model)",
+    "modelSpecific": ["deepseek-reasoner"]
+  },
+  "functionCalling": {
+    "supported": true,
+    "description": "OpenAI-compatible function calling"
+  },
+  "jsonOutput": {
+    "supported": true,
+    "description": "Structured JSON output mode"
+  },
+  "offPeakDiscounts": {
+    "supported": true,
+    "description": "50-75% cost reduction during off-peak hours (16:30-00:30 UTC)"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 13+ programming languages",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "longContext": {
+    "supported": true,
+    "description": "128K token context window",
+    "contextWindow": 128000
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses"
+  },
+  "openaiCompatible": {
+    "supported": true,
+    "description": "OpenAI-compatible API for easy migration"
+  }
+}

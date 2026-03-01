@@ -1,0 +1,121 @@
+{
+  "lastUpdated": "2025-01-16T00:00:00Z",
+  "source": "https://docs.cohere.com/docs/models",
+  "models": [
+    {
+      "id": "command-a-03-2025",
+      "name": "Command A",
+      "description": "Advanced model with 256K context window, RAG-optimized",
+      "contextWindow": 256000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "ragOptimized": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.5,
+        "outputTokenPrice": 10.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-12"
+    },
+    {
+      "id": "command-r-plus",
+      "name": "Command R+",
+      "description": "Enhanced model for complex reasoning tasks",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "ragOptimized": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.5,
+        "outputTokenPrice": 10.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-03"
+    },
+    {
+      "id": "command-r",
+      "name": "Command R",
+      "description": "Balanced model for general tasks",
+      "contextWindow": 128000,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "streaming": true,
+        "toolUse": true,
+        "ragOptimized": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.15,
+        "outputTokenPrice": 0.6,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2024-03"
+    },
+    {
+      "id": "embed-english-v4.0",
+      "name": "Embed English v4",
+      "description": "Best-in-class English embeddings with Matryoshka support",
+      "contextWindow": 512,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "embeddings": true,
+        "matryoshka": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.1,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "embed-multilingual-v4.0",
+      "name": "Embed Multilingual v4",
+      "description": "Multilingual embeddings for 100+ languages",
+      "contextWindow": 512,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "embeddings": true,
+        "matryoshka": true,
+        "multilingual": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.1,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      }
+    },
+    {
+      "id": "rerank-v3.5",
+      "name": "Rerank 3.5",
+      "description": "State-of-the-art reranking for RAG and search",
+      "contextWindow": 4096,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text"],
+      "capabilities": {
+        "rerank": true,
+        "multilingual": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 2.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      }
+    }
+  ]
+}

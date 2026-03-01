@@ -1,0 +1,71 @@
+{
+  "currency": "USD",
+  "billingUnit": "characters",
+  "freeTier": {
+    "neural": {
+      "charactersPerMonth": 1000000,
+      "duration": "12 months"
+    },
+    "standard": {
+      "charactersPerMonth": 5000000,
+      "duration": "12 months"
+    },
+    "longForm": {
+      "charactersPerMonth": 500000,
+      "duration": "12 months"
+    },
+    "generative": {
+      "charactersPerMonth": 100000,
+      "duration": "12 months"
+    }
+  },
+  "pricing": {
+    "neural": {
+      "pricePerMillionCharacters": 16.0,
+      "speechMarks": {
+        "pricePerMillionCharacters": 16.0
+      }
+    },
+    "standard": {
+      "pricePerMillionCharacters": 4.0,
+      "speechMarks": {
+        "pricePerMillionCharacters": 4.0
+      }
+    },
+    "longForm": {
+      "pricePerMillionCharacters": 100.0,
+      "speechMarks": {
+        "pricePerMillionCharacters": 100.0
+      }
+    },
+    "generative": {
+      "pricePerMillionCharacters": 30.0,
+      "speechMarks": {
+        "pricePerMillionCharacters": 30.0
+      }
+    }
+  },
+  "additionalCosts": {
+    "dataTransfer": {
+      "description": "Standard AWS data transfer rates apply",
+      "outbound": {
+        "first1GB": "free",
+        "next9TB": 0.09,
+        "next40TB": 0.085,
+        "next100TB": 0.07,
+        "over150TB": 0.05
+      }
+    },
+    "lexicons": {
+      "description": "Lexicon storage is charged separately",
+      "storagePerGB": 0.03
+    }
+  },
+  "notes": [
+    "Prices are per 1 million characters processed",
+    "Both speech synthesis and speech marks requests are billed at the same rate",
+    "Free tier is available for the first 12 months after AWS account creation",
+    "Standard AWS data transfer charges apply for audio delivery",
+    "Custom lexicon storage is charged at $0.03 per GB per month"
+  ]
+}

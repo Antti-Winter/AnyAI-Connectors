@@ -1,0 +1,33 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "bigcode/starcoder": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "bigcode/starcoder2-3b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "bigcode/starcoder2-7b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    },
+    "bigcode/starcoder2-15b": {
+      "input": 0.0,
+      "output": 0.0,
+      "description": "Free via Hugging Face Inference API (rate-limited)"
+    }
+  },
+  "notes": [
+    "StarCoder is an open-source model by BigCode (ServiceNow + Hugging Face)",
+    "Free access via Hugging Face Inference API with rate limits",
+    "Can be self-hosted for unlimited usage",
+    "Commercial pricing available through Hugging Face Inference Endpoints",
+    "Rate limits: ~100 requests/min, ~100K tokens/min on free tier"
+  ]
+}

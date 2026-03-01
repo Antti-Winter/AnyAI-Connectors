@@ -1,0 +1,37 @@
+{
+  "provider": {
+    "name": "xAI Grok",
+    "description": "Edistyneet tekoälymallit xAI:lta reaaliaikaisilla hakuominaisuuksilla"
+  },
+  "models": {
+    "grok-4-fast-reasoning": {
+      "name": "Grok-4-Fast (Päättely)",
+      "description": "Nopein Grok-malli vaiheittaisella päättelyllä",
+      "useCase": "Monimutkaiset päättelytehtävät, jotka vaativat vaiheittaista analyysia"
+    },
+    "grok-4-fast-non-reasoning": {
+      "name": "Grok-4-Fast (Ei päättelyä)",
+      "description": "Nopein Grok-malli ilman päättelyä nopeisiin vastauksiin",
+      "useCase": "Reaaliaikaiset sovellukset, nopeat vastaukset, yksinkertaiset kyselyt"
+    },
+    "grok-4": {
+      "name": "Grok-4",
+      "description": "Lippulaivamalli parannetulla päättelyllä",
+      "useCase": "Monimutkainen päättely, pitkien kontekstien tehtävät, tutkimus"
+    },
+    "grok-3.5": {
+      "name": "Grok-3.5",
+      "description": "Tasapainoinen suorituskyky ja kustannukset",
+      "useCase": "Yleistehtävät, kustannustehokkaat ratkaisut"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktiokutsu ja työkalut",
+    "vision": "Natiivi kuvien ymmärrys",
+    "contextWindow": "Jopa 2M tokenin konteksti-ikkuna",
+    "reasoning": "Parannetut päättelyominaisuudet",
+    "realTimeSearch": "Reaaliaikainen X/web-hakuintegraatio",
+    "jsonMode": "Pakota strukturoitu JSON-tuloste"
+  }
+}

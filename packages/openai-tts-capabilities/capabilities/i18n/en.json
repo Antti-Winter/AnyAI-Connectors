@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "OpenAI TTS",
+    "description": "High-quality text-to-speech from OpenAI"
+  },
+  "models": {
+    "tts-1": {
+      "name": "TTS-1",
+      "description": "Standard quality model optimized for speed",
+      "useCase": "Fast speech synthesis for chatbots and applications"
+    },
+    "tts-1-hd": {
+      "name": "TTS-1-HD",
+      "description": "High-definition quality model",
+      "useCase": "High-quality audio for podcasts and audiobooks"
+    },
+    "gpt-4o-mini-tts": {
+      "name": "GPT-4o Mini TTS",
+      "description": "Advanced model with emotion control",
+      "useCase": "Expressive speech with emotional nuance"
+    }
+  },
+  "voices": {
+    "alloy": "Versatile and balanced voice",
+    "echo": "Clear and articulate male voice",
+    "fable": "Expressive and engaging voice",
+    "onyx": "Deep and authoritative male voice",
+    "nova": "Warm and friendly female voice",
+    "shimmer": "Clear and bright female voice"
+  },
+  "features": {
+    "speedControl": "Adjustable speech speed (0.25x - 4.0x)",
+    "emotionControl": "Emotion tags for expressive speech",
+    "voiceSelection": "Six high-quality voices",
+    "audioFormats": "Multiple output formats",
+    "multilingualSupport": "Support for 15+ languages"
+  }
+}

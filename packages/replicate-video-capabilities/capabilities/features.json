@@ -1,0 +1,8 @@
+{
+  "textToVideo": { "supported": true, "description": "Generate 6-second videos from text" },
+  "imageToVideo": { "supported": false, "description": "Not supported" },
+  "aspectRatioControl": {
+    "supported": true,
+    "description": "Control aspect ratio (16:9, 9:16, 1:1)"
+  }
+}

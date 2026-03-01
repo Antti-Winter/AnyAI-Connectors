@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "DeepSeekR1DistillQwenCoder",
+    "description": "Distilled reasoning code generation models based on DeepSeek-R1 with Qwen architecture, available in 5 sizes (1.5B-70B parameters)"
+  },
+  "models": {
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+      "description": "Ultra-compact 1.5B parameter reasoning model - ideal for fast inference and edge deployment"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+      "description": "Efficient 7B parameter reasoning model - good balance of speed and code quality"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B": {
+      "description": "Mid-range 14B parameter reasoning model - strong performance for complex code tasks"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": {
+      "description": "High-performance 32B parameter reasoning model - excellent for advanced code generation"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-70B": {
+      "description": "Premium 70B parameter reasoning model - best for competitive programming and complex analysis"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent code completion powered by distilled reasoning capabilities",
+    "codeGeneration": "Generate complete functions and classes with chain-of-thought reasoning",
+    "codeReview": "Automated code review with deep reasoning-based analysis",
+    "codeExplanation": "Step-by-step code explanations with transparent reasoning traces",
+    "chainOfThought": "Built-in chain-of-thought reasoning with <think> tokens",
+    "instructionTuned": "Instruction-tuned via knowledge distillation from DeepSeek-R1",
+    "multiLanguageSupport": "Supports 13+ programming languages including TypeScript, Python, Java, and more",
+    "streaming": "Real-time streaming responses including reasoning traces",
+    "contextWindow": "128K token context window for understanding large codebases",
+    "openAICompatible": "OpenAI-compatible API endpoint for easy integration",
+    "functionCalling": "Function calling support for tool-augmented code generation",
+    "multipleModelSizes": "Choose from 1.5B, 7B, 14B, 32B, or 70B parameter models",
+    "competitiveProgramming": "CodeForces 1691 rating on 70B model for competitive programming"
+  }
+}

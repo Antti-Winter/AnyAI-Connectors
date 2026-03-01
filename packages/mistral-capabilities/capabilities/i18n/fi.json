@@ -1,0 +1,67 @@
+{
+  "provider": {
+    "name": "Mistral AI",
+    "description": "Edistynyt tekoälyalusta Agents API:lla, koodigeneraatiolla ja multimodaalisilla ominaisuuksilla"
+  },
+  "models": {
+    "mistral-large-latest": {
+      "name": "Mistral Large",
+      "description": "Huippuluokan päättely monimutkaisiin tehtäviin",
+      "useCase": "Monimutkainen analyysi, päättely, agentit, verkkohaku"
+    },
+    "mistral-small-latest": {
+      "name": "Mistral Small",
+      "description": "Kustannustehokas päättely kevyisiin tehtäviin",
+      "useCase": "Yleiset tehtävät, kustannustehokkaat ratkaisut, yksinkertaiset kyselyt"
+    },
+    "codestral-latest": {
+      "name": "Codestral",
+      "description": "Huippuluokan generatiivinen malli koodille",
+      "useCase": "Koodin generointi, koodin täydennys, Fill-in-the-Middle"
+    },
+    "pixtral-large-latest": {
+      "name": "Pixtral Large",
+      "description": "Huippuluokan multimodaalinen malli",
+      "useCase": "Näkötehtävät, kuva-analyysi, multimodaalinen päättely"
+    },
+    "pixtral-12b-2409": {
+      "name": "Pixtral 12B",
+      "description": "Multimodaalinen malli näkötehtäviin",
+      "useCase": "Kuvien ymmärtäminen, kustannustehokkaat näkötehtävät"
+    },
+    "ministral-3b-latest": {
+      "name": "Ministral 3B",
+      "description": "Edge-malli laitteella tapahtuvaan päättelyyn",
+      "useCase": "Edge-käyttöönotto, laitteella tapahtuva päättely, kevyet tehtävät"
+    },
+    "ministral-8b-latest": {
+      "name": "Ministral 8B",
+      "description": "Edge-malli matalan viiveen työkuormiin",
+      "useCase": "Matalan viiveen sovellukset, edge-laskenta"
+    },
+    "mistral-ocr-latest": {
+      "name": "Mistral OCR",
+      "description": "OCR-malli tekstin erottamiseen dokumenteista ja kuvista",
+      "useCase": "Dokumenttien käsittely, tekstin erottaminen, PDF-jäsentäminen"
+    },
+    "voxtral-mini-latest": {
+      "name": "Voxtral Mini",
+      "description": "Äänenlitterointimalli",
+      "useCase": "Puheesta tekstiksi, äänenlitterointi, tekstitykset"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "vision": "Kuvien ymmärtäminen ja analysointi",
+    "agentsAPI": "Mistral Agents API sisäänrakennetuilla liittimillä",
+    "webSearch": "Verkkohaku Agents API:n kautta (perus ja premium)",
+    "imageGeneration": "FLUX-kuvageneraatio Agents API:n kautta",
+    "codeInterpreter": "Koodin suoritus Model Context Protocolin kautta",
+    "mistralOCR": "OCR tekstin erottamiseen",
+    "voxtral": "Äänenlitterointi",
+    "codestral": "Fill-in-the-Middle -koodin täydennys",
+    "contextWindow": "Suuri konteksti-ikkuna (jopa 128K tokenia)",
+    "systemPrompts": "Järjestelmätason ohjeet"
+  }
+}

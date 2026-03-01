@@ -1,0 +1,7 @@
+{
+  "currency": "USD",
+  "unit": "per generation",
+  "models": {
+    "minimax-video-01": { "input": 0, "output": 0.05, "description": "$0.05 per 6-second video" }
+  }
+}

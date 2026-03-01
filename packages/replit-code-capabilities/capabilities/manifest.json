@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "ReplitCode",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["code"],
+  "supportedLanguages": [
+    "typescript",
+    "javascript",
+    "python",
+    "java",
+    "csharp",
+    "go",
+    "rust",
+    "cpp",
+    "c",
+    "ruby",
+    "php",
+    "swift",
+    "kotlin"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2026-02-27T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://blog.replit.com/replit-code-v1_5",
+    "documentation": "https://huggingface.co/replit/replit-code-v1_5-3b",
+    "apiDocs": "https://huggingface.co/docs/api-inference"
+  },
+  "authentication": {
+    "type": "api_key",
+    "headerName": "Authorization",
+    "prefix": "Bearer"
+  },
+  "rateLimits": {
+    "requestsPerMinute": 100,
+    "tokensPerMinute": 100000
+  }
+}

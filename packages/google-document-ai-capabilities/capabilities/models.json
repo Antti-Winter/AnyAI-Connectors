@@ -1,0 +1,164 @@
+{
+  "lastUpdated": "2025-10-30T00:00:00Z",
+  "source": "https://cloud.google.com/document-ai/docs/processors-list",
+  "models": [
+    {
+      "id": "ocr-processor",
+      "name": "Enterprise Document OCR",
+      "description": "Detects and extracts text from PDFs and images in 200+ languages",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "ocr": true,
+        "languages": 200,
+        "handwriting": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.0015,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "form-parser",
+      "name": "Form Parser",
+      "description": "Extracts fields, values, and tables from standard forms without training",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "formFields": true,
+        "tables": true,
+        "entities": true,
+        "noTrainingRequired": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.01,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "invoice-parser",
+      "name": "Invoice Parser",
+      "description": "Specialized processor for extracting data from invoices",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "invoiceFields": true,
+        "lineItems": true,
+        "totals": true,
+        "vendorInfo": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.065,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "receipt-parser",
+      "name": "Receipt Parser",
+      "description": "Extracts data from receipts including items, prices, and merchant info",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "receiptFields": true,
+        "lineItems": true,
+        "merchantInfo": true,
+        "totals": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.065,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "identity-document-parser",
+      "name": "Identity Document Parser",
+      "description": "Extracts data from identity documents like passports and driver licenses",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "identityFields": true,
+        "photoExtraction": true,
+        "multiCountry": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 1.5,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "custom-extractor-flash",
+      "name": "Custom Extractor (Gemini 2.5 Flash)",
+      "description": "Gemini 2.5 Flash-powered custom extraction with up to 15 pages/minute",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "customFields": true,
+        "llmPowered": true,
+        "gemini25Flash": true,
+        "quota": "15 pages/minute"
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.0375,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "custom-extractor-pro",
+      "name": "Custom Extractor (Gemini 2.5 Pro)",
+      "description": "Gemini 2.5 Pro-powered custom extraction with up to 30 pages/minute",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "customFields": true,
+        "llmPowered": true,
+        "gemini25Pro": true,
+        "quota": "30 pages/minute"
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.0625,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    },
+    {
+      "id": "contract-parser",
+      "name": "Contract Parser",
+      "description": "Extracts clauses, parties, and terms from contracts",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["documents"],
+      "capabilities": {
+        "contractClauses": true,
+        "parties": true,
+        "dates": true,
+        "terms": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "perPage": 0.1,
+        "unit": "per page"
+      },
+      "trainingDataCutoff": "2024-10"
+    }
+  ]
+}

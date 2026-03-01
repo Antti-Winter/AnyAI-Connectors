@@ -1,0 +1,55 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "input": 0.15,
+      "output": 0.15,
+      "description": "Mistral AI 7B parameter instruction-tuned model"
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": {
+      "input": 0.18,
+      "output": 0.18,
+      "description": "Meta Llama 3.1 8B instruction-tuned model"
+    },
+    "meta-llama/Meta-Llama-3.1-70B-Instruct": {
+      "input": 0.65,
+      "output": 0.8,
+      "description": "Meta Llama 3.1 70B instruction-tuned model"
+    },
+    "google/gemma-2-9b-it": {
+      "input": 0.27,
+      "output": 0.27,
+      "description": "Google Gemma 2 9B instruction-tuned model"
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "input": 0.18,
+      "output": 0.18,
+      "description": "Alibaba Qwen 2.5 7B instruction-tuned model"
+    },
+    "microsoft/Phi-3-mini-4k-instruct": {
+      "input": 0.12,
+      "output": 0.12,
+      "description": "Microsoft Phi-3 Mini instruction-tuned model"
+    }
+  },
+  "features": {
+    "serverlessInference": {
+      "enabled": true,
+      "description": "Pay-per-use serverless inference",
+      "freeQuota": "1000 requests per month"
+    },
+    "dedicatedEndpoints": {
+      "enabled": true,
+      "description": "Dedicated endpoints for production workloads",
+      "pricing": "Custom pricing based on compute requirements"
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "HuggingFace Inference API provides access to 100K+ models",
+    "Serverless inference includes 1000 free requests per month",
+    "Dedicated endpoints available for production workloads with custom pricing",
+    "Pricing may vary based on model size and compute requirements"
+  ]
+}

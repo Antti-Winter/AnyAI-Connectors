@@ -1,0 +1,69 @@
+{
+  "provider": {
+    "name": "Soundverse AI",
+    "description": "Tekoälypohjainen musiikkigeneraattorin alusta"
+  },
+  "models": {
+    "soundverse-v1": {
+      "name": "Soundverse V1",
+      "description": "Edistynyt tekoäly musiikkigeneraattori tekstistä musiikiksi -ominaisuuksilla"
+    }
+  },
+  "features": {
+    "textToMusic": "Tekstistä musiikiksi -generointi",
+    "tempoControl": "Tempo/BPM-hallinta",
+    "durationControl": "Keston hallinta",
+    "genreSelection": "Genrevalinta (20+ genreä)",
+    "moodControl": "Tunnelman hallinta",
+    "licensingOptions": "Joustavat lisensointivaihtoehdot",
+    "formatSupport": "Useita äänimuotoja (MP3, WAV, OGG)",
+    "synchronousGeneration": "Suora äänenpalauts",
+    "commercialUse": "Kaupalliset käyttöoikeudet",
+    "multiLanguage": "Monikielinen prompti-tuki"
+  },
+  "pricing": {
+    "starter": {
+      "name": "Aloittaja",
+      "description": "Täydellinen yksittäisille tekijöille"
+    },
+    "growth": {
+      "name": "Kasvu",
+      "description": "Kasvaville tiimeille ja yrityksille"
+    },
+    "scale": {
+      "name": "Skaala",
+      "description": "Yritystason ratkaisu"
+    }
+  },
+  "genres": {
+    "Pop": "Pop",
+    "Rock": "Rock",
+    "Hip-Hop": "Hip-Hop",
+    "Electronic": "Elektroninen",
+    "Classical": "Klassinen",
+    "Jazz": "Jazz",
+    "Country": "Country",
+    "R&B": "R&B",
+    "Metal": "Metal",
+    "Folk": "Folk",
+    "Blues": "Blues",
+    "Reggae": "Reggae",
+    "Funk": "Funk",
+    "Soul": "Soul",
+    "Disco": "Disko",
+    "House": "House",
+    "Techno": "Tekno",
+    "Trance": "Trance",
+    "Ambient": "Ambient",
+    "Indie": "Indie",
+    "Lo-Fi": "Lo-Fi",
+    "Orchestral": "Orkesterin"
+  },
+  "licenseTypes": {
+    "royalty-free": "Rojaltivapaa",
+    "sample": "Näytelisenssi",
+    "distribution": "Jakelulisenssi",
+    "sync": "Synkronointilisenssi",
+    "full-ownership": "Täysi omistus"
+  }
+}

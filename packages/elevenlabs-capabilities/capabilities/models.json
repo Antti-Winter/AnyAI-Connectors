@@ -1,0 +1,72 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "eleven_turbo_v2_5",
+      "name": "Turbo v2.5",
+      "description": "Ultra-low latency model optimized for real-time applications",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": false,
+        "emotionControl": true,
+        "ssml": true,
+        "multilingualSupport": true,
+        "lowLatency": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.0001,
+        "unit": "characters"
+      }
+    },
+    {
+      "id": "eleven_flash_v2_5",
+      "name": "Flash v2.5",
+      "description": "Balanced speed and quality model",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": false,
+        "emotionControl": true,
+        "ssml": true,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.0001,
+        "unit": "characters"
+      }
+    },
+    {
+      "id": "eleven_multilingual_v2",
+      "name": "Multilingual v2",
+      "description": "Highest quality model supporting 70+ languages",
+      "contextWindow": 5000,
+      "maxOutputTokens": 5000,
+      "supportedModalities": ["text", "audio"],
+      "capabilities": {
+        "streaming": true,
+        "voiceCloning": true,
+        "emotionControl": true,
+        "ssml": true,
+        "multilingualSupport": true,
+        "lowLatency": false
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.0001,
+        "unit": "characters"
+      }
+    }
+  ]
+}

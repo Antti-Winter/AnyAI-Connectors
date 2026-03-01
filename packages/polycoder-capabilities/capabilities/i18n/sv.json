@@ -1,0 +1,50 @@
+{
+  "provider": {
+    "name": "PolyCoder",
+    "description": "Oppen kallkods 2.7B parameter kodgenereringsmodell tranad med 249GB kod pa 12 programmeringssprak"
+  },
+  "description": {
+    "summary": "PolyCoder ar en 2.7B parameter oppen kallkods kodgenereringsmodell som anvander GPT-2-arkitektur",
+    "detailed": "PolyCoder ar utvecklad vid Carnegie Mellon University som en oppen kallkods kodgenereringsmodell tranad med 249GB kod pa 12 programmeringssprak. Modellen anvander GPT-2-arkitektur och 2048 tokens kontextfonster.",
+    "whenToUse": "Anvand PolyCoder nar du behover en oppen kallkods kodgenereringsmodell for lokal distribution",
+    "whenNotToUse": "Anvand inte for mycket komplexa kodningsuppgifter dar en storre eller instruktionsjusterad modell skulle vara mer exakt",
+    "bestFor": "C-sprak kodgenerering, lokal distribution, MIT-licensierad kommersiell anvandning",
+    "worstFor": "Komplexa kodningsuppgifter, instruktionsfolning, lang kontext",
+    "quickDecisionGuide": "Valj PolyCoder for en oppen kallkods kodgenereringsmodell",
+    "expectedResponseTime": "1-5 sekunder tack vare kompakt storlek",
+    "costEstimatePerUse": "Gratis via Hugging Face Inference API"
+  },
+  "strengths": {
+    "openSource": "Helt oppen kallkod med MIT-licens",
+    "cPerformance": "Utmarkt prestanda for C-sprak kodgenerering",
+    "multiLanguage": "Stod for 12 programmeringssprak",
+    "localDeployment": "Fullt stod for lokal distribution",
+    "freeTier": "Helt gratis via Hugging Face",
+    "mitLicense": "MIT-licens for fri kommersiell anvandning"
+  },
+  "limitations": {
+    "contextWindow": "Litet 2048 tokens kontextfonster",
+    "noInstructionTuning": "Ingen instruktionsjustering - endast kodkomplettering",
+    "noFIM": "Inget Fill-in-the-Middle-stod",
+    "olderTraining": "Traningsdata avklippt 2022-06"
+  },
+  "models": {
+    "NinedayWang/PolyCoder-2.7B": {
+      "name": "PolyCoder 2.7B",
+      "description": "2.7B parameter oppen kallkods modell tranad med 249GB flersprakig kod for kodgenerering"
+    }
+  },
+  "features": {
+    "codeCompletion": "Kodkomplettering med GPT-2-arkitektur tranad pa flersprakig kod",
+    "codeGeneration": "Generering av kod pa 12 programmeringssprak",
+    "codeReview": "Grundlaggande kodgranskning med monsterbaserad feldetektering",
+    "codeExplanation": "Forklaring av kodens funktionalitet baserat pa inlarda monster",
+    "multiLanguageSupport": "Stod for 12 programmeringssprak",
+    "streaming": "Realtidsstromning av svar",
+    "contextWindow": "2048 tokens kontextfonster",
+    "localDeployment": "Full lokal distribution med MIT-licensierade vikter",
+    "mitLicense": "MIT-licens for fri kommersiell och icke-kommersiell anvandning",
+    "containerizable": "Distribuerbar i Docker-containrar for skalbar inferens",
+    "batchProcessing": "Batchbearbetningsstod for flera forfragninar"
+  }
+}

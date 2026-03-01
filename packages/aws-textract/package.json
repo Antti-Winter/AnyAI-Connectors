@@ -1,0 +1,56 @@
+{
+  "name": "@anyai/aws-textract",
+  "version": "1.0.0",
+  "description": "AWS Textract Provider for AnyAI - ML-based text and table extraction from documents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "ai",
+    "document-intelligence",
+    "ocr",
+    "aws",
+    "textract",
+    "document-processing",
+    "pdf",
+    "forms",
+    "typescript"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "@aws-sdk/client-textract": "^3.1000.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "@vitest/coverage-v8": "^1.6.1",
+    "eslint": "^8.57.1",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

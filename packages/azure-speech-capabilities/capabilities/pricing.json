@@ -1,0 +1,63 @@
+{
+  "currency": "USD",
+  "unit": "varies",
+  "models": {
+    "neural-tts": {
+      "input": 0,
+      "output": 15.0,
+      "description": "Per 1 million characters (neural voices)"
+    },
+    "custom-neural-tts": {
+      "input": 0,
+      "output": 6.0,
+      "description": "Per 1000 synthesis requests (training costs separate)"
+    },
+    "standard-stt": {
+      "input": 1.0,
+      "output": 0,
+      "description": "Per audio hour"
+    },
+    "custom-stt": {
+      "input": 1.4,
+      "output": 0,
+      "description": "Per audio hour"
+    }
+  },
+  "features": {
+    "tiers": [
+      {
+        "name": "Free",
+        "monthlyPrice": 0,
+        "features": {
+          "neuralTTS": "5M characters/month",
+          "standardSTT": "5 audio hours/month",
+          "customNeuralVoice": false,
+          "customSTT": false
+        }
+      },
+      {
+        "name": "Pay-as-you-go",
+        "monthlyPrice": null,
+        "features": {
+          "neuralTTS": "$15/1M characters",
+          "customNeuralVoice": "$6/1K requests + training",
+          "standardSTT": "$1/audio hour",
+          "customSTT": "$1.40/audio hour",
+          "speakerDiarization": "$0.10/audio hour (additional)"
+        }
+      }
+    ],
+    "customNeuralVoiceTraining": {
+      "lite": {
+        "audioRequired": "30-60 minutes",
+        "cost": "$0 (preview)",
+        "trainingTime": "3-6 hours"
+      },
+      "pro": {
+        "audioRequired": "300-2000 minutes",
+        "cost": "$400-1500",
+        "trainingTime": "20-40 hours"
+      }
+    }
+  }
+}

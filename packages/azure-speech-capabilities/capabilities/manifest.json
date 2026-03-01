@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "Azure Speech Services",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["audio", "tts", "stt", "transcription"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "auto"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-27T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://azure.microsoft.com/en-us/services/cognitive-services/speech-services/",
+    "documentation": "https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/"
+  }
+}

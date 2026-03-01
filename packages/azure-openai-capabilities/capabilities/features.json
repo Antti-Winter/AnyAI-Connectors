@@ -1,0 +1,127 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming via Server-Sent Events",
+    "maxTokensPerSecond": 100,
+    "eventTypes": ["content", "tool_call", "usage", "done"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use (same as OpenAI)",
+    "maxToolsPerRequest": 128,
+    "parallelToolCalls": true,
+    "toolChoiceOptions": ["auto", "any", "none", "required"]
+  },
+  "vision": {
+    "supported": true,
+    "description": "Image understanding and analysis (GPT-4o, GPT-4 Turbo, GPT-4o Mini)",
+    "supportedFormats": ["jpeg", "png", "gif", "webp"],
+    "maxImageSize": 20971520,
+    "maxImagesPerRequest": 10,
+    "base64Support": true,
+    "urlSupport": true
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context windows up to 128K tokens",
+    "maxTokens": 128000,
+    "effectiveContext": 128000
+  },
+  "jsonMode": {
+    "supported": true,
+    "description": "Constrained JSON output mode",
+    "responseFormat": "json_object"
+  },
+  "structuredOutputs": {
+    "supported": true,
+    "description": "Structured outputs with JSON schema validation",
+    "responseFormat": "json_schema",
+    "strictMode": true
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 100000
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 4,
+    "maxLengthPerSequence": 256
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 2.0,
+    "default": 1.0
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "frequencyPenalty": {
+    "supported": true,
+    "description": "Frequency penalty for token repetition",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "presencePenalty": {
+    "supported": true,
+    "description": "Presence penalty for topic diversity",
+    "min": -2.0,
+    "max": 2.0,
+    "default": 0.0
+  },
+  "embeddings": {
+    "supported": true,
+    "description": "Text embeddings for semantic search and RAG",
+    "models": ["text-embedding-ada-002", "text-embedding-3-small", "text-embedding-3-large"],
+    "dimensions": {
+      "ada-002": 1536,
+      "3-small": 1536,
+      "3-large": 3072
+    }
+  },
+  "deploymentTypes": {
+    "supported": true,
+    "description": "Multiple deployment options",
+    "types": ["standard", "provisioned"],
+    "standard": {
+      "description": "Pay-as-you-go with automatic scaling",
+      "rateLimits": "Model-specific TPM/RPM limits"
+    },
+    "provisioned": {
+      "description": "Reserved capacity with guaranteed throughput",
+      "rateLimits": "Custom PTU-based limits"
+    }
+  },
+  "enterpriseFeatures": {
+    "supported": true,
+    "description": "Enterprise-grade security and compliance",
+    "features": [
+      "Virtual Network (VNet) integration",
+      "Private Endpoints",
+      "Managed Identities",
+      "Role-Based Access Control (RBAC)",
+      "Azure AD authentication",
+      "Customer-managed keys (CMK)",
+      "Data residency",
+      "Compliance certifications (ISO, SOC, HIPAA, etc.)",
+      "99.9% SLA",
+      "Azure Monitor integration",
+      "Diagnostic logging"
+    ]
+  },
+  "contentFiltering": {
+    "supported": true,
+    "description": "Azure Content Safety integration",
+    "categories": ["hate", "sexual", "violence", "self_harm"],
+    "severityLevels": ["safe", "low", "medium", "high"],
+    "customizable": true
+  }
+}

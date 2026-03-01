@@ -1,0 +1,29 @@
+{
+  "provider": {
+    "name": "ReplitCode",
+    "description": "Efficient code completion model by Replit with GQA architecture and broad language support"
+  },
+  "models": {
+    "replit/replit-code-v1_5-3b": {
+      "description": "3.3B parameter code completion model with GQA, trained on 1T tokens across 30 programming languages"
+    },
+    "replit/replit-code-v1-3b": {
+      "description": "2.7B parameter code completion model, predecessor to v1.5, trained on 525B tokens across 20 programming languages"
+    }
+  },
+  "features": {
+    "codeCompletion": "High-accuracy left-to-right code completion",
+    "codeGeneration": "Code generation from context and comments",
+    "codeReview": "Code review via completion-style prompting",
+    "codeExplanation": "Code explanation via completion-style prompting",
+    "groupedQueryAttention": "GQA with 24 query heads and 8 KV heads for efficient inference",
+    "alibiPositions": "ALiBi positional embeddings for variable-length context",
+    "flashAttention": "Flash Attention support via Triton kernels",
+    "multiLanguageSupport": "Support for 30 programming languages",
+    "streaming": "Real-time streaming responses",
+    "contextWindow": "4K token context window",
+    "localDeployment": "Compact model for local and edge deployment",
+    "customizableParameters": "Configurable temperature, top_p, top_k, and max tokens",
+    "apacheLicense": "Apache-2.0 license for commercial use"
+  }
+}

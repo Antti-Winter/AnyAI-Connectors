@@ -1,0 +1,38 @@
+{
+  "provider": {
+    "name": "DeepSeekR1DistillQwenCoder",
+    "description": "Destillerade resonemangmodeller fran DeepSeek-R1 med Qwen-arkitektur, tillgangliga i 5 storlekar (1.5B-70B parametrar)"
+  },
+  "models": {
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+      "description": "Ultrakompakt 1.5B parameter resonemangmodell - idealisk for snabb inferens och kantdistribution"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
+      "description": "Effektiv 7B parameter resonemangmodell - bra balans mellan hastighet och kodkvalitet"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B": {
+      "description": "Medelstor 14B parameter resonemangmodell - stark prestanda for komplexa koduppgifter"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": {
+      "description": "Hogpresterande 32B parameter resonemangmodell - utmarkt for avancerad kodgenerering"
+    },
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-70B": {
+      "description": "Premium 70B parameter resonemangmodell - bast for tavlingsprogrammering och komplex analys"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med destillerad resonemangformaga",
+    "codeGeneration": "Generera kompletta kodfunktioner med kedjetanke-resonemang",
+    "codeReview": "Automatiserad kodgranskning med djup resonemangbaserad analys",
+    "codeExplanation": "Steg-for-steg kodforklaringar med transparenta resonemangsspar",
+    "chainOfThought": "Inbyggt kedjetanke-resonemang med <think>-tokens",
+    "instructionTuned": "Instruktionsjusterad via kunskapsdestillering fran DeepSeek-R1",
+    "multiLanguageSupport": "Stod for 13+ programmeringssprak",
+    "streaming": "Realtidsstromning av svar inklusive resonemangsspar",
+    "contextWindow": "128K tokens kontextfonster for forstaelse av stora kodbaser",
+    "openAICompatible": "OpenAI-kompatibel API-slutpunkt for enkel integration",
+    "functionCalling": "Funktionsanropsstod for verktygsstott kodgenerering",
+    "multipleModelSizes": "Tillganglig i 1.5B, 7B, 14B, 32B och 70B parameterstorlekar",
+    "competitiveProgramming": "CodeForces 1691-betyg pa 70B-modell for tavlingsprogrammering"
+  }
+}

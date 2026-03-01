@@ -1,0 +1,32 @@
+{
+  "provider": {
+    "name": "OpenAI TTS",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["audio", "tts"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "auto"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-26T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://openai.com",
+    "documentation": "https://platform.openai.com/docs/guides/text-to-speech"
+  }
+}

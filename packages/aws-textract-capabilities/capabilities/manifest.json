@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "AWS Textract",
+    "version": "1.0.0",
+    "apiVersion": "2018-06-27"
+  },
+  "modalities": ["documents"],
+  "supportedLanguages": ["en", "es", "it", "pt", "fr", "de", "nl"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://aws.amazon.com/textract/",
+    "documentation": "https://docs.aws.amazon.com/textract/",
+    "apiDocs": "https://docs.aws.amazon.com/textract/latest/dg/API_Reference.html"
+  },
+  "authentication": {
+    "type": "aws_credentials",
+    "required": true,
+    "description": "AWS Access Key ID and Secret Access Key"
+  }
+}

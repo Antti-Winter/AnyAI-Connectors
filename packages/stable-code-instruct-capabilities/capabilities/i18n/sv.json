@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "name": "StableCodeInstruct",
+    "description": "Kompakt instruktionsjusterad kodgenereringsmodell av Stability AI, designad för kantberäkning"
+  },
+  "description": {
+    "summary": "Stable Code Instruct 3B är en 2.7B parameter instruktionsjusterad kodgenereringsmodell som använder DPO- och SFT-träningsmetoder",
+    "detailed": "Stable Code Instruct 3B är utvecklad av Stability AI som en kompakt kodgenereringsmodell tränad med 1.3 biljoner tokens. Modellen använder Direct Preference Optimization (DPO) och 16K kontextfönster.",
+    "whenToUse": "Använd Stable Code Instruct 3B när du behöver snabb och exakt kodgenerering på små enheter eller kantberäkning",
+    "whenNotToUse": "Använd inte för mycket komplexa kodningsuppgifter där en större modell skulle vara mer exakt",
+    "bestFor": "Snabb kodgenerering, kantberäkning, SQL-generering, ChatML-baserad instruktionsföljning",
+    "worstFor": "Mycket komplexa kodningsuppgifter som kräver större modellkapacitet",
+    "quickDecisionGuide": "Välj Stable Code Instruct för snabb kodgenerering med en kompakt modell",
+    "expectedResponseTime": "1-5 sekunder tack vare kompakt storlek",
+    "costEstimatePerUse": "Gratis via Hugging Face Inference API"
+  },
+  "strengths": {
+    "compactSize": "Kompakt 2.7B parameter modell för snabb inferens",
+    "dpoTraining": "DPO-träning för utmärkt instruktionsföljning",
+    "edgeDeployment": "Designad för kantberäkning och bärbara enheter",
+    "contextWindow": "16K tokens kontextfönster",
+    "multiLanguage": "Stöd för 13+ programmeringsspråk",
+    "freeTier": "Helt gratis via Hugging Face",
+    "sqlSupport": "Utmärkt SQL-generering"
+  },
+  "limitations": {
+    "modelSize": "Mindre modell än konkurrenter (2.7B vs 15B+)",
+    "rateLimits": "Hugging Face-begränsningar med gratis prenumeration",
+    "commercialLicense": "Kommersiell användning kräver Stability AI-medlemskap ($20/mån)"
+  },
+  "models": {
+    "stabilityai/stable-code-instruct-3b": {
+      "name": "Stable Code Instruct 3B",
+      "description": "2.7B parameter instruktionsjusterad modell med DPO- och SFT-träning för exakt kodgenerering"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med DPO-optimerad precision",
+    "codeGeneration": "Generering av fullständig kod från naturliga språkinstruktioner",
+    "codeReview": "Automatisk kodgranskning med feldetektering",
+    "codeExplanation": "Förklaring av kodens funktionalitet på naturligt språk",
+    "fillInTheMiddle": "FIM-stöd för inline-kodkompletteringar",
+    "instructionTuned": "DPO + SFT -träning för överlägsen instruktionsföljning",
+    "multiLanguageSupport": "Stöd för 13+ programmeringsspråk",
+    "streaming": "Realtidsströmning av svar",
+    "edgeDeployment": "Kompakt 2.7B modell för kantberäkning och bärbara enheter",
+    "contextWindow": "16K tokens kontextfönster",
+    "huggingFaceIntegration": "Sömlös Hugging Face Inference API-integration",
+    "sqlGeneration": "Exakt SQL-kodgenerering",
+    "customizableParameters": "Justerbar temperatur, tokenantal och kompletteringar"
+  }
+}

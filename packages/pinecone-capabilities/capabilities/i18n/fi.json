@@ -1,0 +1,83 @@
+{
+  "provider": {
+    "name": "Pinecone",
+    "description": "Hallinnoitu vektoritietokanta RAG- ja semanttisen haun sovelluksiin",
+    "tagline": "Vektoritietokanta älykkäämpien AI-sovellusten rakentamiseen"
+  },
+  "models": {
+    "serverless": {
+      "name": "Serverless-indeksi",
+      "description": "Automaattisesti skaalautuva serverless-vektori-indeksi käyttöperusteisella hinnoittelulla. Täydellinen vaihtelevalle kuormalle tai aloittaessasi vektorihaun."
+    },
+    "serverless-enterprise": {
+      "name": "Serverless-indeksi (Enterprise)",
+      "description": "Yritystason serverless-indeksi 99,95% SLA:lla, ammattilaistuesta ja omistetulla tilienhallinnalla."
+    },
+    "pod-p1-x1": {
+      "name": "Pod-indeksi (p1.x1)",
+      "description": "Suorituskykyoptimoitu pod omilla resursseilla. Ihanteellinen tuotantokäyttöön joka vaatii johdonmukaisen alhaisen viiveen."
+    },
+    "pod-s1-x1": {
+      "name": "Pod-indeksi (s1.x1)",
+      "description": "Tallennusoptimoitu pod kustannustehokkaaseen suurten vektoriaineistojen tallennukseen hyvällä suorituskyvyllä."
+    }
+  },
+  "features": {
+    "serverlessArchitecture": {
+      "name": "Serverless-arkkitehtuuri",
+      "description": "Automaattisesti skaalautuvat serverless-indeksit, jotka skaalautuvat laskenta-arvoa erikseen tallennuksesta. Maksa vain siitä mitä käytät ilman infrastruktuurin hallintaa."
+    },
+    "podBasedIndexes": {
+      "name": "Pod-pohjaiset indeksit",
+      "description": "Omistetut pod-pohjaiset indeksit ennustettavalla suorituskyvyllä ja hinnoittelulla. Valitse suorituskykyoptimoitu (p1) tai tallennusoptimoitu (s1)."
+    },
+    "hybridSearch": {
+      "name": "Hybridihaku",
+      "description": "Yhdistä semanttinen vektorihaku avainsana-BM25-hakuun paremman relevanssin saavuttamiseksi. Saat molempien hyödyt."
+    },
+    "metadataFiltering": {
+      "name": "Metadatan suodatus",
+      "description": "Suodata hakutuloksia metadata-attribuuteilla ennen semanttista hakua. Tuki monimutkaiselle boolean-logiikalle ja useille operaattoreille."
+    },
+    "namespaces": {
+      "name": "Nimiavaruudet",
+      "description": "Loogiset osiot indeksin sisällä moniasiakasuuteen, datan eristämiseen ja tehokkaaseen kyselyyn. Täydellinen SaaS-sovelluksille."
+    },
+    "reranking": {
+      "name": "Uudelleenluokittelu",
+      "description": "Lisää ylimääräinen tarkkuuskerros rerankerilla kasvattaaksesi relevantimpien osumien merkitystä cross-encoder-malleilla."
+    },
+    "backupsAndRestores": {
+      "name": "Varmuuskopiot ja palautukset",
+      "description": "Luo ajankohdan varmuuskopiot indekseistäsi ja palauta ne nopeasti alueiden välillä."
+    },
+    "vectorOperations": {
+      "name": "Vektorioperaatiot",
+      "description": "Täydelliset CRUD-operaatiot vektoreille sisältäen upsert, query, fetch, update, delete ja list. Tuki erä-operaatioille."
+    },
+    "similarityMetrics": {
+      "name": "Samankaltaisuusmetriikat",
+      "description": "Valitse cosine, euclidean tai dotproduct samankaltaisuusmetriikka käyttötapauksesi perusteella."
+    },
+    "multiCloudSupport": {
+      "name": "Monipilvituki",
+      "description": "Asenna indeksejä AWS:ssä, Azuressa ja Google Cloud Platformissa useilla alueilla maailmanlaajuisesti."
+    },
+    "realTimeIndexing": {
+      "name": "Reaaliaikainen indeksointi",
+      "description": "Vektorit indeksoidaan reaaliajassa alle 100ms viiveellä upsertista kyselyyn."
+    },
+    "sdkSupport": {
+      "name": "SDK-tuki",
+      "description": "Viralliset SDK:t Pythonille, Node.js/TypeScriptille, Javalle ja Go:lle tyyppiturvallisilla API:lla ja sisäänrakennetulla virheidenkäsittelyllä."
+    },
+    "securityAndCompliance": {
+      "name": "Turvallisuus ja vaatimustenmukaisuus",
+      "description": "SOC 2 Type II -sertifioitu, GDPR-yhteensopiva, levossa ja liikkeellä oleva salaus. Yksityiset päätepisteet ja RBAC Enterpriselle."
+    },
+    "monitoringAndObservability": {
+      "name": "Seuranta ja havaittavuus",
+      "description": "Sisäänrakennettu seuranta reaaliaikaisilla mittareilla, kyselyviiveseurannalla, käyttöanalytiikalla ja kustannusseurannalla."
+    }
+  }
+}

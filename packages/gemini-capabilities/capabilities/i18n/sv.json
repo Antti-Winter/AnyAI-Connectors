@@ -1,0 +1,46 @@
+{
+  "provider": {
+    "name": "Google Gemini",
+    "description": "Avancerade AI-modeller från Google DeepMind"
+  },
+  "models": {
+    "gemini-2.0-flash-exp": {
+      "name": "Gemini 2.0 Flash Experimentell",
+      "description": "Nästa generations multimodal modell med avancerade funktioner",
+      "useCase": "Toppmoderna multimodala uppgifter, video/ljud förståelse, experimentella funktioner"
+    },
+    "gemini-exp-1206": {
+      "name": "Gemini Experimentell 1206",
+      "description": "Experimentell modell med avancerad resonemang",
+      "useCase": "Komplex resonemang, forskning, långa kontext uppgifter (2M tokens)"
+    },
+    "gemini-1.5-pro": {
+      "name": "Gemini 1.5 Pro",
+      "description": "Mest kapabla modellen med 2M kontextfönster",
+      "useCase": "Komplexa uppgifter, långa dokument, multimodal förståelse, forskning"
+    },
+    "gemini-1.5-flash": {
+      "name": "Gemini 1.5 Flash",
+      "description": "Snabb och effektiv modell med stort kontext",
+      "useCase": "Allmänna uppgifter, snabba svar, kostnadseffektiva lösningar"
+    },
+    "gemini-1.5-flash-8b": {
+      "name": "Gemini 1.5 Flash 8B",
+      "description": "Minsta och snabbaste modellen för högvolymuppgifter",
+      "useCase": "Högpresterande applikationer, enkla frågor, massbearbetning"
+    }
+  },
+  "features": {
+    "streaming": "Realtids svarströmning",
+    "toolUse": "Funktionsanrop och verktyg",
+    "vision": "Nativ bildförståelse",
+    "video": "Nativ videoförståelse",
+    "audio": "Nativ ljudförståelse",
+    "contextWindow": "Upp till 2M token kontextfönster",
+    "contextCaching": "Cachning av prefix för 75% kostnadsbesparing",
+    "nativeMultimodal": "Äkta multimodal förståelse",
+    "codeExecution": "Kör Python-kod för beräkningar",
+    "jsonMode": "Tvinga strukturerad JSON-utdata",
+    "safetySettings": "Konfigurerbara säkerhetsfilter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "name": "Google Veo",
+    "description": "Filmisk text-till-video från Google DeepMind"
+  },
+  "models": {
+    "veo-001": {
+      "name": "Veo 1.0",
+      "description": "Högkvalitativ text-till-video upp till 60 sekunder"
+    }
+  },
+  "features": {
+    "textToVideo": "Text-till-video-generering",
+    "highResolution": "Hög upplösning",
+    "cinematicQuality": "Filmisk kvalitet",
+    "longVideos": "Långa videor"
+  }
+}

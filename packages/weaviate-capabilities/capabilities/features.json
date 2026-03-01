@@ -1,0 +1,77 @@
+{
+  "open-source": {
+    "supported": true,
+    "description": "Weaviate is fully open-source under BSD-3-Clause license. No vendor lock-in.",
+    "category": "licensing"
+  },
+  "self-hosted": {
+    "supported": true,
+    "description": "Deploy on your own infrastructure (AWS, GCP, Azure, Kubernetes, Docker, on-premise).",
+    "category": "deployment"
+  },
+  "managed-cloud": {
+    "supported": true,
+    "description": "Fully managed serverless and dedicated cloud instances.",
+    "category": "deployment"
+  },
+  "hybrid-search": {
+    "supported": true,
+    "description": "Combine semantic vector search with keyword BM25 search.",
+    "category": "search"
+  },
+  "graphql-api": {
+    "supported": true,
+    "description": "Native GraphQL query language for flexible data retrieval.",
+    "category": "api"
+  },
+  "grpc-api": {
+    "supported": true,
+    "description": "High-performance gRPC API for faster operations.",
+    "category": "api"
+  },
+  "metadata-filtering": {
+    "supported": true,
+    "description": "Advanced filtering on metadata fields with boolean operators.",
+    "category": "search"
+  },
+  "multi-vectors": {
+    "supported": true,
+    "description": "Store multiple vector representations per object.",
+    "category": "vectors"
+  },
+  "named-vectors": {
+    "supported": true,
+    "description": "Assign names to different vector spaces within the same collection.",
+    "category": "vectors"
+  },
+  "modules": {
+    "supported": true,
+    "description": "Extend Weaviate with custom modules (vectorizers, rerankers, etc.).",
+    "category": "extensibility"
+  },
+  "multi-tenancy": {
+    "supported": true,
+    "description": "Isolate data per tenant within the same collection for SaaS applications.",
+    "category": "data-management"
+  },
+  "replication": {
+    "supported": true,
+    "description": "Data replication for high availability and fault tolerance.",
+    "category": "high-availability"
+  },
+  "backups": {
+    "supported": true,
+    "description": "Automated and manual backup/restore capabilities.",
+    "category": "data-management"
+  },
+  "distance-metrics": {
+    "supported": true,
+    "description": "Support for cosine, euclidean (l2-squared), and dot product metrics.",
+    "category": "vectors"
+  },
+  "multi-cloud": {
+    "supported": true,
+    "description": "Deploy on AWS, Google Cloud Platform, or Microsoft Azure.",
+    "category": "deployment"
+  }
+}

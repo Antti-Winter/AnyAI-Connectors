@@ -1,0 +1,97 @@
+{
+  "provider": {
+    "name": "Weaviate",
+    "version": "1.0.0",
+    "apiVersion": "v3"
+  },
+  "modalities": ["semantic-search", "vector-database"],
+  "supportedLanguages": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "fi",
+    "sv",
+    "da",
+    "no",
+    "cs",
+    "hu",
+    "ro",
+    "tr",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "mr",
+    "gu",
+    "kn",
+    "ml",
+    "ur",
+    "fa",
+    "he",
+    "el",
+    "bg",
+    "uk",
+    "ca",
+    "sk",
+    "sl",
+    "hr",
+    "sr",
+    "lt",
+    "lv",
+    "et"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-10-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://weaviate.io",
+    "documentation": "https://weaviate.io/developers/weaviate",
+    "apiDocs": "https://weaviate.io/developers/weaviate/api",
+    "sdkDocs": "https://weaviate.io/developers/weaviate/client-libraries/typescript",
+    "github": "https://github.com/weaviate/weaviate"
+  },
+  "authentication": {
+    "type": "api_key_or_none",
+    "required": false,
+    "description": "API key for Weaviate Cloud instances. Not required for self-hosted local instances."
+  },
+  "rateLimits": {
+    "serverless": {
+      "dimensions": "Pay per million vector dimensions stored",
+      "queries": "Based on compute usage",
+      "storage": "Pay per GB per month"
+    },
+    "selfHosted": {
+      "description": "No rate limits - depends on your infrastructure"
+    }
+  },
+  "features": {
+    "openSource": true,
+    "selfHosted": true,
+    "managedCloud": true,
+    "hybridSearch": true,
+    "metadataFiltering": true,
+    "graphqlAPI": true,
+    "grpcAPI": true,
+    "multiVectors": true,
+    "namedVectors": true,
+    "multiTenancy": true,
+    "replication": true,
+    "backups": true,
+    "modules": true,
+    "multiCloud": true
+  }
+}

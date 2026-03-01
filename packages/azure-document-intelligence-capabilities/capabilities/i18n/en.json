@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure Document Intelligence",
+    "description": "Microsoft Azure's AI-powered document processing service with GPT-4o OCR"
+  },
+  "models": {
+    "prebuilt-read": {
+      "name": "Read Model",
+      "description": "Optical character recognition for text extraction from documents and images",
+      "useCase": "Text extraction, OCR, document digitization"
+    },
+    "prebuilt-layout": {
+      "name": "Layout Model",
+      "description": "Extract text, tables, selection marks, and document structure",
+      "useCase": "Document analysis, table extraction, structure detection"
+    },
+    "prebuilt-invoice": {
+      "name": "Invoice Model",
+      "description": "Extract key information from invoices including vendor, customer, line items, and totals",
+      "useCase": "Invoice processing, accounts payable automation, expense management"
+    },
+    "prebuilt-receipt": {
+      "name": "Receipt Model",
+      "description": "Extract transaction details from receipts",
+      "useCase": "Expense tracking, reimbursement processing, financial record keeping"
+    },
+    "prebuilt-idDocument": {
+      "name": "ID Document Model",
+      "description": "Extract information from identity documents like passports, driver licenses, and ID cards",
+      "useCase": "Identity verification, KYC compliance, customer onboarding"
+    },
+    "prebuilt-businessCard": {
+      "name": "Business Card Model",
+      "description": "Extract contact information from business cards",
+      "useCase": "Contact management, CRM integration, networking"
+    },
+    "prebuilt-contract": {
+      "name": "Contract Model",
+      "description": "Extract key information from contracts including parties, dates, and terms",
+      "useCase": "Contract management, legal document processing, compliance"
+    }
+  },
+  "features": {
+    "ocrExtraction": "OCR text extraction with GPT-4o and Mistral",
+    "layoutAnalysis": "Document structure and layout analysis",
+    "prebuiltModels": "Pre-trained models for common document types",
+    "customModels": "Train custom models with 5+ documents",
+    "multiPageProcessing": "Process multi-page documents (up to 2000 pages)",
+    "multiLanguage": "Support for 100+ languages",
+    "tables": "Table extraction with structure and confidence",
+    "keyValuePairs": "Form field extraction",
+    "signatures": "Signature detection",
+    "barcodes": "Barcode and QR code detection",
+    "containerDeployment": "On-premises deployment via containers",
+    "batchProcessing": "Batch processing for high volume",
+    "realTimeProcessing": "Real-time synchronous processing",
+    "documentClassification": "Automatic document type classification",
+    "highResolution": "Process high-resolution documents up to 50MB"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "provider": {
+    "name": "Hive Moderation",
+    "description": "Visuell innehållsmoderering med <200ms svarstid och 100M+ träningsannoteringar"
+  },
+  "features": {
+    "visualModeration": "Visuell innehållsmoderering för bilder och videor",
+    "fastResponse": "Svarstid under 200ms för bilder",
+    "comprehensiveCategories": "25+ underklasser över 5 huvudkategorier",
+    "freeTier": "V3 Playground med 100 förfrågningar/dag begränsning"
+  },
+  "categories": {
+    "sexual": "Sexuellt innehåll och nakenhet",
+    "sexual/minors": "Detektion av barns säkerhet",
+    "violence": "Våld och vapen",
+    "violence/graphic": "Blodigt och grafiskt våld",
+    "hate": "Hatsymboler och extremistbilder",
+    "harassment": "Mobbning och trakasserier",
+    "self-harm": "Självskadebeteende och självmordsinnehåll",
+    "illicit": "Droger och olagliga ämnen"
+  },
+  "useCases": [
+    "Moderering av användargenererat innehåll",
+    "Övervakning av liveströmmar",
+    "Skydd av sociala medieplattformar",
+    "Säkerhet för onlinemarknadsplatser",
+    "Moderering av gemenskapsforum"
+  ]
+}

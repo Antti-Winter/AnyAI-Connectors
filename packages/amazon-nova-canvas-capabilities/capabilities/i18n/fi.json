@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Amazon Nova Canvas",
+    "description": "AWS Bedrockin kuvagenerointipalvelu verkkokauppaan, mainontaan ja brändiyhtenäisiin visuaaleihin"
+  },
+  "models": {
+    "amazon.nova-canvas-v1:0": {
+      "description": "Perusmalli laadukkaan kuvagenerointiin 2Kx2K-resoluutiolla, virtuaalikokeilulla, tarkalla muokkauksella ja yritysominaisuuksilla"
+    }
+  },
+  "features": {
+    "textToImage": "Generoi kuvia tekstikuvauksista",
+    "inpainting": "Muokkaa tiettyjä alueita maskien sisällä",
+    "outpainting": "Laajenna kuvia rajojen ulkopuolelle",
+    "backgroundRemoval": "Poista taustat automaattisesti",
+    "virtualTryOn": "Kokeile vaatteita ja tuotteita virtuaalisesti",
+    "colorGuidedGeneration": "Käytä väripaletteja ohjaamaan generointia",
+    "imageVariation": "Luo variaatioita ja tyylitehostei ta",
+    "customDimensions": "Mukautetut kuvamitat (320-4096px)",
+    "stylePresets": "8 esikoulutettua taiteellista tyyliä",
+    "invisibleWatermarks": "Sisäänrakennettu sisällön aitous",
+    "brandCustomization": "Hienosäädä brändiyhtenäisyyteen",
+    "promptGuidance": "Yksityiskohtaiset kehotteet enintään 5000 merkkiä",
+    "seedControl": "Toistettavat tulokset siemenillä",
+    "maskBasedEditing": "Kehotepohjainen tai kuva-pohjainen peittäminen"
+  },
+  "useCases": {
+    "ecommerce": "Tuotteiden visualisointi ja virtuaalinen sovitus",
+    "advertising": "Brändiyhtenäiset markkinointimateriaalit",
+    "contentCreation": "Laadukkaan visuaalisen sisällön tuottaminen",
+    "imageEditing": "Ammattimainen kuvankäsittely ja parannustyökalut"
+  }
+}

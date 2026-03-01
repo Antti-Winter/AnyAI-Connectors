@@ -1,0 +1,30 @@
+{
+  "textToVideo": {
+    "supported": true,
+    "description": "Generate videos from text prompts (up to 10 seconds)"
+  },
+  "imageToVideo": {
+    "supported": true,
+    "description": "Animate static images with camera movements"
+  },
+  "cameraControls": {
+    "supported": true,
+    "description": "Zoom, pan, rotate, and tilt effects via prompt engineering"
+  },
+  "negativePrompts": {
+    "supported": true,
+    "description": "Specify what to exclude from generation"
+  },
+  "seedControl": {
+    "supported": true,
+    "description": "Reproducible results with seed values"
+  },
+  "webhookSupport": {
+    "supported": true,
+    "description": "Receive notifications when jobs complete"
+  },
+  "asyncGeneration": {
+    "supported": true,
+    "description": "HTTP polling for job status"
+  }
+}

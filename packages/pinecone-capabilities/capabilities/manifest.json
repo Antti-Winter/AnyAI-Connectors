@@ -1,0 +1,90 @@
+{
+  "provider": {
+    "name": "Pinecone",
+    "version": "1.0.0",
+    "apiVersion": "2025-04"
+  },
+  "modalities": ["semantic-search", "vector-database"],
+  "supportedLanguages": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar",
+    "fi",
+    "sv",
+    "da",
+    "no",
+    "cs",
+    "hu",
+    "ro",
+    "tr",
+    "th",
+    "vi",
+    "id",
+    "ms",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "mr",
+    "gu",
+    "kn",
+    "ml",
+    "ur",
+    "fa",
+    "he",
+    "el",
+    "bg",
+    "uk",
+    "ca",
+    "sk",
+    "sl",
+    "hr",
+    "sr",
+    "lt",
+    "lv",
+    "et"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-10-30T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://www.pinecone.io",
+    "documentation": "https://docs.pinecone.io",
+    "apiDocs": "https://docs.pinecone.io/reference/api/introduction",
+    "sdkDocs": "https://sdk.pinecone.io/typescript/"
+  },
+  "authentication": {
+    "type": "api_key",
+    "required": true,
+    "description": "Pinecone API key from console.pinecone.io"
+  },
+  "rateLimits": {
+    "serverless": {
+      "readUnits": "Pay per million read units",
+      "writeUnits": "Pay per million write units",
+      "storage": "Pay per GB per month"
+    },
+    "pods": {
+      "description": "Fixed pod-based pricing with dedicated resources"
+    }
+  },
+  "features": {
+    "serverless": true,
+    "podBased": true,
+    "hybridSearch": true,
+    "metadataFiltering": true,
+    "namespaces": true,
+    "reranking": true,
+    "backups": true,
+    "multiCloud": true
+  }
+}

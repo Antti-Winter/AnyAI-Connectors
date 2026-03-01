@@ -1,0 +1,63 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Intelligent code completion with Fill-in-the-Middle (FIM) support using special tokens"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Generate complete code functions and classes from natural language"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Automated code review with issue detection and suggestions"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Explain code functionality in natural language"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support using StarCoder special tokens (<fim_prefix>, <fim_suffix>, <fim_middle>) for inline code completion"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 80+ programming languages trained on The Stack dataset",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Up to 16K token context window (8K for StarCoder 1, 16K for StarCoder2)",
+    "contextWindow": 16384
+  },
+  "groupedQueryAttention": {
+    "supported": true,
+    "description": "Grouped Query Attention (GQA) in StarCoder2 models for improved efficiency and throughput"
+  },
+  "multiQueryAttention": {
+    "supported": true,
+    "description": "Multi-Query Attention (MQA) in StarCoder 1 for fast inference with single key-value head"
+  },
+  "multipleModelSizes": {
+    "supported": true,
+    "description": "Available in 3B, 7B, 15B, and 15.5B parameter sizes across StarCoder and StarCoder2",
+    "sizes": ["3B", "7B", "15B", "15.5B"]
+  }
+}

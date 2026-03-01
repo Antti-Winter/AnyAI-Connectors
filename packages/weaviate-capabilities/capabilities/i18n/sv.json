@@ -1,0 +1,108 @@
+{
+  "provider": {
+    "name": "Weaviate",
+    "description": "Öppen källkod vektordatabas med GraphQL API, hybridsökning och flexibla distributionsalternativ",
+    "tagline": "Den AI-nativa vektordatabasen som ger dig kontroll"
+  },
+  "models": {
+    "self-hosted": {
+      "name": "Självhostad (Öppen Källkod)",
+      "description": "Gratis öppen källkod vektordatabas som kan distribueras på vilken infrastruktur som helst. Full kontroll, ingen leverantörslåsning, alla funktioner upplåsta."
+    },
+    "serverless-sandbox": {
+      "name": "Weaviate Cloud Sandbox",
+      "description": "Gratis 14-dagars serverlös instans perfekt för inlärning, prototyping och utvärdering av Weaviate innan produktionsdistribution."
+    },
+    "serverless-standard": {
+      "name": "Serverless Cloud (Standard)",
+      "description": "Betala-per-användning hanterad serverlös vektordatabas med autoskalning. Idealisk för varierande arbetsbelastningar och växande applikationer."
+    },
+    "enterprise-dedicated": {
+      "name": "Enterprise Cloud (Dedikerad)",
+      "description": "Dedikerad hanterad instans med 99,95% SLA, premiumsupport, avancerade funktioner och årsavtal för förutsägbara kostnader."
+    },
+    "byoc": {
+      "name": "Bring Your Own Cloud (BYOC)",
+      "description": "Weaviate hanterar din databas inom ditt AWS-, GCP- eller Azure-konto. Bästa av två världar: hanterad tjänst med datalokaliseringskontroll."
+    }
+  },
+  "features": {
+    "openSource": {
+      "name": "Öppen Källkod",
+      "description": "Weaviate är helt öppen källkod under BSD-3-Clause-licens. Ladda ner, distribuera och anpassa fritt utan leverantörslåsning."
+    },
+    "selfHosted": {
+      "name": "Självhostad Distribution",
+      "description": "Distribuera på din egen infrastruktur: AWS, GCP, Azure, Kubernetes, Docker eller egna servrar. Du äger din data helt."
+    },
+    "managedCloud": {
+      "name": "Hanterad Molntjänst",
+      "description": "Fullständigt hanterade serverlösa och dedikerade molninstanser. Weaviate hanterar infrastruktur, skalning, uppdateringar och övervakning."
+    },
+    "hybridSearch": {
+      "name": "Hybridsökning",
+      "description": "Kombinera semantisk vektorsökning med nyckelord BM25-sökning. Alpha-parameter styr balansen från ren nyckelordssökning (0) till ren vektorsökning (1)."
+    },
+    "graphqlAPI": {
+      "name": "GraphQL API",
+      "description": "Inbyggt GraphQL-frågespråk för flexibel, precis datahämtning. Hämta exakt vad du behöver med nästlade frågor och filter."
+    },
+    "grpcAPI": {
+      "name": "gRPC API",
+      "description": "Högpresterande gRPC API för snabbare batchoperationer och realtidsapplikationer. Betydligt snabbare än REST för stora dataset."
+    },
+    "metadataFiltering": {
+      "name": "Metadatafiltrering",
+      "description": "Avancerad filtrering på metadatafält med booleska operatorer (AND, OR, NOT, Equal, GreaterThan, LessThan, etc.)."
+    },
+    "multiVectors": {
+      "name": "Flera Vektorer",
+      "description": "Lagra flera vektorrepresentationer per objekt för olika inbäddningsmodeller eller modaliteter (text, bild, ljud)."
+    },
+    "namedVectors": {
+      "name": "Namngivna Vektorer",
+      "description": "Tilldela namn till olika vektorutrymmen inom samma samling. Fråga specifika inbäddningar efter namn."
+    },
+    "modules": {
+      "name": "Modulär Arkitektur",
+      "description": "Utöka Weaviate med anpassade moduler: vektoriserare (OpenAI, Cohere, Hugging Face), rankers eller egna anpassade moduler."
+    },
+    "multiTenancy": {
+      "name": "Multitenancy",
+      "description": "Isolera data per hyresgäst inom samma samling för SaaS-applikationer. Effektiv resursdelning med dataisolering."
+    },
+    "replication": {
+      "name": "Replikering",
+      "description": "Datareplikering över flera noder för hög tillgänglighet, feltolerans och katastrofåterställning."
+    },
+    "backups": {
+      "name": "Säkerhetskopior & Återställning",
+      "description": "Automatiska och manuella säkerhetskopierings- och återställningsfunktioner. Skydda din data med schemalagda säkerhetskopior till molnlagring."
+    },
+    "distanceMetrics": {
+      "name": "Avståndsmått",
+      "description": "Stöd för cosinus, euklidiska (l2-kvadrerade) och punktprodukt avståndsmått. Välj bästa mått för dina inbäddningar."
+    },
+    "multiCloud": {
+      "name": "Multi-Cloud Support",
+      "description": "Distribuera på AWS, Google Cloud Platform eller Microsoft Azure. Välj molnleverantör som passar dina behov."
+    }
+  },
+  "useCases": {
+    "ragApplications": "Retrieval-Augmented Generation (RAG) för LLM-applikationer",
+    "semanticSearch": "Semantisk sökning över dokument, kunskapsbaser och innehållsbibliotek",
+    "recommendationSystems": "Produkt-, innehålls- och mediarekommendationsmotorer",
+    "imageSimilarity": "Bild- och videolikhetssökning",
+    "anomalyDetection": "Anomali- och bedrägeridetektering med vektorrepresentationer",
+    "knowledgeGraphs": "AI-drivna kunskapsgrafer med vektorsökning"
+  },
+  "advantages": {
+    "openSource": "100% öppen källkod - aldrig leverantörslåsning",
+    "flexibility": "Distribuera var som helst: moln, lokalt eller eget Kubernetes-kluster",
+    "graphql": "GraphQL API ger precis, flexibel datahämtning",
+    "hybridSearch": "Äkta hybridsökning kombinerar semantisk och nyckelordsmatchning",
+    "modular": "Utökbar arkitektur med anpassade moduler och vektoriserare",
+    "performance": "gRPC API för högpresterande batchoperationer",
+    "freeTier": "Gratis självhostad option med alla funktioner upplåsta"
+  }
+}

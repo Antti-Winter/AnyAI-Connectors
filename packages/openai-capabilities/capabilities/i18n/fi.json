@@ -1,0 +1,42 @@
+{
+  "provider": {
+    "name": "OpenAI",
+    "description": "Johtava tekoälyalusta OpenAI:lta"
+  },
+  "models": {
+    "gpt-4o": {
+      "name": "GPT-4o",
+      "description": "Tehokkain multimodaalinen malli",
+      "useCase": "Monimutkainen analyysi, multimodaalinen ymmärrys, edistynyt päättely"
+    },
+    "gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Nopea ja edullinen pieni malli",
+      "useCase": "Nopeat kyselyt, kustannustehokkaat ratkaisut, korkean suorituskyvyn sovellukset"
+    },
+    "gpt-4-turbo": {
+      "name": "GPT-4 Turbo",
+      "description": "Edellisen sukupolven lippulaivamalli",
+      "useCase": "Yleistarkoitukselliset tehtävät, tasapainoinen suorituskyky"
+    },
+    "gpt-4": {
+      "name": "GPT-4",
+      "description": "Alkuperäinen GPT-4 malli",
+      "useCase": "Monimutkainen päättely, erikoistuneet tehtävät"
+    },
+    "gpt-3.5-turbo": {
+      "name": "GPT-3.5 Turbo",
+      "description": "Nopea ja kustannustehokas malli",
+      "useCase": "Yksinkertaiset tehtävät, suuren volyymin käsittely, kustannusherkkät sovellukset"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "toolUse": "Funktioiden kutsuminen ja työkalujen käyttö",
+    "vision": "Kuvien ymmärtäminen ja analysointi",
+    "jsonMode": "Rakenteellinen JSON-tulostemuoto",
+    "structuredOutputs": "Tiukka skeemapohjainen tulostus",
+    "contextWindow": "128K tokenin konteksti-ikkuna",
+    "embeddings": "Tekstiupotukset semanttiseen hakuun"
+  }
+}

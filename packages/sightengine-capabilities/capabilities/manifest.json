@@ -1,0 +1,35 @@
+{
+  "provider": {
+    "name": "Sightengine",
+    "version": "1.0.0",
+    "apiVersion": "1.0"
+  },
+  "modalities": ["text", "image", "video"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "authentication": {
+    "type": "api_user_secret",
+    "required": true,
+    "description": "API user ID and secret required from Sightengine"
+  },
+  "rateLimits": {
+    "requestsPerSecond": 10,
+    "description": "Standard plan: 10 requests/second limit"
+  },
+  "lastUpdated": "2025-10-30T00:00:00Z"
+}

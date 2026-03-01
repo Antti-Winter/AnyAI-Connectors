@@ -1,0 +1,49 @@
+{
+  "provider": {
+    "name": "Suno AI",
+    "description": "Avancerad AI-musikgenerering med realistiska sångröster"
+  },
+  "models": {
+    "chirp-v5": {
+      "name": "Suno V5",
+      "description": "Senaste modellen med förbättrad kvalitet, tonala variationer och kreativa tillvägagångssätt",
+      "useCase": "Högkvalitativ musikproduktion, sånggenerering, polerade studiospår"
+    },
+    "chirp-v4-5-plus": {
+      "name": "Suno V4.5 Plus",
+      "description": "Mest avancerade v4-modellen med rikare tonal variation",
+      "useCase": "Premiummusikgenerering, komplexa kompositioner, rika ljudlandskap"
+    },
+    "chirp-v4-5": {
+      "name": "Suno V4.5",
+      "description": "Utmärkt promptförståelse med snabbare generering",
+      "useCase": "Snabb musikgenerering, promptdrivna kompositioner, snabba iterationer"
+    },
+    "chirp-v4": {
+      "name": "Suno V4",
+      "description": "Förbättrad sångkvalitet",
+      "useCase": "Sångfokuserade spår, sånggenerering, lyriskt innehåll"
+    },
+    "chirp-v3-5": {
+      "name": "Suno V3.5",
+      "description": "Bättre låtstruktur med tydlig vers-refräng",
+      "useCase": "Strukturerade låtar, traditionella låtformat, vers-refräng-mönster"
+    }
+  },
+  "features": {
+    "asyncGeneration": "Asynkron musikgenerering med uppgiftsförfrågan",
+    "vocalGeneration": "Naturlig sånggenerering med realistisk sång (ELO 1293)",
+    "instrumentalMode": "Generera endast instrumentala spår",
+    "customMode": "Avancerad kontroll över musikgenereringen",
+    "lyricsGeneration": "AI-genererade texter eller anpassade texter (gratis)",
+    "semanticControl": "Kontrollera musik genom semantiska uppmaningar",
+    "videoGeneration": "Generera musikvideor med visualiseringar (gratis)",
+    "stemExport": "Flerkanals ljudexport för V5",
+    "extendGeneration": "Förläng befintliga spår",
+    "coverGeneration": "Transformera ljud till nya stilar",
+    "vocalRemoval": "Separera sång och instrument",
+    "formatConversion": "Konvertera spår till WAV-format",
+    "webhookCallbacks": "Realtidsnotifieringar när uppgifter slutförs",
+    "commercialUse": "Vattenstämpelfri utmatning för kommersiellt bruk"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "provider": {
+    "name": "Microsoft Translator",
+    "tagline": "Azure-powered translation with 113+ languages",
+    "description": "Microsoft Translator Text API v3.0 provides translation for 113+ languages using Neural Machine Translation. Best for Microsoft ecosystem integration and budget-conscious projects."
+  },
+  "strengths": [
+    "113+ supported languages",
+    "Neural Machine Translation (NMT) for high quality",
+    "Azure ecosystem integration",
+    "Free tier: 2M characters/month",
+    "Most affordable: $10/M characters"
+  ],
+  "useCases": [
+    "Microsoft ecosystem integration",
+    "Budget-conscious translation",
+    "Azure-native applications",
+    "Enterprise Microsoft stack"
+  ]
+}

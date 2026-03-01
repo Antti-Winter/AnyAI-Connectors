@@ -1,0 +1,40 @@
+{
+  "provider": {
+    "name": "AWS Polly",
+    "description": "Amazon's neural text-to-speech service with 100+ voices in 40+ languages"
+  },
+  "models": {
+    "neural": {
+      "name": "Neural Voices",
+      "description": "High-quality neural TTS voices with natural intonation and expressiveness",
+      "useCase": "General-purpose TTS, conversational AI, content creation, accessibility, voice assistants"
+    },
+    "standard": {
+      "name": "Standard Voices",
+      "description": "Classic concatenative TTS voices for cost-effective speech synthesis",
+      "useCase": "Cost-effective TTS, notifications, announcements, basic applications"
+    },
+    "longForm": {
+      "name": "Long-Form Voices",
+      "description": "Optimized voices for long-form content like audiobooks and podcasts",
+      "useCase": "Audiobooks, podcasts, long-form narration, educational content"
+    },
+    "generative": {
+      "name": "Generative Voices",
+      "description": "Advanced generative AI voices with the most natural and human-like speech quality",
+      "useCase": "Premium applications, conversational AI, customer service, virtual assistants"
+    }
+  },
+  "features": {
+    "ssml": "Full SSML support for prosody, pitch, and pronunciation control",
+    "multilingualSupport": "100+ voices in 40+ languages",
+    "speechMarks": "Word-level timing information for synchronized playback",
+    "lexicons": "Custom pronunciation lexicons for specialized terminology",
+    "prosodyControl": "Control speaking rate, pitch, and volume",
+    "audioFormats": "Multiple audio formats (MP3, OGG Vorbis, PCM)",
+    "customSampleRates": "Flexible sample rates (8-24kHz)",
+    "neuralVoices": "60 high-quality neural voices",
+    "generativeVoices": "26 advanced generative AI voices",
+    "longFormOptimized": "6 voices optimized for long-form content"
+  }
+}

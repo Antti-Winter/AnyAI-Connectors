@@ -1,0 +1,27 @@
+{
+  "provider": {
+    "name": "DeepSeek",
+    "description": "Avancerade AI-modeller med förbättrat resonemang och kostnadseffektiv kontextcache"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Snabbt, icke-tänkande läge av DeepSeek-V3.2-Exp",
+      "useCase": "Allmänna uppgifter, snabba svar, enkla frågor"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Tänkande läge med exponerad resonemangprocess (DeepSeek-V3.2-Exp)",
+      "useCase": "Komplexa resonemanguppgifter som kräver steg-för-steg analys"
+    }
+  },
+  "features": {
+    "streaming": "Realtids svarströmning",
+    "toolUse": "Funktionsanrop och verktyg",
+    "vision": "Bildförståelse stöds inte (endast text)",
+    "contextWindow": "128K token kontextfönster med automatisk cache",
+    "reasoning": "Förbättrade resonemangsfunktioner via deepseek-reasoner",
+    "contextCaching": "Automatisk kontextcache (90% kostnadsminskning vid cache-träffar)",
+    "jsonMode": "Tvinga strukturerad JSON-utdata"
+  }
+}

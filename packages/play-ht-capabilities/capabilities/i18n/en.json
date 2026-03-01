@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "name": "Play.ht",
+    "description": "Ultra-realistic text-to-speech with 900+ voices and 142 languages"
+  },
+  "models": {
+    "Play3-0-mini": {
+      "name": "Play 3.0 Mini",
+      "description": "Fast and cost-effective model for standard quality text-to-speech"
+    },
+    "PlayHT2-0-turbo": {
+      "name": "PlayHT 2.0 Turbo",
+      "description": "Balanced speed and quality with emotion control"
+    },
+    "PlayHT2-0": {
+      "name": "PlayHT 2.0",
+      "description": "Highest quality model with advanced emotion control and 900+ voices"
+    }
+  },
+  "features": {
+    "streaming": "Real-time audio streaming (HTTP and WebSocket)",
+    "voiceCloning": "Voice cloning with 99% accuracy (instant: 30s, professional: 2-3h)",
+    "emotionControl": "Control voice emotion and style with advanced parameters",
+    "multilingualSupport": "142 languages with automatic detection",
+    "multipleVoices": "Access to 900+ ultra-realistic AI voices",
+    "multipleFormats": "MP3, WAV, OGG, FLAC formats",
+    "speedControl": "Adjustable speech speed (0.5x - 2.0x)",
+    "qualityTiers": "Multiple quality tiers (draft, low, medium, high, premium)",
+    "httpStreaming": "HTTP streaming for real-time playback",
+    "webSocketStreaming": "WebSocket streaming for low-latency applications",
+    "voiceFiltering": "Filter voices by language, gender, and style"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "maxTokensPerSecond": 100,
+    "eventTypes": ["content-delta", "message-end"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use",
+    "maxToolsPerRequest": 50,
+    "parallelToolCalls": false,
+    "toolChoiceOptions": ["auto"]
+  },
+  "embeddings": {
+    "supported": true,
+    "description": "Text embeddings with Matryoshka support",
+    "models": ["embed-english-v4.0", "embed-multilingual-v4.0"],
+    "dimensions": [256, 512, 1024, 1536],
+    "matryoshkaSupport": true,
+    "maxBatchSize": 96,
+    "inputTypes": ["search_document", "search_query", "classification", "clustering"]
+  },
+  "rerank": {
+    "supported": true,
+    "description": "Document reranking for improved search",
+    "models": ["rerank-v3.5"],
+    "maxDocuments": 1000,
+    "maxQueryLength": 2048,
+    "multilingualSupport": true
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context window",
+    "maxTokens": 256000,
+    "effectiveContext": 256000
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 10000
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 5,
+    "maxLengthPerSequence": 256
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.3
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0
+  },
+  "topK": {
+    "supported": true,
+    "description": "Top-k sampling",
+    "min": 0,
+    "max": 500,
+    "default": 0
+  },
+  "ragOptimization": {
+    "supported": true,
+    "description": "Optimized for Retrieval-Augmented Generation",
+    "citationSupport": true,
+    "groundingSupport": true,
+    "models": ["command-a-03-2025", "command-r-plus", "command-r"]
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 100+ languages",
+    "languages": 100,
+    "models": [
+      "command-a-03-2025",
+      "command-r-plus",
+      "command-r",
+      "embed-multilingual-v4.0",
+      "rerank-v3.5"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "OpenAI Moderation",
+    "description": "Multimodal content moderation with GPT-4o"
+  },
+  "models": {
+    "omni-moderation-latest": {
+      "description": "Latest multimodal model with enhanced accuracy and additional categories"
+    },
+    "text-moderation-latest": {
+      "description": "Latest text-only model with multilingual support"
+    },
+    "text-moderation-stable": {
+      "description": "Stable text-only model for consistent moderation"
+    }
+  },
+  "features": {
+    "multimodal": "Multimodal text and image moderation",
+    "textModeration": "Comprehensive text content moderation",
+    "imageModeration": "AI-powered image content moderation",
+    "multilingual": "42% improved accuracy across 40+ languages",
+    "categories": "11 comprehensive moderation categories",
+    "categoryScores": "Detailed confidence scores for each category",
+    "customThresholds": "Configurable threshold values",
+    "realtime": "Fast real-time moderation",
+    "freeTier": "Free to use with generous rate limits"
+  }
+}

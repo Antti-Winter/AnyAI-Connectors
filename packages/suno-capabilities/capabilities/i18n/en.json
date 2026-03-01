@@ -1,0 +1,49 @@
+{
+  "provider": {
+    "name": "Suno AI",
+    "description": "Advanced AI music generation with realistic vocals"
+  },
+  "models": {
+    "chirp-v5": {
+      "name": "Suno V5",
+      "description": "Latest model with enhanced quality, tonal variation, and creative approaches",
+      "useCase": "High-quality music production, vocal generation, polished studio tracks"
+    },
+    "chirp-v4-5-plus": {
+      "name": "Suno V4.5 Plus",
+      "description": "Most advanced v4 model with richer tonal variation",
+      "useCase": "Premium music generation, complex compositions, rich soundscapes"
+    },
+    "chirp-v4-5": {
+      "name": "Suno V4.5",
+      "description": "Excellent prompt understanding with faster generation",
+      "useCase": "Fast music generation, prompt-driven compositions, quick iterations"
+    },
+    "chirp-v4": {
+      "name": "Suno V4",
+      "description": "Enhanced vocal quality",
+      "useCase": "Vocal-focused tracks, singing generation, lyrical content"
+    },
+    "chirp-v3-5": {
+      "name": "Suno V3.5",
+      "description": "Better song structure with clear verse/chorus",
+      "useCase": "Structured songs, traditional song formats, verse-chorus patterns"
+    }
+  },
+  "features": {
+    "asyncGeneration": "Asynchronous music generation with task polling",
+    "vocalGeneration": "Natural vocal generation with realistic singing (ELO 1293)",
+    "instrumentalMode": "Generate instrumental-only tracks",
+    "customMode": "Advanced control over music generation",
+    "lyricsGeneration": "AI-generated lyrics or custom lyrics support (free)",
+    "semanticControl": "Control music through semantic prompts",
+    "videoGeneration": "Generate music videos with visualizations (free)",
+    "stemExport": "Multi-stem audio export for V5",
+    "extendGeneration": "Extend existing tracks",
+    "coverGeneration": "Transform audio into new styles",
+    "vocalRemoval": "Separate vocals and instruments",
+    "formatConversion": "Convert tracks to WAV format",
+    "webhookCallbacks": "Real-time notifications when tasks complete",
+    "commercialUse": "Watermark-free output for commercial use"
+  }
+}

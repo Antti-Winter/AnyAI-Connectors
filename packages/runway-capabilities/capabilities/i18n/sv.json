@@ -1,0 +1,39 @@
+{
+  "provider": {
+    "name": "Runway ML",
+    "description": "Avancerad videogenerering med bild-till-video och text-till-video"
+  },
+  "models": {
+    "gen4_turbo": {
+      "name": "Gen-4 Turbo",
+      "description": "Snabb bild-till-video-generering med ~30s bearbetningstid (2-10s varaktighet)"
+    },
+    "gen3a_turbo": {
+      "name": "Gen-3a Turbo",
+      "description": "Högkvalitativ bild-till-video-generering (5s eller 10s varaktighet)"
+    },
+    "veo3": {
+      "name": "Veo3",
+      "description": "Text-till-video med Googles Veo (fast 8s varaktighet)"
+    },
+    "veo3.1": {
+      "name": "Veo3.1",
+      "description": "Avancerad text-till-video med flexibel varaktighet (4s, 6s eller 8s)"
+    },
+    "veo3.1_fast": {
+      "name": "Veo3.1 Fast",
+      "description": "Snabb text-till-video-generering (4s, 6s eller 8s)"
+    }
+  },
+  "features": {
+    "imageToVideo": "Bild-till-video-generering",
+    "textToVideo": "Text-till-video-generering",
+    "asyncGeneration": "Asynkron jobbhantering",
+    "highResolution": "720p och 1080p stöd",
+    "seedControl": "Reproducerbara resultat med frö",
+    "flexibleDuration": "Variabel varaktighetsstöd",
+    "multipleFormats": "MP4 utdataformat",
+    "jobManagement": "Jobbspårning och hantering",
+    "fastProcessing": "Snabb bearbetning med Turbo-modeller"
+  }
+}

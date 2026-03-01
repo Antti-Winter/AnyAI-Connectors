@@ -1,0 +1,80 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "models": ["sonar", "sonar-pro"]
+  },
+  "webSearch": {
+    "supported": true,
+    "description": "Real-time web search integration",
+    "models": ["sonar", "sonar-pro"],
+    "realTime": true,
+    "maxSources": 20
+  },
+  "citations": {
+    "supported": true,
+    "description": "Automatic citations for search results",
+    "models": ["sonar", "sonar-pro"],
+    "sonarCitations": "standard",
+    "sonarProCitations": "enhanced (2x more)"
+  },
+  "domainFiltering": {
+    "supported": true,
+    "description": "Filter search results by specific domains",
+    "models": ["sonar", "sonar-pro"],
+    "examples": ["arxiv.org", "nature.com", "sec.gov"],
+    "maxDomains": 10,
+    "useCase": "Academic research, SEC filings, trusted sources"
+  },
+  "recencyFiltering": {
+    "supported": true,
+    "description": "Filter search results by recency",
+    "models": ["sonar", "sonar-pro"],
+    "options": ["hour", "day", "week", "month", "year"]
+  },
+  "returnImages": {
+    "supported": true,
+    "description": "Return images from search results",
+    "models": ["sonar", "sonar-pro"],
+    "maxImages": 10
+  },
+  "relatedQuestions": {
+    "supported": true,
+    "description": "Generate related questions for follow-up queries",
+    "models": ["sonar", "sonar-pro"],
+    "maxQuestions": 5
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Large context window for complex queries",
+    "sonar": 127072,
+    "sonarPro": 200000
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control (extended range)",
+    "min": 0.0,
+    "max": 2.0,
+    "default": 0.2
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.9
+  },
+  "topK": {
+    "supported": true,
+    "description": "Top-k sampling",
+    "min": 0,
+    "max": 2048,
+    "default": 0
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 4,
+    "maxLengthPerSequence": 256
+  }
+}

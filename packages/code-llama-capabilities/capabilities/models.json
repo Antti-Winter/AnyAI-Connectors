@@ -1,0 +1,102 @@
+{
+  "lastUpdated": "2025-01-28T00:00:00Z",
+  "source": "https://huggingface.co/codellama",
+  "models": [
+    {
+      "id": "codellama/CodeLlama-7b-hf",
+      "name": "Code Llama 7B",
+      "description": "Fast, efficient code generation model with 7B parameters",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2023-09"
+    },
+    {
+      "id": "codellama/CodeLlama-13b-hf",
+      "name": "Code Llama 13B",
+      "description": "Balanced code generation model with 13B parameters",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2023-09"
+    },
+    {
+      "id": "codellama/CodeLlama-34b-hf",
+      "name": "Code Llama 34B",
+      "description": "High-quality code generation model with 34B parameters",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2023-09"
+    },
+    {
+      "id": "codellama/CodeLlama-70b-hf",
+      "name": "Code Llama 70B",
+      "description": "Premium code generation model with 70B parameters for complex tasks",
+      "contextWindow": 16384,
+      "maxOutputTokens": 4096,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": true,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens",
+        "note": "Open-source, free via Hugging Face Inference API (with rate limits)"
+      },
+      "trainingDataCutoff": "2023-09"
+    }
+  ]
+}

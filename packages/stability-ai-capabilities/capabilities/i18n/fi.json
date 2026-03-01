@@ -1,0 +1,54 @@
+{
+  "provider": {
+    "name": "Stability AI",
+    "description": "Edistynyt kuvageneraatio Stable Diffusion -malleilla: Core (tasapainoinen), Ultra (korkein laatu), ja SD3 (edistynyt kontrolli)"
+  },
+  "models": {
+    "stable-image-core": {
+      "name": "Stable Image Core",
+      "description": "Tasapainoinen laatu ja kustannukset yleiskäyttöön",
+      "useCase": "Yleiskäyttöinen kuvageneraatio hyvällä laatu-hinta-suhteella, tyylivalinnoilla ja kuvasuhteen kontrollilla"
+    },
+    "stable-image-ultra": {
+      "name": "Stable Image Ultra",
+      "description": "Korkein laatu ylivoimaisella yksityiskohtaisuudella",
+      "useCase": "Premium-kuvageneraatio maksimaalista laatua, hienoja yksityiskohtia ja fotorealistisia tuloksia varten"
+    },
+    "sd3-medium": {
+      "name": "Stable Diffusion 3 Medium",
+      "description": "SD3 medium-malli edistyneillä ominaisuuksilla",
+      "useCase": "Tasapainoinen SD3-generointi CFG-asteikon, askelkontrollin ja img2img-ominaisuuksien kanssa"
+    },
+    "sd3-large": {
+      "name": "Stable Diffusion 3 Large",
+      "description": "SD3 large-malli korkeimmalla laadulla",
+      "useCase": "Premium SD3-generointi maksimaalista laatua ja edistynyttä parametrikontrollia varten"
+    },
+    "sd3-large-turbo": {
+      "name": "Stable Diffusion 3 Large Turbo",
+      "description": "SD3 large turbo nopeaan, korkealaatuiseen generointiin",
+      "useCase": "Nopea SD3-generointi korkealaatuisena, ihanteellinen reaaliaikaisiin sovelluksiin ja eräkäsittelyyn"
+    }
+  },
+  "features": {
+    "textToImage": "Generoi kuvia tekstikuvauksista",
+    "img2img": "Muunna olemassa olevia kuvia kuvauksien perusteella (vain SD3-mallit, voimakkuus 0.0-1.0)",
+    "inpainting": "Täytä peitetyt alueet kuvauksien perusteella",
+    "outpainting": "Laajenna kuvia niiden rajojen ulkopuolelle (vasen, oikea, ylös, alas)",
+    "controlSketch": "Muunna karkeita luonnoksia hiotuiksi tuloksiksi",
+    "controlStructure": "Säilytä rakenteellinen eheys referenssistä",
+    "controlStyle": "Käytä taiteellista tyyliä referenssikuvasta",
+    "upscaling": "Skaalaa kuvia (konservatiivinen, nopea, luova tila)",
+    "stylePresets": "17 ennalta määriteltyä taiteellista tyyliä (valokuvallinen, anime, 3d-malli, jne.)",
+    "aspectRatios": "Useita kuvasuhteita (1:1, 16:9, 9:16, jne.)",
+    "negativePrompts": "Määritä mitä välttää generoinnissa",
+    "seed": "Deterministinen generointi seed-arvoilla",
+    "cfgScale": "Luokittelijavapaan ohjauksen asteikon kontrolli (SD3)",
+    "steps": "Diffuusio-askelten kontrolli (SD3)",
+    "removeBackground": "Segmentoi etuala ja poista tausta",
+    "searchAndReplace": "Etsi ja korvaa tiettyjä elementtejä",
+    "erase": "Poista objekteja älykkäällä täytöllä",
+    "searchAndRecolor": "Etsi ja värjää tiettyjä elementtejä (hex/RGB värit)",
+    "replaceBackgroundAndRelight": "Vaihda tausta ja säädä valoa (async-operaatio)"
+  }
+}

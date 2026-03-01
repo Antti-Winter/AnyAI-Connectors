@@ -1,0 +1,31 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "deepseek-ai/deepseek-r1": {
+      "input": 0.14,
+      "output": 1.1,
+      "description": "Reasoning model with reinforcement learning"
+    },
+    "meta/meta-llama-3.1-405b-instruct": {
+      "input": 0.95,
+      "output": 0.95,
+      "description": "Meta's flagship 405B parameter model"
+    },
+    "openai/gpt-5": {
+      "input": 3.0,
+      "output": 12.0,
+      "description": "OpenAI's latest flagship model"
+    },
+    "anthropic/claude-4-sonnet": {
+      "input": 3.0,
+      "output": 15.0,
+      "description": "Claude 4 Sonnet on Replicate"
+    }
+  },
+  "notes": [
+    "Pricing varies by model",
+    "Replicate charges based on compute time for some models",
+    "Serverless inference autoscales"
+  ]
+}

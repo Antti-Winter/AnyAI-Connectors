@@ -1,0 +1,113 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time response streaming",
+    "maxTokensPerSecond": 120,
+    "eventTypes": ["content", "tool_call", "usage", "done"]
+  },
+  "toolUse": {
+    "supported": true,
+    "description": "Function calling and tool use",
+    "maxToolsPerRequest": 128,
+    "parallelToolCalls": true,
+    "toolChoiceOptions": ["auto", "any", "none"]
+  },
+  "vision": {
+    "supported": true,
+    "description": "Native image understanding and analysis",
+    "supportedFormats": ["jpeg", "png", "webp", "heic", "heif"],
+    "maxImageSize": 20971520,
+    "maxImagesPerRequest": 3000,
+    "base64Support": true,
+    "urlSupport": false
+  },
+  "video": {
+    "supported": true,
+    "description": "Native video understanding",
+    "supportedFormats": ["mp4", "mov", "avi", "flv", "mpg", "webm", "wmv", "3gpp"],
+    "maxVideoSize": 2147483648,
+    "maxVideoDuration": 3600,
+    "maxVideosPerRequest": 10
+  },
+  "audio": {
+    "supported": true,
+    "description": "Native audio understanding",
+    "supportedFormats": ["wav", "mp3", "aiff", "aac", "ogg", "flac"],
+    "maxAudioSize": 20971520,
+    "maxAudioDuration": 540,
+    "maxAudiosPerRequest": 1
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "Massive context window",
+    "maxTokens": 2097152,
+    "effectiveContext": 2097152
+  },
+  "systemPrompts": {
+    "supported": true,
+    "description": "System-level instructions",
+    "maxLength": 50000
+  },
+  "stopSequences": {
+    "supported": true,
+    "description": "Custom stop sequences",
+    "maxSequences": 5,
+    "maxLengthPerSequence": 500
+  },
+  "temperature": {
+    "supported": true,
+    "description": "Sampling temperature control",
+    "min": 0.0,
+    "max": 2.0,
+    "default": 1.0
+  },
+  "topP": {
+    "supported": true,
+    "description": "Nucleus sampling",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.95
+  },
+  "topK": {
+    "supported": true,
+    "description": "Top-k sampling",
+    "min": 1,
+    "max": 40,
+    "default": null
+  },
+  "contextCaching": {
+    "supported": true,
+    "description": "Cache prefixes for up to 90% cost savings (2.5 models) using GoogleAICacheManager",
+    "minCacheSize": 1024,
+    "maxCacheTTL": 3600,
+    "costSavings": 0.9
+  },
+  "nativeMultimodal": {
+    "supported": true,
+    "description": "True multimodal understanding across text, image, video, audio",
+    "interleavedContent": true,
+    "crossModalReasoning": true
+  },
+  "jsonMode": {
+    "supported": true,
+    "description": "Force JSON output",
+    "strictValidation": true
+  },
+  "safetySettings": {
+    "supported": true,
+    "description": "Configurable safety filters",
+    "categories": [
+      "HARM_CATEGORY_HARASSMENT",
+      "HARM_CATEGORY_HATE_SPEECH",
+      "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "HARM_CATEGORY_DANGEROUS_CONTENT"
+    ],
+    "thresholds": ["BLOCK_NONE", "BLOCK_ONLY_HIGH", "BLOCK_MEDIUM_AND_ABOVE", "BLOCK_LOW_AND_ABOVE"]
+  },
+  "codeExecution": {
+    "supported": true,
+    "description": "Execute Python code for data analysis and computation",
+    "languages": ["python"],
+    "timeout": 30
+  }
+}

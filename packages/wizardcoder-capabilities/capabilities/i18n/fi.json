@@ -1,0 +1,61 @@
+{
+  "provider": {
+    "name": "WizardCoder",
+    "description": "Korkean tarkkuuden instruktioviritetty koodigenerointimalli WizardLM-tiimiltä"
+  },
+  "description": {
+    "summary": "WizardCoder on instruktioviritetty koodigenerointimalli, joka käyttää Evol-Instruct-menetelmää korkean tarkkuuden koodin tuottamiseen",
+    "detailed": "WizardCoder käyttää innovatiivista Evol-Instruct-koulutusmenetelmää, joka tuottaa monimutkaisia koodausohjeita automaattisesti. Malli on saatavilla 15B, 33B ja 34B parametrien kokoisina versioina ja tukee Fill-in-the-Middle (FIM) -toimintoa.",
+    "whenToUse": "Käytä WizardCoderia kun tarvitset tarkkaa koodigenerointia instruktiopohjaisesti, erityisesti boilerplate-koodin automaattiseen tuottamiseen",
+    "whenNotToUse": "Älä käytä erittäin pitkiin kontekstivaatimuksiin (max 16K tokenia) tai reaaliaikaisiin tuotantoympäristöihin ilman omaa hostingia",
+    "bestFor": "Instruktiopohjainen koodigenerointi, boilerplate-tuotanto, koodikatselmointi",
+    "worstFor": "Erittäin suuret kontekstit, reaaliaikainen tuotanto ilman omaa palvelinta",
+    "quickDecisionGuide": "Valitse WizardCoder kun tarvitset tarkkaa instruktiopohjaista koodigenointia ilmaiseksi",
+    "expectedResponseTime": "2-10 sekuntia mallista riippuen",
+    "costEstimatePerUse": "Ilmainen Hugging Face Inference API:n kautta"
+  },
+  "strengths": {
+    "instructionFollowing": "Erinomainen instruktioiden noudattaminen Evol-Instruct-koulutuksen ansiosta",
+    "codeAccuracy": "Korkea koodin tarkkuus HumanEval-testeissä",
+    "boilerplate": "Tehokas boilerplate-koodin automaattinen generointi",
+    "multiLanguage": "Tuki 13+ ohjelmointikielelle",
+    "freeTier": "Täysin ilmainen Hugging Face:n kautta",
+    "fimSupport": "Fill-in-the-Middle tuki inline-täydennyksiin",
+    "multipleModelSizes": "Useita mallikokoja eri tarpeisiin"
+  },
+  "limitations": {
+    "contextWindow": "Rajoitettu konteksti-ikkuna (max 16K tokenia)",
+    "rateLimits": "Hugging Face -rajoitukset ilmaisella tilauksella",
+    "trainingData": "Koulutusdatan aikaraja (2023)",
+    "selfHosting": "Suuremmat mallit vaativat merkittäviä laskentaresursseja"
+  },
+  "models": {
+    "WizardLM/WizardCoder-15B-V1.0": {
+      "name": "WizardCoder 15B V1.0",
+      "description": "15B parametrin instruktioviritetty malli tarkkaan koodigenerointiin"
+    },
+    "WizardLM/WizardCoder-Python-34B-V1.0": {
+      "name": "WizardCoder Python 34B V1.0",
+      "description": "34B parametrin Python-erikoistunut malli asiantuntijatason Python-koodiin"
+    },
+    "WizardLM/WizardCoder-33B-V1.1": {
+      "name": "WizardCoder 33B V1.1",
+      "description": "33B parametrin malli parannetulla suorituskyvyllä kaikissa koodaustehtävissä"
+    }
+  },
+  "features": {
+    "codeCompletion": "Älykäs koodin täydennys instruktioviritetyllä tarkkuudella",
+    "codeGeneration": "Täydellisen koodin generointi luonnollisen kielen ohjeista",
+    "codeReview": "Automaattinen koodikatselmointi virheiden tunnistuksella",
+    "codeExplanation": "Koodin toiminnallisuuden selittäminen luonnollisella kielellä",
+    "fillInTheMiddle": "FIM-tuki inline-kooditäydennyksiin",
+    "instructionTuned": "Evol-Instruct-koulutus erinomaiseen instruktioiden noudattamiseen",
+    "multiLanguageSupport": "Tuki 13+ ohjelmointikielelle",
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "multipleModelSizes": "Saatavilla 15B, 33B ja 34B parametrin kokoisina",
+    "contextWindow": "Jopa 16K tokenin konteksti-ikkuna",
+    "huggingFaceIntegration": "Saumaton Hugging Face Inference API -integraatio",
+    "automatedBoilerplate": "Automaattinen boilerplate-koodin generointi",
+    "customizableParameters": "Säädettävä lämpötila, tokenimäärä ja täydennykset"
+  }
+}

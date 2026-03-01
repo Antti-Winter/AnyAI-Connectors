@@ -1,0 +1,50 @@
+{
+  "name": "@anyai/replicate-video",
+  "version": "1.0.0",
+  "description": "Replicate Video Generation provider for AnyAI (Hailuo 2, Veo 2, Kling 2.5 Turbo Pro, Wan 2.1)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "ai",
+    "video-generation",
+    "replicate",
+    "hailuo",
+    "veo",
+    "kling",
+    "wan",
+    "anyai",
+    "async"
+  ],
+  "author": "AnyAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "replicate": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.13",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

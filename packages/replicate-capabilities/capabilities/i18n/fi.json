@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "Replicate",
+    "description": "Aja avoimen lähdekoodin tekoälymalleja pilvessä"
+  },
+  "models": {
+    "deepseek-ai/deepseek-r1": {
+      "name": "DeepSeek R1",
+      "description": "Päättelymalli koulutettu vahvistusoppimisella"
+    },
+    "meta/meta-llama-3.1-405b-instruct": {
+      "name": "Meta Llama 3.1 405B",
+      "description": "Metan lippulaivamalli 405 miljardin parametrin kielimalli"
+    }
+  },
+  "features": {
+    "streaming": "Reaaliaikainen vastausten suoratoisto",
+    "multiModel": "Pääsy yli 10 000 avoimen lähdekoodin malliin",
+    "serverlessInference": "Automaattisesti skaalautuva palvelimeton päättely"
+  }
+}

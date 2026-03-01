@@ -1,0 +1,87 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Left-to-right code completion with high accuracy across 30 programming languages"
+  },
+  "codeGeneration": {
+    "supported": true,
+    "description": "Code generation from code context and comments"
+  },
+  "codeReview": {
+    "supported": true,
+    "description": "Code review via completion-style prompting"
+  },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Code explanation via completion-style prompting"
+  },
+  "groupedQueryAttention": {
+    "supported": true,
+    "description": "GQA with 24 query heads and 8 KV heads for efficient inference"
+  },
+  "alibiPositions": {
+    "supported": true,
+    "description": "ALiBi positional embeddings for variable-length context support"
+  },
+  "flashAttention": {
+    "supported": true,
+    "description": "Flash Attention support via Triton kernels for optimized GPU inference"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 30 programming languages including TypeScript, Python, Rust, Go, Solidity, Zig",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin",
+      "CSS",
+      "HTML",
+      "Shell",
+      "Scala",
+      "Lua",
+      "Perl",
+      "Haskell",
+      "Julia",
+      "OCaml",
+      "Solidity",
+      "Scheme",
+      "R",
+      "Zig",
+      "SQL",
+      "Racket",
+      "D",
+      "JSX"
+    ]
+  },
+  "streaming": {
+    "supported": true,
+    "description": "Real-time streaming responses for code generation"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "4K token context window (v1.5)",
+    "contextWindow": 4096
+  },
+  "localDeployment": {
+    "supported": true,
+    "description": "Designed for local and edge deployment with compact 3.3B parameter model"
+  },
+  "customizableParameters": {
+    "supported": true,
+    "description": "Configurable temperature, top_p, top_k, and max tokens"
+  },
+  "apacheLicense": {
+    "supported": true,
+    "description": "Apache-2.0 license for both code and model weights (v1.5)"
+  }
+}

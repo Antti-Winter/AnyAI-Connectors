@@ -1,0 +1,42 @@
+{
+  "streaming": {
+    "supported": true,
+    "description": "Real-time audio streaming for low latency applications"
+  },
+  "voiceCloning": {
+    "supported": true,
+    "description": "Clone voices using instant (30s audio) or professional (2-3h audio) mode"
+  },
+  "emotionControl": {
+    "supported": true,
+    "description": "Fine-tune voice emotion with stability, similarity_boost, style, and speaker_boost parameters"
+  },
+  "ssml": {
+    "supported": true,
+    "description": "Speech Synthesis Markup Language support for advanced speech control"
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 70+ languages including auto-detection"
+  },
+  "lowLatency": {
+    "supported": true,
+    "description": "Ultra-low latency (<75ms) with Turbo v2.5 model"
+  },
+  "multipleFormats": {
+    "supported": true,
+    "description": "Support for MP3, WAV, and OGG audio formats"
+  },
+  "customSampleRate": {
+    "supported": true,
+    "description": "Configurable sample rates (e.g., 44.1kHz, 48kHz)"
+  },
+  "speakerBoost": {
+    "supported": true,
+    "description": "Enhance voice clarity and similarity to original"
+  },
+  "languageFiltering": {
+    "supported": true,
+    "description": "Filter available voices by language"
+  }
+}

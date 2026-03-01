@@ -1,0 +1,100 @@
+{
+  "currency": "USD",
+  "unit": "characters",
+  "models": {
+    "eleven_turbo_v2_5": {
+      "input": 0,
+      "output": 0,
+      "description": "Character-based pricing"
+    },
+    "eleven_flash_v2_5": {
+      "input": 0,
+      "output": 0,
+      "description": "Character-based pricing"
+    },
+    "eleven_multilingual_v2": {
+      "input": 0,
+      "output": 0,
+      "description": "Character-based pricing"
+    }
+  },
+  "features": {
+    "tiers": [
+      {
+        "name": "Free",
+        "monthlyPrice": 0,
+        "charactersPerMonth": 10000,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": true,
+          "commercialUse": false
+        }
+      },
+      {
+        "name": "Starter",
+        "monthlyPrice": 5,
+        "charactersPerMonth": 30000,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Creator",
+        "monthlyPrice": 22,
+        "charactersPerMonth": 100000,
+        "features": {
+          "voiceCloning": "instant",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Pro",
+        "monthlyPrice": 99,
+        "charactersPerMonth": 500000,
+        "features": {
+          "voiceCloning": "professional",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Scale",
+        "monthlyPrice": 330,
+        "charactersPerMonth": 2000000,
+        "features": {
+          "voiceCloning": "professional",
+          "apiAccess": true,
+          "commercialUse": true
+        }
+      },
+      {
+        "name": "Business",
+        "monthlyPrice": null,
+        "charactersPerMonth": null,
+        "features": {
+          "voiceCloning": "professional",
+          "apiAccess": true,
+          "commercialUse": true,
+          "customPricing": true
+        }
+      }
+    ],
+    "characterPricing": {
+      "free": 0,
+      "paid": 0.0001
+    },
+    "voiceCloning": {
+      "instant": {
+        "audioRequired": "30 seconds",
+        "includedInPlans": ["Free", "Starter", "Creator", "Pro", "Scale", "Business"]
+      },
+      "professional": {
+        "audioRequired": "2-3 hours",
+        "includedInPlans": ["Pro", "Scale", "Business"]
+      }
+    }
+  }
+}

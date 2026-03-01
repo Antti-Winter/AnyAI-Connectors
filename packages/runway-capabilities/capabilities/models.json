@@ -1,0 +1,119 @@
+{
+  "lastUpdated": "2025-01-25T00:00:00Z",
+  "source": "manual",
+  "models": [
+    {
+      "id": "gen4_turbo",
+      "name": "Gen-4 Turbo",
+      "description": "Fast image-to-video generation with processing time around 30 seconds",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "imageToVideo": true,
+        "textToVideo": false,
+        "asyncGeneration": true,
+        "seedControl": true,
+        "highResolution": true,
+        "minDuration": 2,
+        "maxDuration": 10,
+        "defaultDuration": 5
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.05,
+        "unit": "per second"
+      }
+    },
+    {
+      "id": "gen3a_turbo",
+      "name": "Gen-3a Turbo",
+      "description": "High-quality image-to-video generation",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["image", "video"],
+      "capabilities": {
+        "imageToVideo": true,
+        "textToVideo": false,
+        "asyncGeneration": true,
+        "seedControl": true,
+        "highResolution": true,
+        "allowedDurations": [5, 10]
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.05,
+        "unit": "per second"
+      }
+    },
+    {
+      "id": "veo3",
+      "name": "Veo3",
+      "description": "Text-to-video generation powered by Google's Veo, 8-second videos only",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "video"],
+      "capabilities": {
+        "imageToVideo": false,
+        "textToVideo": true,
+        "asyncGeneration": true,
+        "seedControl": true,
+        "highResolution": true,
+        "fixedDuration": 8
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.05,
+        "unit": "per second"
+      }
+    },
+    {
+      "id": "veo3.1",
+      "name": "Veo3.1",
+      "description": "Advanced text-to-video generation with flexible duration options",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "video"],
+      "capabilities": {
+        "imageToVideo": false,
+        "textToVideo": true,
+        "asyncGeneration": true,
+        "seedControl": true,
+        "highResolution": true,
+        "allowedDurations": [4, 6, 8]
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.05,
+        "unit": "per second"
+      }
+    },
+    {
+      "id": "veo3.1_fast",
+      "name": "Veo3.1 Fast",
+      "description": "Rapid text-to-video generation with flexible duration",
+      "contextWindow": 0,
+      "maxOutputTokens": 0,
+      "supportedModalities": ["text", "video"],
+      "capabilities": {
+        "imageToVideo": false,
+        "textToVideo": true,
+        "asyncGeneration": true,
+        "seedControl": true,
+        "highResolution": true,
+        "allowedDurations": [4, 6, 8],
+        "fastProcessing": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0,
+        "outputTokenPrice": 0.04,
+        "unit": "per second"
+      }
+    }
+  ]
+}

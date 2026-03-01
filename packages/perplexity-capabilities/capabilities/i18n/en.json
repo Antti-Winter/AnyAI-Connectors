@@ -1,0 +1,28 @@
+{
+  "provider": {
+    "name": "Perplexity",
+    "description": "Real-time AI search with citations and web grounding"
+  },
+  "models": {
+    "sonar": {
+      "name": "Sonar",
+      "description": "Lightweight, cost-effective search model with grounding",
+      "useCase": "Quick factual queries, topic summaries, product comparisons, current events"
+    },
+    "sonar-pro": {
+      "name": "Sonar Pro",
+      "description": "Advanced search with double citations and larger context",
+      "useCase": "In-depth research, complex multi-step queries, academic research, professional analysis"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "webSearch": "Real-time web search integration",
+    "citations": "Automatic citations for all search results",
+    "domainFiltering": "Filter by specific domains (academic, SEC filings, trusted sources)",
+    "recencyFiltering": "Filter by recency (hour, day, week, month, year)",
+    "returnImages": "Return images from search results",
+    "relatedQuestions": "Generate related questions for follow-up queries",
+    "contextWindow": "Large context window for complex queries"
+  }
+}

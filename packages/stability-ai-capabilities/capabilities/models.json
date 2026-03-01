@@ -1,0 +1,116 @@
+{
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "source": "https://platform.stability.ai/docs/api-reference",
+  "models": [
+    {
+      "id": "stable-image-core",
+      "name": "Stable Image Core",
+      "description": "Balanced quality and cost for general-purpose image generation",
+      "supportedModalities": ["image"],
+      "capabilities": {
+        "textToImage": true,
+        "stylePresets": true,
+        "negativePrompts": true,
+        "seed": true,
+        "aspectRatio": true
+      },
+      "supportedSizes": ["1024x1024", "1024x1792", "1792x1024"],
+      "supportedFormats": ["png", "webp", "jpeg"],
+      "maxPromptLength": 10000,
+      "pricing": {
+        "currency": "USD",
+        "pricePerImage": 0.03,
+        "unit": "per image"
+      }
+    },
+    {
+      "id": "stable-image-ultra",
+      "name": "Stable Image Ultra",
+      "description": "Highest quality image generation with superior detail",
+      "supportedModalities": ["image"],
+      "capabilities": {
+        "textToImage": true,
+        "highQuality": true,
+        "stylePresets": true,
+        "negativePrompts": true,
+        "seed": true,
+        "aspectRatio": true
+      },
+      "supportedSizes": ["1024x1024", "1024x1792", "1792x1024"],
+      "supportedFormats": ["png", "webp", "jpeg"],
+      "maxPromptLength": 10000,
+      "pricing": {
+        "currency": "USD",
+        "pricePerImage": 0.08,
+        "unit": "per image"
+      }
+    },
+    {
+      "id": "sd3-medium",
+      "name": "Stable Diffusion 3 Medium",
+      "description": "SD3 medium model with advanced capabilities",
+      "supportedModalities": ["image"],
+      "capabilities": {
+        "textToImage": true,
+        "img2img": true,
+        "cfgScale": true,
+        "steps": true,
+        "negativePrompts": true,
+        "seed": true
+      },
+      "supportedSizes": ["1024x1024", "1024x1792", "1792x1024"],
+      "supportedFormats": ["png", "webp", "jpeg"],
+      "maxPromptLength": 10000,
+      "pricing": {
+        "currency": "USD",
+        "pricePerImage": 0.035,
+        "unit": "per image"
+      }
+    },
+    {
+      "id": "sd3-large",
+      "name": "Stable Diffusion 3 Large",
+      "description": "SD3 large model for highest quality",
+      "supportedModalities": ["image"],
+      "capabilities": {
+        "textToImage": true,
+        "img2img": true,
+        "cfgScale": true,
+        "steps": true,
+        "negativePrompts": true,
+        "seed": true
+      },
+      "supportedSizes": ["1024x1024", "1024x1792", "1792x1024"],
+      "supportedFormats": ["png", "webp", "jpeg"],
+      "maxPromptLength": 10000,
+      "pricing": {
+        "currency": "USD",
+        "pricePerImage": 0.065,
+        "unit": "per image"
+      }
+    },
+    {
+      "id": "sd3-large-turbo",
+      "name": "Stable Diffusion 3 Large Turbo",
+      "description": "SD3 large turbo for fast, high-quality generation",
+      "supportedModalities": ["image"],
+      "capabilities": {
+        "textToImage": true,
+        "img2img": true,
+        "cfgScale": true,
+        "steps": true,
+        "negativePrompts": true,
+        "seed": true,
+        "fastGeneration": true
+      },
+      "supportedSizes": ["1024x1024", "1024x1792", "1792x1024"],
+      "supportedFormats": ["png", "webp", "jpeg"],
+      "maxPromptLength": 10000,
+      "pricing": {
+        "currency": "USD",
+        "pricePerImage": 0.04,
+        "unit": "per image"
+      }
+    }
+  ]
+}

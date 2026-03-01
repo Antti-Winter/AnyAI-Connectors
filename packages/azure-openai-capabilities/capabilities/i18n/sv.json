@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "name": "Azure OpenAI",
+    "description": "OpenAI-modeller av företagsklass med Azures säkerhet och efterlevnad"
+  },
+  "models": {
+    "gpt-4o": {
+      "name": "GPT-4o",
+      "description": "Mest kapabel multimodal modell med syn-funktioner",
+      "useCase": "Komplex analys, multimodala uppgifter, kreativ problemlösning"
+    },
+    "gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "description": "Snabb och prisvärd liten modell med multimodala funktioner",
+      "useCase": "Snabba förfrågningar, enkla uppgifter, kostnadseffektiva multimodala applikationer"
+    },
+    "gpt-4-turbo": {
+      "name": "GPT-4 Turbo",
+      "description": "Föregående generations flaggskeppsmodell med synstöd",
+      "useCase": "Avancerat resonemang, kodgenerering, syn-uppgifter"
+    },
+    "gpt-4": {
+      "name": "GPT-4",
+      "description": "Ursprunglig GPT-4-modell för komplexa resonemangsuppgifter",
+      "useCase": "Komplext resonemang, detaljerad analys, professionell skrivning"
+    },
+    "gpt-35-turbo": {
+      "name": "GPT-3.5 Turbo",
+      "description": "Snabb och kostnadseffektiv modell för enklare uppgifter",
+      "useCase": "Chatbots, enkla förfrågningar, högpresterande applikationer"
+    },
+    "text-embedding-ada-002": {
+      "name": "Text Embedding Ada 002",
+      "description": "Högpresterande inbäddningsmodell för semantisk sökning",
+      "useCase": "Semantisk sökning, dokumentlikhet, RAG-applikationer"
+    },
+    "text-embedding-3-small": {
+      "name": "Text Embedding 3 Small",
+      "description": "Senaste lilla inbäddningsmodellen med förbättrad prestanda",
+      "useCase": "Kostnadseffektiva inbäddningar, semantisk sökning, klustring"
+    },
+    "text-embedding-3-large": {
+      "name": "Text Embedding 3 Large",
+      "description": "Senaste stora inbäddningsmodellen med bäst-i-klassen prestanda",
+      "useCase": "Högprecisions semantisk sökning, avancerad RAG, dokumentanalys"
+    }
+  },
+  "features": {
+    "streaming": "Realtidsströmning av svar",
+    "toolUse": "Funktionsanrop och verktygsanvändning",
+    "vision": "Bildförståelse och analys",
+    "contextWindow": "Stora kontextfönster upp till 128K tokens",
+    "jsonMode": "Begränsat JSON-utmatningsläge",
+    "structuredOutputs": "Strukturerade utdata med JSON-schemavalidering",
+    "embeddings": "Textinbäddningar för semantisk sökning",
+    "enterpriseFeatures": "Företagssäkerhet och efterlevnadsfunktioner",
+    "contentFiltering": "Azure Content Safety-integration",
+    "deploymentTypes": "Standard- och reserverade distributionsalternativ"
+  }
+}

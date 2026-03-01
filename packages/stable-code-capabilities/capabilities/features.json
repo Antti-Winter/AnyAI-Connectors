@@ -1,0 +1,58 @@
+{
+  "codeCompletion": {
+    "supported": true,
+    "description": "Left-to-right code completion with high accuracy"
+  },
+  "codeGeneration": { "supported": true, "description": "Code generation from code context" },
+  "codeReview": { "supported": true, "description": "Code review via completion-style prompting" },
+  "codeExplanation": {
+    "supported": true,
+    "description": "Code explanation via completion-style prompting"
+  },
+  "fillInTheMiddle": {
+    "supported": true,
+    "description": "FIM support with StarCoder-compatible tokens"
+  },
+  "multiLanguageSupport": {
+    "supported": true,
+    "description": "Support for 18 programming languages",
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "Java",
+      "C#",
+      "Go",
+      "Rust",
+      "C++",
+      "C",
+      "Ruby",
+      "PHP",
+      "Swift",
+      "Kotlin",
+      "SQL",
+      "Shell",
+      "R",
+      "CSS",
+      "HTML"
+    ]
+  },
+  "streaming": { "supported": true, "description": "Real-time streaming responses" },
+  "edgeDeployment": {
+    "supported": true,
+    "description": "Compact 2.7B model for edge and laptop deployment"
+  },
+  "contextWindow": {
+    "supported": true,
+    "description": "16K token context window",
+    "contextWindow": 16384
+  },
+  "huggingFaceIntegration": {
+    "supported": true,
+    "description": "Seamless Hugging Face Inference API integration"
+  },
+  "customizableParameters": {
+    "supported": true,
+    "description": "Configurable temperature, max tokens, and completions"
+  }
+}

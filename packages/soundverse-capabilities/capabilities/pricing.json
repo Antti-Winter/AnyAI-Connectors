@@ -1,0 +1,77 @@
+{
+  "currency": "USD",
+  "unit": "subscription",
+  "tiers": {
+    "starter": {
+      "name": "Starter",
+      "monthly": 99,
+      "description": "Perfect for individual creators",
+      "features": [
+        "Unlimited music generations",
+        "Text-to-Music API",
+        "Basic support",
+        "All audio formats (MP3, WAV, OGG)",
+        "All license types"
+      ]
+    },
+    "growth": {
+      "name": "Growth",
+      "monthly": 599,
+      "description": "For growing teams and businesses",
+      "features": [
+        "Everything in Starter",
+        "SAAR Chat API",
+        "Voice API",
+        "Priority support",
+        "Advanced analytics",
+        "Team collaboration"
+      ]
+    },
+    "scale": {
+      "name": "Scale",
+      "monthly": 5999,
+      "description": "Enterprise-grade solution",
+      "features": [
+        "Everything in Growth",
+        "Dedicated infrastructure",
+        "Custom integrations",
+        "24/7 premium support",
+        "SLA guarantees",
+        "Volume discounts"
+      ]
+    }
+  },
+  "licenseTypes": {
+    "royalty-free": {
+      "name": "Royalty-Free",
+      "description": "Use generated music without paying ongoing royalties",
+      "included": true
+    },
+    "sample": {
+      "name": "Sample",
+      "description": "Use for sampling in other productions",
+      "included": true
+    },
+    "distribution": {
+      "name": "Distribution",
+      "description": "Distribute music commercially",
+      "included": true
+    },
+    "sync": {
+      "name": "Sync",
+      "description": "Synchronize with video and media",
+      "included": true
+    },
+    "full-ownership": {
+      "name": "Full Ownership",
+      "description": "Complete ownership and rights to generated music",
+      "included": true
+    }
+  },
+  "notes": [
+    "All plans include watermark-free output",
+    "Commercial use permitted on all tiers",
+    "No per-generation fees",
+    "Cancel anytime"
+  ]
+}

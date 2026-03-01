@@ -1,0 +1,51 @@
+{
+  "provider": {
+    "name": "CodeGeeX",
+    "description": "Flersprakig kodgenereringsmodell av Tsinghua-universitetet, baserad pa GLM-4-9B med 128K kontext"
+  },
+  "description": {
+    "summary": "CodeGeeX4 ar en 9B parameter flersprakig kodgenereringsmodell som anvander GLM-4-9B och stoder FIM-kompletteringar",
+    "detailed": "CodeGeeX4 ar utvecklad av Tsinghua-universitetet som en kodgenereringsmodell baserad pa GLM-4-9B-grundmodellen. Modellen stoder 300+ programmeringssprak, 128K kontextfonster och inkluderar funktionsanropsstod.",
+    "whenToUse": "Anvand CodeGeeX4 nar du behover exakt kodgenerering med brett sprakstod och stort kontextfonster",
+    "whenNotToUse": "Anvand inte for mycket specialiserade uppgifter dar en branschspecifik modell skulle vara mer exakt",
+    "bestFor": "Flersprakig kodgenerering, FIM-komplettering, forradsniva fragor, kodtolkning",
+    "worstFor": "Mycket specialiserade branschspecifika kodningsuppgifter",
+    "quickDecisionGuide": "Valj CodeGeeX4 for flersprakig kodgenerering med stort kontextfonster",
+    "expectedResponseTime": "2-8 sekunder pa grund av modellstorlek",
+    "costEstimatePerUse": "Gratis via Hugging Face Inference API"
+  },
+  "strengths": {
+    "largeContext": "128K tokens kontextfonster for forstaelse av stora kodbaser",
+    "multilingual": "Stod for 300+ programmeringssprak",
+    "glm4Base": "GLM-4-9B-grundmodell for utmarkt prestanda",
+    "fimSupport": "FIM-stod for inline-kodkompletteringar",
+    "freeTier": "Helt gratis via Hugging Face",
+    "functionCalling": "Funktionsanropsstod for verktygsstott kodgenerering",
+    "repositoryQA": "Svar pa forradsniva fragor"
+  },
+  "limitations": {
+    "modelSize": "9B parametrar - kompromiss mellan storlek och precision",
+    "rateLimits": "Hugging Face-begransningar med gratis prenumeration",
+    "chineseOrigin": "Huvudsaklig utveckling med kinesisk data"
+  },
+  "models": {
+    "THUDM/codegeex4-all-9b": {
+      "name": "CodeGeeX4 All 9B",
+      "description": "9B parameter flersprakig kodgenereringsmodell med FIM-stod och instruktionsjustering baserad pa GLM-4-9B"
+    }
+  },
+  "features": {
+    "codeCompletion": "Intelligent kodkomplettering med GLM-4-9B-grund",
+    "codeGeneration": "Generering av fullstandig kod fran naturliga sprakinstruktioner",
+    "codeReview": "Automatisk kodgranskning med feldetektering",
+    "codeExplanation": "Forklaring av kodens funktionalitet pa naturligt sprak",
+    "fillInTheMiddle": "FIM-stod for inline-kodkompletteringar med CodeGeeX-tokens",
+    "instructionTuned": "Instruktionsjusterad med ChatML-format",
+    "multiLanguageSupport": "Stod for 300+ programmeringssprak",
+    "streaming": "Realtidsstromning av svar",
+    "contextWindow": "128K tokens kontextfonster",
+    "functionCalling": "Funktionsanrop for verktygsstott kodgenerering",
+    "repositoryQA": "Svar pa forradsniva fragor",
+    "codeInterpreter": "Inbyggd kodtolk for validering"
+  }
+}

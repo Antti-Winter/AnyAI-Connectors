@@ -1,0 +1,67 @@
+{
+  "provider": {
+    "name": "Mistral AI",
+    "description": "Advanced AI platform with Agents API, code generation, and multimodal capabilities"
+  },
+  "models": {
+    "mistral-large-latest": {
+      "name": "Mistral Large",
+      "description": "Top-tier reasoning for high-complexity tasks",
+      "useCase": "Complex analysis, reasoning, agents, web search"
+    },
+    "mistral-small-latest": {
+      "name": "Mistral Small",
+      "description": "Cost-efficient reasoning for lightweight tasks",
+      "useCase": "General tasks, cost-effective solutions, simple queries"
+    },
+    "codestral-latest": {
+      "name": "Codestral",
+      "description": "Cutting-edge generative model for code",
+      "useCase": "Code generation, code completion, Fill-in-the-Middle"
+    },
+    "pixtral-large-latest": {
+      "name": "Pixtral Large",
+      "description": "Frontier-class multimodal model",
+      "useCase": "Vision tasks, image analysis, multimodal reasoning"
+    },
+    "pixtral-12b-2409": {
+      "name": "Pixtral 12B",
+      "description": "Multimodal model for vision tasks",
+      "useCase": "Image understanding, cost-effective vision tasks"
+    },
+    "ministral-3b-latest": {
+      "name": "Ministral 3B",
+      "description": "Edge model for on-device inference",
+      "useCase": "Edge deployment, on-device inference, lightweight tasks"
+    },
+    "ministral-8b-latest": {
+      "name": "Ministral 8B",
+      "description": "Edge model for low-latency workloads",
+      "useCase": "Low-latency applications, edge computing"
+    },
+    "mistral-ocr-latest": {
+      "name": "Mistral OCR",
+      "description": "OCR model for text extraction from documents and images",
+      "useCase": "Document processing, text extraction, PDF parsing"
+    },
+    "voxtral-mini-latest": {
+      "name": "Voxtral Mini",
+      "description": "Audio transcription model",
+      "useCase": "Speech-to-text, audio transcription, subtitles"
+    }
+  },
+  "features": {
+    "streaming": "Real-time response streaming",
+    "toolUse": "Function calling and tool use",
+    "vision": "Image understanding and analysis",
+    "agentsAPI": "Mistral Agents API with built-in connectors",
+    "webSearch": "Web search via Agents API (basic and premium)",
+    "imageGeneration": "FLUX image generation via Agents API",
+    "codeInterpreter": "Code execution via Model Context Protocol",
+    "mistralOCR": "OCR for text extraction",
+    "voxtral": "Audio transcription",
+    "codestral": "Fill-in-the-Middle code completion",
+    "contextWindow": "Large context window (up to 128K tokens)",
+    "systemPrompts": "System-level instructions"
+  }
+}

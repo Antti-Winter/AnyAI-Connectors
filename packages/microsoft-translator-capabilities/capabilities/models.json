@@ -1,0 +1,21 @@
+{
+  "models": [
+    {
+      "id": "microsoft-translator-v3",
+      "name": "Microsoft Translator Text API v3.0",
+      "description": "Neural Machine Translation with 113+ languages",
+      "capabilities": {
+        "languageDetection": true,
+        "batchTranslation": false,
+        "neuralMachineTranslation": true,
+        "customTranslation": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputCharPrice": 0.00001,
+        "outputCharPrice": 0,
+        "unit": "1 char"
+      }
+    }
+  ]
+}

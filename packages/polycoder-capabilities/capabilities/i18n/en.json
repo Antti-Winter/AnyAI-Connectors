@@ -1,0 +1,24 @@
+{
+  "provider": {
+    "name": "PolyCoder",
+    "description": "Open-source 2.7B parameter code generation model trained on 249GB of code across 12 languages"
+  },
+  "models": {
+    "NinedayWang/PolyCoder-2.7B": {
+      "description": "2.7B parameter open-source model trained on 249GB of multi-language code for code generation"
+    }
+  },
+  "features": {
+    "codeCompletion": "Code completion using GPT-2 architecture trained on multi-language code",
+    "codeGeneration": "Generate code across 12 programming languages",
+    "codeReview": "Basic code review with pattern-based issue detection",
+    "codeExplanation": "Explain code functionality based on learned patterns",
+    "multiLanguageSupport": "Support for 12 programming languages",
+    "streaming": "Real-time streaming responses",
+    "contextWindow": "2048 token context window",
+    "localDeployment": "Full local deployment with open-source MIT-licensed weights",
+    "mitLicense": "MIT license for free commercial and non-commercial use",
+    "containerizable": "Deployable in Docker containers for scalable inference",
+    "batchProcessing": "Batch processing support for multiple requests"
+  }
+}

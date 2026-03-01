@@ -1,0 +1,110 @@
+{
+  "speedControl": {
+    "supported": true,
+    "description": "Adjustable speech speed (0.25x - 4.0x)",
+    "min": 0.25,
+    "max": 4.0,
+    "default": 1.0
+  },
+  "emotionControl": {
+    "supported": true,
+    "description": "Emotion tags for expressive speech (gpt-4o-mini-tts only)",
+    "models": ["gpt-4o-mini-tts"],
+    "tags": ["mad scientist", "serene", "excited", "serious", "whispering"]
+  },
+  "voiceSelection": {
+    "supported": true,
+    "description": "Choose from 6 high-quality voices",
+    "count": 6,
+    "voices": [
+      {
+        "id": "alloy",
+        "name": "Alloy",
+        "gender": "neutral",
+        "description": "Versatile and balanced"
+      },
+      {
+        "id": "echo",
+        "name": "Echo",
+        "gender": "male",
+        "description": "Clear and articulate"
+      },
+      {
+        "id": "fable",
+        "name": "Fable",
+        "gender": "neutral",
+        "description": "Expressive and engaging"
+      },
+      {
+        "id": "onyx",
+        "name": "Onyx",
+        "gender": "male",
+        "description": "Deep and authoritative"
+      },
+      {
+        "id": "nova",
+        "name": "Nova",
+        "gender": "female",
+        "description": "Warm and friendly"
+      },
+      {
+        "id": "shimmer",
+        "name": "Shimmer",
+        "gender": "female",
+        "description": "Clear and bright"
+      }
+    ]
+  },
+  "audioFormats": {
+    "supported": true,
+    "description": "Multiple output formats",
+    "formats": ["mp3", "opus", "aac", "flac", "wav", "pcm"],
+    "defaultFormat": "mp3"
+  },
+  "multilingualSupport": {
+    "supported": true,
+    "description": "Support for 15+ languages",
+    "languages": [
+      "en",
+      "fi",
+      "sv",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "ru",
+      "ja",
+      "ko",
+      "zh",
+      "ar"
+    ]
+  },
+  "modelVariants": {
+    "supported": true,
+    "description": "Multiple quality tiers",
+    "models": [
+      {
+        "id": "tts-1",
+        "quality": "standard",
+        "latency": "low",
+        "cost": "low"
+      },
+      {
+        "id": "tts-1-hd",
+        "quality": "high",
+        "latency": "medium",
+        "cost": "medium"
+      },
+      {
+        "id": "gpt-4o-mini-tts",
+        "quality": "high",
+        "latency": "medium",
+        "cost": "medium",
+        "emotionControl": true
+      }
+    ]
+  }
+}

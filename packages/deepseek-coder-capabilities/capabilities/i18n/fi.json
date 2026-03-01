@@ -1,0 +1,76 @@
+{
+  "description": {
+    "summary": "DeepSeek Coder on erittäin edullinen koodigeneraatio-tekoäly 128K kontekstilla, kaksoistilalla ja kontekstin välimuistilla.",
+    "detailed": "DeepSeek Coder tarjoaa älykästä koodin täydennystä, generointia, arviointia ja selitystä alan johtavalla hinnoittelulla ($0.07/M välimuistiosuma). Ominaisuuksiin kuuluu FIM-tuki, 128K konteksti-ikkuna, kaksoistila (ajattelu/ei-ajattelu), kontekstin välimuisti (10x kustannusvähennys), off-peak-alennukset (50-75%) ja OpenAI-yhteensopiva API.",
+    "whenToUse": [
+      "Kustannusherkkiä sovelluksia, jotka vaativat suuren volyymin koodigenerointia",
+      "Projektit, jotka tarvitsevat pitkän kontekstin ymmärrystä (128K tokenia)",
+      "Monikieliset koodiprojektit",
+      "Sovellukset, jotka vaativat kontekstin välimuistia kustannusoptimoinnille"
+    ],
+    "whenNotToUse": [
+      "Kun maksimaalinen koodin laatu on tärkeämpää kuin kustannukset",
+      "Projektit, jotka vaativat erikoistuneita domain-spesifisiä malleja"
+    ],
+    "bestFor": [
+      "Suuren volyymin koodigeneraatio",
+      "Kustannusoptimoidut AI-koodausassistentit",
+      "Monikielinen koodin täydennys",
+      "Pitkän kontekstin koodianalyysi"
+    ],
+    "worstFor": [
+      "Erikoistuneet domain-kielet, jotka eivät ole koulutusdatassa",
+      "Reaaliaikaiset matalan viiveen vaatimukset (käytä paikallisia malleja)"
+    ],
+    "quickDecisionGuide": [
+      {
+        "question": "Tarvitsetko erittäin edullista koodigenerointia?",
+        "answer": "DeepSeek Coder on täydellinen - $0.07/M välimuistiosuma 74% kustannusvähennyksellä"
+      },
+      {
+        "question": "Tarvitsetko pitkää kontekstia suurille koodipohjille?",
+        "answer": "128K konteksti-ikkuna käsittelee suuret tiedostot ja projektit"
+      },
+      {
+        "question": "Tarvitsetko päättelyä monimutkaisiin ongelmiin?",
+        "answer": "Käytä deepseek-reasoner-mallia edistyneeseen päättelyyn"
+      }
+    ],
+    "expectedResponseTime": "300-1000ms tyypillisesti, riippuu täydennyksen pituudesta",
+    "costEstimatePerUse": "$0.0001-$0.001 per täydennys (välimuistin kanssa)"
+  },
+  "strengths": {
+    "ultraLowCost": "Alan johtava hinnoittelu kontekstin välimuistin kanssa",
+    "longContext": "128K tokenin konteksti-ikkuna",
+    "dualMode": "Ajattelu- ja ei-ajattelu-tilat",
+    "contextCaching": "10x kustannusvähennys sisäänrakennetulla välimuistilla",
+    "offPeakDiscounts": "50-75% alennukset off-peak-aikana",
+    "multiLanguage": "13+ ohjelmointikieltä tuettu",
+    "openaiCompatible": "Helppo migraatio OpenAI:sta"
+  },
+  "limitations": {
+    "trainingCutoff": "Koulutusdatan katkaisu lokakuu 2024",
+    "apiAvailability": "Vaatii internet-yhteyden",
+    "latency": "Verkkoviive verrattuna paikallisiin malleihin"
+  },
+  "models": {
+    "deepseek-chat": {
+      "name": "DeepSeek Chat",
+      "description": "Nopea koodigeneraatio yleisiin käyttötapauksiin"
+    },
+    "deepseek-reasoner": {
+      "name": "DeepSeek Reasoner",
+      "description": "Edistynyt päättely monimutkaisiin ongelmiin"
+    }
+  },
+  "features": {
+    "codeCompletion": "Älykäs koodin täydennys FIM:llä",
+    "codeGeneration": "Generoi funktioita ja luokkia kuvauksista",
+    "codeReview": "Automaattinen koodiarvio ehdotuksilla",
+    "codeExplanation": "Selitä koodi luonnollisella kielellä",
+    "contextCaching": "Sisäänrakennettu välimuisti kustannusvähennykselle",
+    "reasoning": "Paljastettu päättelyprosessi",
+    "functionCalling": "OpenAI-yhteensopiva funktio-kutsu",
+    "jsonOutput": "Strukturoidut JSON-vastaukset"
+  }
+}

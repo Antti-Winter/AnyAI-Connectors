@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "name": "ReplitCode",
+    "description": "Effektiv kodkompletteringsmodell av Replit med GQA-arkitektur och brett språkstöd"
+  },
+  "description": {
+    "summary": "Replit Code v1.5 3B är en 3.3B parameter kodkompletteringsmodell tränad med 1 biljon tokens på 30 programmeringsspråk",
+    "detailed": "Replit Code använder MPT-arkitekturen med Grouped Query Attention (GQA) och ALiBi-positionskodning. Modellen är designad för snabb inferens på konsumentenheter.",
+    "whenToUse": "Använd Replit Code när du behöver snabb kodkomplettering på flera programmeringsspråk lokalt",
+    "whenNotToUse": "Använd inte för komplexa instruktionsbaserade uppgifter eller FIM-kompletteringar",
+    "bestFor": "Snabb kodkomplettering, lokal distribution, flerspråkig kodgenerering",
+    "worstFor": "Instruktionsbaserade uppgifter, FIM-kompletteringar, stora kontextkrav",
+    "quickDecisionGuide": "Välj Replit Code för snabb kodkomplettering med Apache-2.0-licens",
+    "expectedResponseTime": "1-3 sekunder tack vare kompakt storlek",
+    "costEstimatePerUse": "Gratis för lokal användning (Apache-2.0)"
+  },
+  "strengths": {
+    "gqaArchitecture": "GQA-arkitektur för snabb inferens",
+    "broadLanguageSupport": "Stöd för 30 programmeringsspråk",
+    "compactSize": "Kompakt 3.3B parameter modell",
+    "apacheLicense": "Apache-2.0-licens för kommersiell användning",
+    "flashAttention": "Flash Attention-stöd för optimerad GPU-inferens",
+    "alibi": "ALiBi-positionskodning för variabel kontextlängd"
+  },
+  "limitations": {
+    "noInstructionTuning": "Ingen instruktionsjustering - enbart kompletteringsbaserad",
+    "noFIM": "Inget FIM-stöd (Fill-in-the-Middle)",
+    "contextWindow": "Begränsat 4K tokens kontextfönster",
+    "archived": "ReplitLM-repositoriet arkiverat i februari 2025"
+  },
+  "models": {
+    "replit/replit-code-v1_5-3b": {
+      "name": "Replit Code v1.5 3B",
+      "description": "3.3B parameter kodkompletteringsmodell med GQA, tränad med 1T tokens på 30 programmeringsspråk"
+    },
+    "replit/replit-code-v1-3b": {
+      "name": "Replit Code v1 3B",
+      "description": "2.7B parameter kodkompletteringsmodell, föregångare till v1.5, tränad med 525B tokens"
+    }
+  },
+  "features": {
+    "codeCompletion": "Exakt vänster-till-höger kodkomplettering",
+    "codeGeneration": "Kodgenerering från kontext och kommentarer",
+    "codeReview": "Kodgranskning via kompletteringsstil-prompter",
+    "codeExplanation": "Kodförklaring via kompletteringsstil-prompter",
+    "groupedQueryAttention": "GQA med 24 frågehuvuden och 8 KV-huvuden för effektiv inferens",
+    "alibiPositions": "ALiBi-positionskodning för variabel kontextlängd",
+    "flashAttention": "Flash Attention-stöd med Triton-kärnor",
+    "multiLanguageSupport": "Stöd för 30 programmeringsspråk",
+    "streaming": "Realtidsströmning av svar",
+    "contextWindow": "4K tokens kontextfönster",
+    "localDeployment": "Kompakt modell för lokal och kantberäkning",
+    "customizableParameters": "Justerbar temperatur, top_p, top_k och tokenantal",
+    "apacheLicense": "Apache-2.0-licens för kommersiell användning"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "provider": {
+    "name": "Soundverse AI",
+    "version": "1.0.0",
+    "apiVersion": "v1"
+  },
+  "modalities": ["music", "audio"],
+  "supportedLanguages": [
+    "en",
+    "fi",
+    "sv",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ru",
+    "ja",
+    "ko",
+    "zh",
+    "ar"
+  ],
+  "metadata": {
+    "lastManualUpdate": "2025-01-28T00:00:00Z",
+    "autoUpdateEnabled": false,
+    "homepage": "https://soundverse.ai",
+    "documentation": "https://soundverse.ai/docs",
+    "apiDocs": "https://api.soundverse.ai/docs"
+  },
+  "authentication": {
+    "type": "bearer",
+    "required": true,
+    "description": "API key required from soundverse.ai"
+  },
+  "rateLimits": {
+    "requestsPerSecond": 5,
+    "requestsPerMinute": 60,
+    "synchronous": true
+  }
+}

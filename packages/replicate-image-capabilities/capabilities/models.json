@@ -1,0 +1,87 @@
+{
+  "models": [
+    {
+      "id": "flux-1.1-pro",
+      "name": "FLUX 1.1 Pro",
+      "version": "80a09d66baa990429c2f5ae8a4306bf778a1b3775afd01cc2cc8bdbe9033769c",
+      "description": "High-quality image generation with advanced controls and FLUX Redux support",
+      "capabilities": {
+        "textToImage": true,
+        "imageToImage": true,
+        "asyncGeneration": true,
+        "customDimensions": true,
+        "aspectRatios": ["custom", "1:1", "16:9", "3:2", "2:3", "4:5", "5:4", "9:16", "3:4", "4:3"],
+        "formats": ["webp", "jpg", "png"],
+        "maxResolution": "1440x1440"
+      },
+      "pricing": {
+        "perImage": 0.04
+      }
+    },
+    {
+      "id": "ideogram-v3",
+      "name": "Ideogram V3 Balanced",
+      "version": "7f00c6f29324fb51a748bb7dafc205456f850d7320e54db3ae78a2cbded4ab20",
+      "description": "Text rendering specialist with style presets and magic prompt enhancement",
+      "capabilities": {
+        "textToImage": true,
+        "asyncGeneration": true,
+        "textRendering": true,
+        "stylePresets": true,
+        "magicPrompt": true,
+        "aspectRatios": [
+          "1:1",
+          "1:2",
+          "2:1",
+          "9:16",
+          "16:9",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4"
+        ]
+      },
+      "pricing": {
+        "perImage": 0.08
+      }
+    },
+    {
+      "id": "recraft-v3",
+      "name": "Recraft V3",
+      "version": "a3d2a926e70e8b9b22b07feff09f47f4037cb3db1f481663513707e5b0f147fe",
+      "description": "Vector and SVG generation with multiple artistic styles",
+      "capabilities": {
+        "textToImage": true,
+        "asyncGeneration": true,
+        "vectorGeneration": true,
+        "customDimensions": true,
+        "svgSupport": true,
+        "styleVariants": [
+          "realistic_image",
+          "digital_illustration",
+          "pixel_art",
+          "hand_drawn",
+          "any"
+        ]
+      },
+      "pricing": {
+        "perImage": 0.05
+      }
+    },
+    {
+      "id": "bytedance-seedream-3",
+      "name": "Bytedance Seedream-3",
+      "version": "7f00c6f29324fb51a748bb7dafc205456f850d7320e54db3ae78a2cbded4ab20",
+      "description": "Advanced image generation model by Bytedance",
+      "capabilities": {
+        "textToImage": true,
+        "asyncGeneration": true
+      },
+      "pricing": {
+        "perImage": 0.06
+      }
+    }
+  ]
+}

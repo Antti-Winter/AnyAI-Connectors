@@ -1,0 +1,11 @@
+{
+  "provider": { "name": "Amazon Nova Reel", "version": "1.0.0", "apiVersion": "2023-11-27" },
+  "modalities": ["video", "videogen"],
+  "supportedLanguages": ["en", "fi", "sv"],
+  "metadata": {
+    "lastManualUpdate": "2025-01-25T00:00:00Z",
+    "autoUpdateEnabled": true,
+    "homepage": "https://aws.amazon.com/bedrock/nova",
+    "documentation": "https://docs.aws.amazon.com/bedrock/latest/userguide/nova.html"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "@anyai/algolia",
+  "version": "1.0.0",
+  "description": "Algolia AI Search provider for AnyAI - NeuralSearch with hybrid vector + keyword search",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src tests --max-warnings 0",
+    "lint:fix": "eslint src tests --fix"
+  },
+  "keywords": [
+    "algolia",
+    "ai-search",
+    "semantic-search",
+    "vector-search",
+    "neuralsearch",
+    "hybrid-search",
+    "neural-hashing",
+    "search-api",
+    "anyai"
+  ],
+  "author": "AnyAI",
+  "license": "MIT",
+  "dependencies": {
+    "@anyai/core": "workspace:*",
+    "algoliasearch": "^5.49.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.35",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "@vitest/coverage-v8": "^1.6.1",
+    "eslint": "^8.57.1",
+    "typescript": "^5.9.3",
+    "vitest": "^1.6.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anyai/anyai.git",
+    "directory": "packages/algolia"
+  }
+}

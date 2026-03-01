@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "name": "Google Document AI",
+    "description": "Google Clouds AI-drivna dokumentförståelse och dataextraktion"
+  },
+  "models": {
+    "ocr-processor": {
+      "name": "Enterprise Document OCR",
+      "description": "Upptäcker och extraherar text från PDF-filer och bilder på över 200 språk",
+      "useCase": "Grundläggande textextraktion, flerspråkig OCR, handskriftsigenkänning"
+    },
+    "form-parser": {
+      "name": "Formulärparser",
+      "description": "Extraherar fält, värden och tabeller från standardformulär utan träning",
+      "useCase": "Generisk formulärbearbetning, tabellextraktion, nyckelvärdespardetektering"
+    },
+    "invoice-parser": {
+      "name": "Fakturaparser",
+      "description": "Specialiserad processor för att extrahera data från fakturor",
+      "useCase": "Fakturabearbetning, leverantörsinformation, radartiklar, totalsummor"
+    },
+    "receipt-parser": {
+      "name": "Kvittoparser",
+      "description": "Extraherar data från kvitton inklusive artiklar, priser och handlarinformation",
+      "useCase": "Utgiftsspårning, kvittodigitalisering, handlardataextraktion"
+    },
+    "identity-document-parser": {
+      "name": "Identitetshandlingsparser",
+      "description": "Extraherar data från identitetshandlingar som pass och körkort",
+      "useCase": "Identitetsverifiering, KYC-processer, dokumentautentisering"
+    },
+    "custom-extractor-flash": {
+      "name": "Anpassad Extraktor (Gemini 2.5 Flash)",
+      "description": "Gemini 2.5 Flash-driven anpassad extraktion med upp till 15 sidor/minut",
+      "useCase": "Anpassade dokumenttyper, flexibel fältextraktion, AI-driven parsing"
+    },
+    "custom-extractor-pro": {
+      "name": "Anpassad Extraktor (Gemini 2.5 Pro)",
+      "description": "Gemini 2.5 Pro-driven anpassad extraktion med upp till 30 sidor/minut",
+      "useCase": "Komplexa dokument, avancerad anpassad extraktion, högvolymbearbetning"
+    },
+    "contract-parser": {
+      "name": "Kontraktsparser",
+      "description": "Extraherar klausuler, parter och villkor från kontrakt",
+      "useCase": "Kontraktsanalys, klausulextraktion, juridisk dokumentbearbetning"
+    }
+  },
+  "features": {
+    "enterpriseOCR": "Företags-OCR med över 200 språk",
+    "formParsing": "Formulärparsing utan träning",
+    "specializedProcessors": "Förutbildade specialiserade processorer",
+    "customExtractors": "Gemini 2.5-driven anpassad extraktion",
+    "tableExtraction": "Tabellstruktur och dataextraktion",
+    "entityExtraction": "Namngiven entitetsigenkänning",
+    "batchProcessing": "Asynkron batchbearbetning",
+    "onlineProcessing": "Synkron onlinebearbetning",
+    "multiLanguage": "Stöd för över 200 språk",
+    "handwritingRecognition": "Handskriftsigenkänning",
+    "documentClassification": "Automatisk dokumentklassificering",
+    "documentSplitting": "Multi-dokumentdelning",
+    "qualityControl": "Konfidenspoäng och kvalitetsmått",
+    "containerDeployment": "Lokalt containerutplacering"
+  }
+}

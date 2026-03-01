@@ -1,0 +1,59 @@
+{
+  "currency": "USD",
+  "unit": "1M tokens",
+  "models": {
+    "claude-sonnet-4-5-20250929": {
+      "input": 3.0,
+      "output": 15.0,
+      "cachedInput": 0.3,
+      "description": "Highest intelligence across most tasks"
+    },
+    "claude-opus-4-1-20250805": {
+      "input": 15.0,
+      "output": 75.0,
+      "cachedInput": 1.5,
+      "description": "Exceptional for specialized complex tasks"
+    },
+    "claude-sonnet-4-20250514": {
+      "input": 3.0,
+      "output": 15.0,
+      "cachedInput": 0.3,
+      "description": "Balanced performance and cost"
+    },
+    "claude-3-7-sonnet-20250219": {
+      "input": 3.0,
+      "output": 15.0,
+      "cachedInput": 0.3,
+      "description": "Extended thinking capabilities"
+    },
+    "claude-3-5-haiku-20241022": {
+      "input": 0.8,
+      "output": 4.0,
+      "cachedInput": 0.08,
+      "description": "Fastest model for simple tasks"
+    },
+    "claude-3-haiku-20240307": {
+      "input": 0.25,
+      "output": 1.25,
+      "cachedInput": 0.025,
+      "description": "Cost-effective for high-volume tasks"
+    }
+  },
+  "features": {
+    "promptCaching": {
+      "enabled": true,
+      "savings": "90% on cached input tokens",
+      "minCacheSize": 1024
+    },
+    "batchAPI": {
+      "enabled": true,
+      "discount": "50% off standard pricing",
+      "maxBatchSize": 10000
+    }
+  },
+  "notes": [
+    "Prices are per million tokens",
+    "Prompt caching reduces costs by 90% on repeated input",
+    "Batch API provides 50% discount for non-urgent requests"
+  ]
+}

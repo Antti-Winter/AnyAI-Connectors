@@ -1,0 +1,21 @@
+{
+  "provider": {
+    "name": "Pika Labs",
+    "description": "AI video generation with text-to-video and image-to-video"
+  },
+  "models": {
+    "pika-2.2": {
+      "name": "Pika 2.2",
+      "description": "Latest Pika model with advanced camera controls and creative effects"
+    }
+  },
+  "features": {
+    "textToVideo": "Text-to-video generation",
+    "imageToVideo": "Image-to-video animation",
+    "cameraControls": "Camera control effects",
+    "negativePrompts": "Negative prompt support",
+    "seedControl": "Seed-based reproducibility",
+    "webhookSupport": "Webhook notifications",
+    "asyncGeneration": "Asynchronous generation"
+  }
+}

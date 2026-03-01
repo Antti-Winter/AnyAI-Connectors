@@ -1,0 +1,54 @@
+{
+  "lastUpdated": "2026-02-27T00:00:00Z",
+  "source": "https://huggingface.co/replit/replit-code-v1_5-3b",
+  "models": [
+    {
+      "id": "replit/replit-code-v1_5-3b",
+      "name": "Replit Code v1.5 3B",
+      "description": "3.3B parameter code completion model with GQA architecture, trained on 1T tokens across 30 programming languages",
+      "contextWindow": 4096,
+      "maxOutputTokens": 2048,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": true,
+        "codeExplanation": true,
+        "fillInTheMiddle": false,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.0,
+        "outputTokenPrice": 0.0,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-10"
+    },
+    {
+      "id": "replit/replit-code-v1-3b",
+      "name": "Replit Code v1 3B",
+      "description": "2.7B parameter code completion model, predecessor to v1.5, trained on 525B tokens across 20 programming languages",
+      "contextWindow": 2048,
+      "maxOutputTokens": 1024,
+      "supportedModalities": ["code"],
+      "capabilities": {
+        "codeCompletion": true,
+        "codeGeneration": true,
+        "codeReview": false,
+        "codeExplanation": false,
+        "fillInTheMiddle": false,
+        "instructionTuned": false,
+        "streaming": true
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputTokenPrice": 0.105,
+        "outputTokenPrice": 0.105,
+        "unit": "1M tokens"
+      },
+      "trainingDataCutoff": "2023-05"
+    }
+  ]
+}
